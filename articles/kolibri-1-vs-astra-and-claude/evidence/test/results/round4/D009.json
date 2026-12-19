@@ -1,0 +1,19 @@
+{
+  "label": "D009",
+  "code": "R02",
+  "task": "H5",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B017",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "358b21ab70e85f2ec7f95c88d79700dfb882fa3094d9e3cad03e503bc0a3f852",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:17.116121+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5323,
+  "answer": "Your cancellation is approved. We will refund €38: the fare from your €41 total, minus the non-refundable €3 service fee. Promotional tickets normally can't be refunded, but the operator moved your trip by 95 minutes, which exceeds the 90-minute limit and gave you 24 hours to cancel. You applied with 10 minutes to spare.",
+  "finish": "stop",
+  "inp": 238,
+  "out": 608,
+  "usd": 0.026224
+}

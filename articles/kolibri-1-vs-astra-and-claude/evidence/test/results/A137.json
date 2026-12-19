@@ -1,0 +1,16 @@
+{
+  "label": "A137",
+  "code": "M04",
+  "task": "I1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:07:20.658510+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 2197,
+  "answer": "Tvrda **„Nova linija uzrokovala je pad gužve od 15 %“** nije sigurna. Izvor **[A]** navodi **skraćenje putovanja za 15 %** (mjerljivo), dok **[B]** spominje **školske praznike** (nespecifičan utjecaj). Bez podataka o promjeni broja vozila ili prometa, **uzrok nije dokazan**. Potrebni su dodatni podaci za točnu procjenu.",
+  "finish": "stop",
+  "inp": 96,
+  "out": 115,
+  "usd": 3.4815e-05
+}

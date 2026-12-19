@@ -1,0 +1,22 @@
+{
+  "label": "E032",
+  "code": "R01",
+  "task": "D2",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "52c76da785a2d447657c287e5cf4658f6d6c77364f13c9e90b06e6efed23d5b6",
+  "limit": 8192,
+  "utc": "2026-12-14T17:58:09.062467+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1864,
+  "answer": "Tin | provjerava podatke | do četvrtka u 9\nEna | šalje izvješće uredu | u petak u 12\nBorna | šalje podsjetnik | u petak u 15 ako do tada nema pisane potvrde ureda\nNika | objavljuje sažetak | nakon pisane potvrde ureda",
+  "finish": "stop",
+  "inp": 354,
+  "out": 82,
+  "usd": 0.006112,
+  "completed_utc": "2026-12-14T17:58:10.927719+00:00",
+  "response_sha256": "71c7e227a750d73be30ff705157898a64ab749bd2a3d00f1d6d0a0fead65e611",
+  "response_id_sha256": "b54e9dc9a68c9e1a704087b5cdbf1f9162860f5fe457022ae4691ecf93905f1f",
+  "answer_sha256": "4fc242fe6fa4e177be720349dc6fc3fbe606df3aecfb8fbebf9ec657660635bf"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A209",
+  "code": "M10",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:14:27.767402+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2912,
+  "answer": "[\n  \"Ana\",\n  \"Cvita\",\n  \"Borna\",\n  \"Dino\"\n]",
+  "finish": "stop",
+  "inp": 1124,
+  "out": 29,
+  "usd": 0.00046120000000000004
+}

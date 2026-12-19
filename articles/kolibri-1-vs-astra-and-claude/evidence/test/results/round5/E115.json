@@ -1,0 +1,22 @@
+{
+  "label": "E115",
+  "code": "R02",
+  "task": "P5",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "d21247080e001041f7757914d06229c6d7b3c0a8cfef5014268407fefb57983e",
+  "limit": 8192,
+  "utc": "2026-12-14T18:20:39.852624+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4359,
+  "answer": "Service A clipped and merged: [0,24), [33,58), [75,103), [107,120) → 24+25+28+13 = 90.\n\nService B clipped and merged: [0,4), [15,36), [41,48), [54,61), [80,92), [100,112) → 4+21+7+7+12+12 = 63.\n\nIntersections:\n- [0,24) ∩ [0,4) = [0,4) → 4\n- [0,24) ∩ [15,36) = [15,24) → 9\n- [33,58) ∩ [15,36) = [33,36) → 3\n- [33,58) ∩ [41,48) = [41,48) → 7\n- [33,58) ∩ [54,61) = [54,58) → 4\n- [75,103) ∩ [80,92) = [80,92) → 12\n- [75,103) ∩ [100,112) = [100,103) → 3\n- [107,120) ∩ [100,112) = [107,112) → 5\n\nBoth down = 47, in 8 distinct episodes (none touch). Longest: [80,92].\n\nUnion = 90 + 63 − 47 = 106; one down = 106 − 47 = 59; both up = 120 − 106 = 14.\n\n{\"A\":90,\"B\":63,\"both_down\":47,\"one_down\":59,\"both_up\":14,\"episodes\":8,\"longest\":[80,92]}",
+  "finish": "stop",
+  "inp": 264,
+  "out": 440,
+  "usd": 0.019712,
+  "completed_utc": "2026-12-14T18:20:44.213168+00:00",
+  "response_sha256": "c9daa6647f150ad72200d29ad52226b366d4a737aaad1c311e62a8055b90cad2",
+  "response_id_sha256": "68b95f9ecd0ec9a6c880810780b368046ecd0890c737c71ec66da655ed6b41a1",
+  "answer_sha256": "2455248884dc3feb52f1ec36e960de2bbbfe9468bcc310bcc36f9e94b2c2aa85"
+}

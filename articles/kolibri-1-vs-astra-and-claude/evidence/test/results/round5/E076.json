@@ -1,0 +1,22 @@
+{
+  "label": "E076",
+  "code": "R01",
+  "task": "H4",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "f41c3a625df0e73db4f134cce7f0eff6e4ce2309d59ee862fc464abfe622bcdb",
+  "limit": 8192,
+  "utc": "2026-12-14T18:11:40.987430+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2935,
+  "answer": "Naslov: U veljači je svaki četvrti posjetitelj muzeja bio povratnik\nObrazloženje: Povratnici su ostvarili 50 % posjeta (450/900), ali njihov se udio računa među jedinstvenim posjetiteljima. Pao je s 30 % u siječnju (120/400) na 25 % u veljači (150/600), odnosno za 5 postotnih bodova (relativno 16,7 %). Broj povratnika porastao je za 25,0 %, sa 120 na 150. Porast se ne može pripisati kampanji jer je istodobno uveden i besplatan ulazak za škole.",
+  "finish": "stop",
+  "inp": 232,
+  "out": 160,
+  "usd": 0.008256,
+  "completed_utc": "2026-12-14T18:11:43.924875+00:00",
+  "response_sha256": "0cda5774bfae438bb6e05691aebbeceb552759f85dd04a748d1064eb0428dee4",
+  "response_id_sha256": "b3cedcb1644fa9520076dae448a97db8b19b2408a79a316e2400afa1020de585",
+  "answer_sha256": "738f9f3dc79991c6b41b9f20d3eafd2de155fb402cb0cb42ef49affd40b4c4f8"
+}

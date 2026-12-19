@@ -1,0 +1,16 @@
+{
+  "label": "A038",
+  "code": "M06",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T15:59:42.110206+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3467,
+  "answer": "1. **Besplatna posudba gradskih bicikala vikendom u svibnju**  \n2. **Svibanjski vikendi: bicikli besplatni, tko pedala?**",
+  "finish": "stop",
+  "inp": 95,
+  "out": 384,
+  "usd": 0.00023024000000000002
+}

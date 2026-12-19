@@ -1,0 +1,16 @@
+{
+  "label": "A172",
+  "code": "R01",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:11:17.025173+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2387,
+  "answer": "Smanjuje li provedba pilot-mjere razinu buke? Za provjeru učinka treba usporediti promjene razine buke prije i nakon uvođenja mjere na pilot-lokaciji s promjenama na sličnoj kontrolnoj lokaciji bez mjere u istom razdoblju.",
+  "finish": "stop",
+  "inp": 73,
+  "out": 70,
+  "usd": 0.003384
+}

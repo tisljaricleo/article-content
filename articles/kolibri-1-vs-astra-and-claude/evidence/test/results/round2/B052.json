@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B052",
+  "task": "I3",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:51:20.483744+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4196,
+  "answer": "| Stopa uspjeha | Tim A | Tim B |\n|---|---:|---:|\n| Ukupna (sirova) | 42 % | 68 % |\n| Laki predmeti | 90 % | 80 % |\n| Teški predmeti | 30 % | 20 % |\n| Standardizirana (50 : 50) | 60 % | 50 % |\n\n**Po sirovim podacima vodi tim B, a nakon standardizacije tim A.**\n\nTim B zaprima više lakih predmeta, dok je tim A uspješniji u obje kategorije. To je Simpsonov paradoks.\n\nRezultati ne dokazuju uzročnost jer na uspjeh mogu utjecati i drugi čimbenici osim pripadnosti timu.",
+  "finish": "stop",
+  "inp": 163,
+  "out": 172,
+  "usd": 0.008184
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E081",
+  "code": "R01",
+  "task": "I4",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "07af823f8b9bf711840e36a9a6839380b6bac6917dcd90703b1ef38e957165b7",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:39.358139+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4262,
+  "answer": "Prema potpisanom nalazu [A]:\n\n- X: 90 % → 85 % (−5 postotnih bodova).\n- Y: 40 % → 35 % (−5 postotnih bodova).\n- Zajedno: 50/100 → 75/100 (+25 postotnih bodova).\n\n**Rastav promjene:**\n- Nove stope pri starim ponderima: 0,2 × 85 % + 0,8 × 35 % = 45 %.\n- Učinak promjene stopa: 45 % − 50 % = −5 postotnih bodova.\n- Učinak promjene pondera: 75 % − 45 % = +30 postotnih bodova.\n\n**Ocjena:** Prvi dio tvrdnje netočan je: obje su stope pale. Drugi je nedokazan: mjerene su različite osobe, a kontrolne skupine nije bilo. Zajednički porast posljedica je promjene pondera.\n\nNepotpisani nalaz [B] isključen je prema pravilu [C].",
+  "finish": "stop",
+  "inp": 243,
+  "out": 243,
+  "usd": 0.011664,
+  "completed_utc": "2026-12-14T18:12:43.621757+00:00",
+  "response_sha256": "b8a55040b2ebd10b672813c15b5c524fd2a9def36e2be3ed3cbd689c9eb65675",
+  "response_id_sha256": "d19c1af611bc01047ea69c294d5bbb282782ef7b9d3f12762eecfedfbc4c9abf",
+  "answer_sha256": "6375202f047a4202276d6e7440494389dfc8c0647a6d50cffad3688dcc256d3f"
+}

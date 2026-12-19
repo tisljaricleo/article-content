@@ -1,0 +1,22 @@
+{
+  "label": "E119",
+  "code": "M06",
+  "task": "K5",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "22debf6131834b63ce50f5c8b0a5bde5a2ddaf69d22bdc8ba94db586d5eb14b0",
+  "limit": 8192,
+  "utc": "2026-12-14T18:23:14.931233+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 149745,
+  "answer": "```javascript\nfunction peak(events,width,k){\n const n=events.length;\n if(n===0)return[0,null,0];\n const users=new Map();\n let qual=0,max=-1,best=null,ways=0;\n let li=0,ri=0;\n while(ri<n){\n  const t=events[ri][0];\n  while(li<n&&events[li][0]<=t-width){\n   const lt=events[li][0];\n   while(li<n&&events[li][0]===lt){\n    const u=events[li][1];\n    const s=users.get(u);\n    if(s&&s.q[s.h]===lt){\n     if(s.q.length-s.h>=k)qual--;\n     s.h++;\n     if(s.h===s.q.length){users.delete(u);}\n    }\n    li++;\n   }\n  }\n  while(ri<n&&events[ri][0]===t){\n   const u=events[ri][1];\n   let s=users.get(u);\n   if(!s){s={q:[],h:0};users.set(u,s);}\n   if(s.q[s.q.length-1]!==t){\n    if(s.q.length-s.h<k&&s.q.length-s.h+1>=k)qual++;\n    s.q.push(t);\n   }\n   ri++;\n  }\n  if(qual>max){max=qual;best=t;ways=1;}\n  else if(qual===max)ways++;\n }\n return[max,best,ways];\n}\n```",
+  "finish": "stop",
+  "inp": 230,
+  "out": 6470,
+  "usd": 0.0036600000000000005,
+  "completed_utc": "2026-12-14T18:25:44.677595+00:00",
+  "response_sha256": "6c693d360215fc543adfe0911a422b857fa187eedb0b6ebc9ac296b691345f70",
+  "response_id_sha256": "9c88540f81fcfca68a49173e92d2ae0d84ce81e4205b64526e05b81e1615d6c6",
+  "answer_sha256": "1f3b9644d82eb2c728b7cf762b17d59655f7841f85a7987711912702c122d9a0"
+}

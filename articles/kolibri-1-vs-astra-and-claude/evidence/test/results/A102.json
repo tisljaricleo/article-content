@@ -1,0 +1,16 @@
+{
+  "label": "A102",
+  "code": "M09",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:04:36.345439+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3380,
+  "answer": "Obzirom na hitnu narudžbu, ne ostvarujete popust od 10 % s 25 primjeraka. Dostava stoji 4 EUR po narudžbi kako propisuje pravilnik.",
+  "finish": "stop",
+  "inp": 162,
+  "out": 50,
+  "usd": 2.62e-05
+}

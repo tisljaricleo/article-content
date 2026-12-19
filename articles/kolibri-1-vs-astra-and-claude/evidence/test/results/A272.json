@@ -1,0 +1,16 @@
+{
+  "label": "A272",
+  "code": "R01",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T11:18:40.648101+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1211,
+  "answer": "{\"travanj_pct\":5,\"svibanj_pct\":8,\"razlika_pb\":3}",
+  "finish": "stop",
+  "inp": 86,
+  "out": 24,
+  "usd": 0.001648
+}

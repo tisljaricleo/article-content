@@ -1,0 +1,16 @@
+{
+  "label": "A170",
+  "code": "M09",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:11:07.913821+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 4422,
+  "answer": "Istraživačko pitanje: „Koje su mogućnosti dugotrajnog zadržavanja pilota na lokaciji bez prisustva mjerljive buke u usporedbi s uobičajenim postupkom?” Uporedba: Ukupno trajanje djelovanja pilota bez buke usporediti s djelovanjem s kontrolnom bukom u slučaju korištenja istih pristupnih metoda.",
+  "finish": "stop",
+  "inp": 132,
+  "out": 94,
+  "usd": 3.2e-05
+}

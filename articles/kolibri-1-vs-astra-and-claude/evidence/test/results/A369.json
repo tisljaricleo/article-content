@@ -1,0 +1,16 @@
+{
+  "label": "A369",
+  "code": "M03",
+  "task": "K4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:25:46.847999+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1030,
+  "answer": "```json\n[\n  {\n    \"x\": [1, 2, 3],\n    \"y\": [1, 2, 3],\n    \"z\": [1, 2],\n    \"output\": \"3 3 2\"\n  }\n]\n```",
+  "finish": "stop",
+  "inp": 60,
+  "out": 58,
+  "usd": 2.5960000000000002e-05
+}

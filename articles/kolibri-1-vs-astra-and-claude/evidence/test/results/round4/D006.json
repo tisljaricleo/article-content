@@ -1,0 +1,19 @@
+{
+  "label": "D006",
+  "code": "R02",
+  "task": "H3",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B012",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "9803c4ea89b6a254d2a0c25ab7ece6a7f7b3c3db8a8c2bfa1179f2373b3a0e98",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:08.285604+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2608,
+  "answer": "„Kraće čekanje smatralo se povoljnijim. Prilagođena srednja razlika (novi postupak minus standardni) iznosila je −0,8 minuta (95 %-tni CI: od −2,1 do +0,5). Gornja granica bila je ispod unaprijed određene granice neinferiornosti od jedne minute. To podupire neinferiornost, ali ne dokazuje superiornost.”",
+  "finish": "stop",
+  "inp": 213,
+  "out": 143,
+  "usd": 0.007424
+}

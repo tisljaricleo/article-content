@@ -1,0 +1,16 @@
+{
+  "label": "A116",
+  "code": "M03",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:06:15.647819+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1231,
+  "answer": "**Obavijest stanarima:**\n\nOd **2.–4. svibnja** dizalo ne radi **9–13 sati** (3. svibnja do **16 sati**). Stubište otvoreno. Izvođač je zamijenio vrata prošle godine.",
+  "finish": "stop",
+  "inp": 94,
+  "out": 65,
+  "usd": 3.498000000000001e-05
+}

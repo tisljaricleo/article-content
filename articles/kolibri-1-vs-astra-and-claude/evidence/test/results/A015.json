@@ -1,0 +1,16 @@
+{
+  "label": "A015",
+  "code": "M09",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T15:57:44.217337+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 2902,
+  "answer": "Ne znam da li će moći stići na sastanak u Rijeci, ali bismo se rado uključili online.",
+  "finish": "stop",
+  "inp": 118,
+  "out": 29,
+  "usd": 1.76e-05
+}

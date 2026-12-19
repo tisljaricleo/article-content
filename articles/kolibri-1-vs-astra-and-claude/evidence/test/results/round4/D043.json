@@ -1,0 +1,19 @@
+{
+  "label": "D043",
+  "code": "R01",
+  "task": "P2",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B085",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "cf94759834595e64ecf0e033aa5209373976a1818f29eee1936f2095330bad17",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:27.232127+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1722,
+  "answer": "{\"dani\":[\"pon\",\"sri\",\"pet\",\"ned\"],\"n1\":200,\"n2\":200,\"pct1\":5.00,\"pct2\":4.00,\"delta_pb\":-1.00}",
+  "finish": "stop",
+  "inp": 275,
+  "out": 63,
+  "usd": 0.00472
+}

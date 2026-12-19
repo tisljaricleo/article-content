@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B113",
+  "task": "K4",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:58:09.066260+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4301,
+  "answer": "Particija a: redovi poredani po v DESC NULLS LAST: (1,5),(3,5),(4,2),(2,NULL).\nZadani okvir je RANGE UNBOUNDED PRECEDING do CURRENT ROW, uključujući vršnjake (peers).\n- id1: running 10, pos 1\n- id3: running 10, pos 1\n- id4: running 12, pos 2\n- id2: running 12 (NULL se ignorira u zbroju), pos 3\n\nLAG po id: id1 → NULL, id2 → 5, id3 → NULL, id4 → 5.\n\nParticija b: poredak (6,7),(7,3),(5,NULL).\n- id6: running 7, pos 1\n- id7: running 10, pos 2\n- id5: running 10, pos 3\n\nLAG po id: id5 → NULL, id6 → NULL, id7 → 7.\n\nFiltar uklanja id 1 i 6 (nakon izračuna prozorskih funkcija).\n\n```json\n[[2,12,5,3],[3,10,null,1],[4,12,5,2],[5,10,null,3],[7,10,7,2]]\n```",
+  "finish": "stop",
+  "inp": 361,
+  "out": 385,
+  "usd": 0.018288
+}

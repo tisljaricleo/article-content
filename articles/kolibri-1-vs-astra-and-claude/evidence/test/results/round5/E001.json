@@ -1,0 +1,22 @@
+{
+  "label": "E001",
+  "code": "R01",
+  "task": "H1",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "612e742bd2de0d2170aabba2c5a71c53ca17d06748e1f823d86711856811cf1d",
+  "limit": 8192,
+  "utc": "2026-12-14T17:45:59.665994+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3154,
+  "answer": "Ispravak — ponovna prijava nije potrebna\n\n- Povlačimo pogrešnu jutarnju uputu da se svi ponovno prijave do petka. Postojeće prijave se čuvaju. Potvrda primitka nije potvrda upisa.\n- Ako nemate potvrdu primitka, do četvrtka 12. lipnja u 16 sati pošaljite samo šifru prijave na provjera@primjer.test, bez priloga.\n- Iznimka: prijave predane na šalteru 10. lipnja nakon 15 sati ured će sam provjeriti i bez potvrde primitka. Iznimka ne vrijedi za predaje točno u 15 sati.",
+  "finish": "stop",
+  "inp": 226,
+  "out": 160,
+  "usd": 0.008208,
+  "completed_utc": "2026-12-14T17:46:02.821785+00:00",
+  "response_sha256": "bc0a8c830fc409e13ecbbf24c1155b2de3c289848001ac7d5b40d631d813f7de",
+  "response_id_sha256": "c06b39af7cfc649c5f3066446fefe0f939e96b0dd4f56603f1c1a17fba314689",
+  "answer_sha256": "64c87e5d1fc795444c68a2e081c642d0f1b2f0750fd45d34b3f566be3373d366"
+}

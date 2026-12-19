@@ -1,0 +1,22 @@
+{
+  "label": "E021",
+  "code": "R01",
+  "task": "K1",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "58478ddce732c2bb8a2e42d20dc70a11c337362a5564b9f52eddd988f55e9bfc",
+  "limit": 8192,
+  "utc": "2026-12-14T17:53:27.984240+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4042,
+  "answer": "def load(rows, lo, hi):\n    latest = {}\n    for id, rev, start, end, weight in rows:\n        if id not in latest or rev >= latest[id][0]:\n            latest[id] = (rev, start, end, weight)\n    events = {lo: 0, hi: 0}\n    for rev, start, end, weight in latest.values():\n        if weight is None:\n            continue\n        a, b = max(lo, start), min(hi, end)\n        if a < b:\n            events[a] = events.get(a, 0) + weight\n            events[b] = events.get(b, 0) - weight\n    current, peak, first, duration, prev = 0, 0, lo, 0, lo\n    for t in sorted(events):\n        if current > peak:\n            peak, first, duration = current, prev, t - prev\n        elif current == peak:\n            duration += t - prev\n        current += events[t]\n        prev = t\n    return peak, first, duration",
+  "finish": "stop",
+  "inp": 295,
+  "out": 229,
+  "usd": 0.01152,
+  "completed_utc": "2026-12-14T17:53:32.028483+00:00",
+  "response_sha256": "b73e0890a385ff1f1d23d855f00ff2b157f8bc72744bc74ab9a4438aa21e9e0d",
+  "response_id_sha256": "1ef3cd362dcc60b22dc2ef502bb6dbd8f5835fb726f277147e612432f865f07f",
+  "answer_sha256": "792c4e820765ba91a45431cd4030541283d44521e4af45ddfc686a4700eb848e"
+}

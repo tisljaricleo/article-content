@@ -1,0 +1,16 @@
+{
+  "label": "A124",
+  "code": "M08",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:06:44.648147+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2804,
+  "answer": "{\n  \"room\": 7,\n  \"seats\": null\n}",
+  "finish": "stop",
+  "inp": 138,
+  "out": 17,
+  "usd": 0.0001628
+}

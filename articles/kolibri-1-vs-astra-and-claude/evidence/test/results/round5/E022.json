@@ -1,0 +1,22 @@
+{
+  "label": "E022",
+  "code": "M01",
+  "task": "K1",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "b66402ea18d15a375175a692f4a1dbacccbadd3be2e8b793939c1499e79a0cff",
+  "limit": 8192,
+  "utc": "2026-12-14T17:53:32.286202+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 73952,
+  "answer": "def load(rows, lo, hi):\n    best = {}\n    for _, (rid, rev, s, e, w) in enumerate(rows):\n        if rid not in best or rev >= best[rid][0]: best[rid] = (rev, s, e, w)\n    recs = [(s, e, w) for rev, s, e, w in best.values() if w is not None]\n    cur = sum(w for s, e, w in recs if s <= lo < e)\n    ev = []\n    for s, e, w in recs:\n        if lo < s < hi: ev.append((s, w))\n        if lo < e < hi: ev.append((e, -w))\n    ev.sort()\n    mx, first, tot, prev, i = -1, lo, 0, lo, 0\n    while i < len(ev):\n        t = ev[i][0]; d = t - prev\n        if cur > mx: mx, first, tot = cur, prev, d\n        elif cur == mx: tot += d\n        delta = 0\n        while i < len(ev) and ev[i][0] == t: delta += ev[i][1]; i += 1\n        cur += delta; prev = t\n    d = hi - prev\n    if cur > mx: mx, first, tot = cur, prev, d\n    elif cur == mx: tot += d\n    return (mx, first, tot)",
+  "finish": "stop",
+  "inp": 327,
+  "out": 8174,
+  "usd": 0.019133729999999998,
+  "completed_utc": "2026-12-14T17:54:46.240269+00:00",
+  "response_sha256": "3ff43d6b9c9cffb038fc381425772e965b27df36481062bd5f5258718ac73d06",
+  "response_id_sha256": "d7efb0d7c0fa367204c835202987694db9024c7cd090b403091e0ace074e6c52",
+  "answer_sha256": "0b8d64aebfe58e65be17b32f73ceca44bbc70e87f76df4962e5f8e37d08ce9d8"
+}

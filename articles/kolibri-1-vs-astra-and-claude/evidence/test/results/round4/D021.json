@@ -1,0 +1,19 @@
+{
+  "label": "D021",
+  "code": "R01",
+  "task": "I1",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B042",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "c8f9e4e2af7484e993d99f64fb397284a80516cee82a27e3d1d0d90c885a7d2a",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:46.607834+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3125,
+  "answer": "- [A] Zona mjere: 34 − 42 = **−8 minuta**.\n- [B] Usporedna zona: 34 − 39 = **−5 minuta**.\n- Razlika promjena: −8 − (−5) = **−3 minute**.\n\nTvrdnja Grada nije dokazana. Putovanje se skratilo za osam minuta, ali se i u usporednoj zoni skratilo za pet. Uzročno tumačenje razlike zahtijeva pretpostavku paralelnih trendova: bez pilota obje bi zone imale jednaku promjenu. [C] Dodatni izlaz mogao je neovisno skratiti putovanje. Jedno mjerenje prije i nakon ne omogućuje provjeru paralelnih trendova.",
+  "finish": "stop",
+  "inp": 208,
+  "out": 175,
+  "usd": 0.008664
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A212",
+  "code": "M06",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:14:35.759907+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2416,
+  "answer": "[\"Ana\",\"Cvita\",\"Borna\",\"Dino\"]",
+  "finish": "stop",
+  "inp": 96,
+  "out": 218,
+  "usd": 0.00013743999999999999
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A352",
+  "code": "M03",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:24:25.109888+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 2682,
+  "answer": "Zahtjev možete riješiti s ovim SQL upitom u PostgreSQL-u:\n\n```sql\nSELECT\n    route,\n    COUNT(*) AS n\nFROM\n    trips\nWHERE\n    delay_min > 5\nGROUP BY\n    route\nHAVING\n    COUNT(*) >= 2\nORDER BY\n    n DESC,\n    route ASC\nLIMIT 7;\n```\n\nOvaj upit:\n1. Filtrira samo one redove gdje je `delay_min` strogo veći od 5 minuta\n2. Grupira po `route` i broji kašnjenja za svaku rutu\n3. Filtrira samo one rute s najmanje 2 kašnjenja (HAVING COUNT(*) >= 2)\n4. Sortira rezultate po broju kašnjenja silazno, a zatim po ruti uzlazno\n5. Vraća samo 7 redova (LIMIT 7)",
+  "finish": "stop",
+  "inp": 82,
+  "out": 206,
+  "usd": 6.336e-05
+}

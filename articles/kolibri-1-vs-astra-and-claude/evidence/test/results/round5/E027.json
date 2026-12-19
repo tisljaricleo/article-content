@@ -1,0 +1,22 @@
+{
+  "label": "E027",
+  "code": "M06",
+  "task": "H2",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "e9dc979744085cea9d2a02a1b58118b1a834828ef3fe797cd7c8869a28e95954",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:15.926157+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 10614,
+  "answer": "Službeno je potvrđeno da je Iva 8. svibnja od Ane primila tri potpisana nacrta i jedan nepotpisani prilog. Ana tvrdi da je 9. svibnja poslala ispravak samo drugog nacrta, dok Iva ne osporava slanje, ali kaže da do podneva 10. svibnja nije dobila taj ispravak. Neovisna provjera slanja i primitka još traje, pa se o slanju izričito ne donosi zaključak.",
+  "finish": "stop",
+  "inp": 280,
+  "out": 971,
+  "usd": 0.00058856,
+  "completed_utc": "2026-12-14T17:57:26.542345+00:00",
+  "response_sha256": "63a1e2e4b1e4c80c7b2158f6e7c85d3d4653271e6a0d75b73042028dfc39efc9",
+  "response_id_sha256": "dcb94bb3a55aed0510a45fcfb38dbdd4a22dbb930d65ccce6b0db899f50b7e01",
+  "answer_sha256": "79d9ce84e8aac62d78549718b55eeb7914d531b678774818e92e0c23704228fc"
+}

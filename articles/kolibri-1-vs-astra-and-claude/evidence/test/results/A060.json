@@ -1,0 +1,16 @@
+{
+  "label": "A060",
+  "code": "M02",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:01:20.745390+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 839,
+  "answer": "Complete the form correctly for reimbursement. Approval is not automatic.",
+  "finish": "stop",
+  "inp": 51,
+  "out": 15,
+  "usd": 1.8315e-05
+}

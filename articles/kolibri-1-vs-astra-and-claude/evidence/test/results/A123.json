@@ -1,0 +1,16 @@
+{
+  "label": "A123",
+  "code": "M05",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:06:42.769183+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1519,
+  "answer": "\n\n{\"room\":7,\"seats\":null}",
+  "finish": "stop",
+  "inp": 121,
+  "out": 117,
+  "usd": 0.00014089803999999998
+}

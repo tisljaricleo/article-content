@@ -1,0 +1,16 @@
+{
+  "label": "A122",
+  "code": "R01",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:06:39.895577+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2514,
+  "answer": "{\"room\":7,\"seats\":null}",
+  "finish": "stop",
+  "inp": 77,
+  "out": 14,
+  "usd": 0.001176
+}

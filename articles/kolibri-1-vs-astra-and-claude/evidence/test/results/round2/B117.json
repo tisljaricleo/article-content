@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B117",
+  "task": "K5",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:58:42.223461+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3719,
+  "answer": "function peak(events, width) {\n  const counts = new Map();\n  let left = 0, right = 0, max = 0, earliest = null;\n  while (right < events.length) {\n    const t = events[right][0];\n    while (left < right && events[left][0] <= t - width) {\n      const user = events[left++][1];\n      const count = counts.get(user) - 1;\n      if (count === 0) counts.delete(user);\n      else counts.set(user, count);\n    }\n    while (right < events.length && events[right][0] === t) {\n      const user = events[right++][1];\n      counts.set(user, (counts.get(user) || 0) + 1);\n    }\n    if (counts.size > max) { max = counts.size; earliest = t; }\n  }\n  return [max, earliest];\n}",
+  "finish": "stop",
+  "inp": 156,
+  "out": 195,
+  "usd": 0.009048
+}

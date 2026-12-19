@@ -1,0 +1,16 @@
+{
+  "label": "A300",
+  "code": "M06",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:21:08.663658+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2411,
+  "answer": "Aritmetička sredina je 12, a medijan 4. Medijan bolje opisuje tipično čekanje jer je otporan na ekstremnu vrijednost 44.",
+  "finish": "stop",
+  "inp": 105,
+  "out": 224,
+  "usd": 0.00014224000000000002
+}

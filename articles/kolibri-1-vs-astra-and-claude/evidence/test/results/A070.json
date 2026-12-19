@@ -1,0 +1,16 @@
+{
+  "label": "A070",
+  "code": "R02",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:01:55.528159+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1029,
+  "answer": "Iva – očistiti podatke – do srijede\nMarko – poslati nacrt – do petka",
+  "finish": "stop",
+  "inp": 122,
+  "out": 34,
+  "usd": 0.002336
+}

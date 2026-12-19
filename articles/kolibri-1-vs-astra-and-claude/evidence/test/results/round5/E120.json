@@ -1,0 +1,22 @@
+{
+  "label": "E120",
+  "code": "R01",
+  "task": "K5",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "31e9b4bbf5a61be0c11ce9049a2ae0aea3db74ee087416a1689427a02bdfaef9",
+  "limit": 8192,
+  "utc": "2026-12-14T18:25:44.933147+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 5544,
+  "answer": "function peak(events, width, k) {\n  const counts = new Map(), seen = new Set();\n  let left = 0, right = 0, active = 0;\n  let best = 0, earliest = null, ties = 0;\n  while (right < events.length) {\n    const t = events[right][0];\n    while (left < right && t - events[left][0] >= width) {\n      const s = events[left][0];\n      seen.clear();\n      while (left < right && events[left][0] === s) seen.add(events[left++][1]);\n      for (const user of seen) {\n        const c = counts.get(user);\n        if (c === k) active--;\n        if (c === 1) counts.delete(user);\n        else counts.set(user, c - 1);\n      }\n    }\n    seen.clear();\n    while (right < events.length && events[right][0] === t) seen.add(events[right++][1]);\n    for (const user of seen) {\n      const c = (counts.get(user) || 0) + 1;\n      counts.set(user, c);\n      if (c === k) active++;\n    }\n    if (active > best || ties === 0) {\n      best = active;\n      earliest = t;\n      ties = 1;\n    } else if (active === best) ties++;\n  }\n  return [best, earliest, ties];\n}",
+  "finish": "stop",
+  "inp": 202,
+  "out": 327,
+  "usd": 0.014696,
+  "completed_utc": "2026-12-14T18:25:50.478712+00:00",
+  "response_sha256": "bbe9cac5098cef6303bfd8f08bbc250baf3b72419151294c7f697decc197629f",
+  "response_id_sha256": "3efa0a4f8bfb7f9cbb331f549b731842da5118381e59d23755a1225ebb11761c",
+  "answer_sha256": "4d4d11be8e3dbd99d066c1c957f6ec985b2cdb9cd48a8adc91e4227565906271"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A365",
+  "code": "M04",
+  "task": "K4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:25:36.634846+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 773,
+  "answer": "```json\n[1, 2, 2]\n```",
+  "finish": "stop",
+  "inp": 60,
+  "out": 14,
+  "usd": 1.2210000000000002e-05
+}

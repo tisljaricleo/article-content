@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B088",
+  "task": "P2",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:55:06.849100+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 9096,
+  "answer": "```json\n{\n  \"dani\": [\"pon\", \"sri\", \"pet\", \"ned\"],\n  \"n1\": 200,\n  \"n2\": 200,\n  \"pct1\": 5.00,\n  \"pct2\": 4.00,\n  \"delta_pb\": -1.00\n}\n```",
+  "finish": "stop",
+  "inp": 294,
+  "out": 744,
+  "usd": 0.00194502
+}

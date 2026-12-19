@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B093",
+  "task": "P4",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:55:45.815682+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 5022,
+  "answer": "{\"k1\": [4, 2, 2], \"k2\": [3, 2, 1], \"zajedno_pct\": 42.86}",
+  "finish": "stop",
+  "inp": 268,
+  "out": 474,
+  "usd": 0.0013013000000000002
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A062",
+  "code": "M03",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:01:24.722583+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 990,
+  "answer": "**\"Submit your form correctly first—we’ll review it, but we can’t promise payment.\"** (24 words)",
+  "finish": "stop",
+  "inp": 39,
+  "out": 26,
+  "usd": 1.43e-05
+}

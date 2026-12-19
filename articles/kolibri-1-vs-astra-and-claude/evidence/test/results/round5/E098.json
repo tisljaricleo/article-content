@@ -1,0 +1,22 @@
+{
+  "label": "E098",
+  "code": "R01",
+  "task": "H5",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "8e3fee83e4e636154978346ebb3d624c944f90e1c88f1008b09e1a6c55b1068d",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:08.279068+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3273,
+  "answer": "Your 75-minute delay qualifies for an exception to the sale fare’s non-refundable rule. Your request had to arrive before Wednesday 10:15, 12 hours after notification and earlier than the rescheduled 10:25 departure. You submitted it at 10:09, with 6 minutes to spare.\n\nEach cancelled fare was €42 − €10 coupon share = €32. The 80% refund (€25.60) is capped at €25. Adding the €6 seat reservation brings your total refund to **€62 for two travellers**.\n\nThe €9 booking fee remains non-refundable. The third ticket is unchanged.",
+  "finish": "stop",
+  "inp": 197,
+  "out": 132,
+  "usd": 0.006856,
+  "completed_utc": "2026-12-14T18:16:11.555120+00:00",
+  "response_sha256": "df44233c5f2e0a24815fceefa39cae4bb1a21a45de34652ac274708bf7bae43e",
+  "response_id_sha256": "bdcbdef566716ec0b6b3a07cd3aa9b81a26605367deaa0fd44366808c64904c3",
+  "answer_sha256": "e4a2bd64fc204f1c168c6edd54c27344989dd273dbff08c8a774f70b8d36bd08"
+}

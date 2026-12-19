@@ -1,0 +1,22 @@
+{
+  "label": "E077",
+  "code": "M06",
+  "task": "D4",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "595951dac75c19bb2a29b145ff4aaf28a83cd5a043ee3124899b6600ed883a2f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:11:44.181650+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 20442,
+  "answer": "X: 9.000 €; [A] traži tablicu, inače 3 ponude i pisano odobrenje uprave. [B] za potvrđenu hitnost dopušta 2 ponude, odobrenje uprave ostaje. [C] se ne primjenjuje jer [D] isključuje C za hitno sveučilišno ≥9.000; zato 2 ponude, odobrenje uprave, tablica.\nY: 8.700 €; [A] traži tablicu, 3 ponude i odobrenje uprave (≥8.000). [C] jer sveučilišno <10.000 i [A] traži odobrenje: umjesto uprave potpis voditelja projekta. Zato 3 ponude, potpis voditelja, tablica.",
+  "finish": "stop",
+  "inp": 456,
+  "out": 2740,
+  "usd": 0.0016073600000000002,
+  "completed_utc": "2026-12-14T18:12:04.625065+00:00",
+  "response_sha256": "d16343a6e2244cc914a7cc5d8c8043804f41ce646de086e335eff2ee17fa3301",
+  "response_id_sha256": "b0a99fb538efc534197ab72c50fe183176a95aa31c1455c254f9b7f05f98546a",
+  "answer_sha256": "437bd75ba24fc5629a052b8a23a8c5932b2e3e1b40eb62847356619cd5eb7704"
+}

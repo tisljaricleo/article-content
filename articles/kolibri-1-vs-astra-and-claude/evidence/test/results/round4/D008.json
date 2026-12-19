@@ -1,0 +1,19 @@
+{
+  "label": "D008",
+  "code": "R02",
+  "task": "H4",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B016",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "01d255f175ffe2ec208b5eca3031e234bba0c2e9736bf544c4135e08b3d811ae",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:14.360147+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2502,
+  "answer": "- Naslov je netočan: broj pritužbi porastao je sa 120 na 144 (+20 %), dok je udio pao s 5 % na 4 % vožnji, tj. za 1 postotni bod ili 20 % relativno.\n- Pad udjela ne smije se pripisati pravilima: uspoređena su samo dva razdoblja, bez kontrolne skupine, pa su mogući i drugi uzroci, primjerice veći broj vožnji ili sezonski učinci.",
+  "finish": "stop",
+  "inp": 225,
+  "out": 168,
+  "usd": 0.00852
+}

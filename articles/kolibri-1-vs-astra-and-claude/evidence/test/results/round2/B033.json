@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B033",
+  "task": "D4",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:49:19.056810+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2745,
+  "answer": "**Broje se:** 3., 10., 11., 12. i 13. lipnja.\n\n**Rok:** petak 13. lipnja u 16:00. Predaja u 16:01 je **nepravodobna**.\n\n**Obrazloženje:**\n- [A] Dan primitka (2. 6.) ne broji se; rok istječe u 16:00 petog dana.\n- [B] Mirovanje traje od početka 4. 6. do kraja 9. 6., uključivo; ostaju četiri dana.\n- [C] 6. 6. je neradan, ali ionako pada u mirovanje; 10.–13. 6. su radni dani.",
+  "finish": "stop",
+  "inp": 353,
+  "out": 215,
+  "usd": 0.011424
+}

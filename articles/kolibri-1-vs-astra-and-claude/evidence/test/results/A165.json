@@ -1,0 +1,16 @@
+{
+  "label": "A165",
+  "code": "M01",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:10:50.606042+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7861,
+  "answer": "Studija B je korisnija. Stopa A: 80% (8/10), stopa B: 65% (130/200). A ima malen, samostalno odabran uzorak s pristranošću, dok je B nasumičan i veći, pa je procjena pouzdanija.",
+  "finish": "stop",
+  "inp": 113,
+  "out": 758,
+  "usd": 0.00183799
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E023",
+  "code": "M06",
+  "task": "K1",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "46fbe69a93149d8bb23f51817e577c5cd3ca1abe474d9f5cee1b38c4c12ed075",
+  "limit": 8192,
+  "utc": "2026-12-14T17:54:46.497248+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 129856,
+  "answer": "def load(rows,lo,hi):\n    d={}\n    for ident,rev,s,e,w in rows:\n        old=d.get(ident)\n        if old is None or rev>=old[0]: d[ident]=(rev,s,e,w)\n    ev={}\n    for _,s,e,w in d.values():\n        if w is not None:\n            a=s if s>lo else lo; b=e if e<hi else hi\n            if a<b:\n                ev[a]=ev.get(a,0)+w; ev[b]=ev.get(b,0)-w\n    ev[lo]=ev.get(lo,0); ev[hi]=ev.get(hi,0)\n    ts=sorted(ev); cur=0; best=None; bt=lo; dur=0\n    for i,t in enumerate(ts):\n        cur+=ev[t]\n        if i+1<len(ts):\n            nt=ts[i+1]\n            if nt>t:\n                if best is None or cur>best: best,bt,dur=cur,t,nt-t\n                elif cur==best: dur+=nt-t\n    return (best,bt,dur)",
+  "finish": "stop",
+  "inp": 373,
+  "out": 5977,
+  "usd": 0.0034068,
+  "completed_utc": "2026-12-14T17:56:56.356076+00:00",
+  "response_sha256": "7df2f3cfe966ad938e3c7e6817fe0f435365a46359ba3b36d6d315ee18d54575",
+  "response_id_sha256": "7e2fd860a6e0072a57e8f0a1252644035a0b2e2c7e13ec7878db9c798df5aebb",
+  "answer_sha256": "a53b8450021576dee8a14a9b51bc0bb6abb01ca11f76ede36d636e4ad10d4cb1"
+}

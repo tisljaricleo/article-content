@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B119",
+  "task": "K5",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:59:01.873634+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3988,
+  "answer": "function peak(events, width) {\n  const counts = new Map();\n  let best = 0, bestT = null, left = 0, i = 0;\n  const n = events.length;\n  while (i < n) {\n    const t = events[i][0];\n    while (i < n && events[i][0] === t) {\n      const u = events[i++][1];\n      counts.set(u, (counts.get(u) || 0) + 1);\n    }\n    while (events[left][0] <= t - width) {\n      const u = events[left++][1], c = counts.get(u) - 1;\n      if (c) counts.set(u, c); else counts.delete(u);\n    }\n    if (counts.size > best) {\n      best = counts.size;\n      bestT = t;\n    }\n  }\n  return [best, bestT];\n}",
+  "finish": "stop",
+  "inp": 235,
+  "out": 248,
+  "usd": 0.0118
+}

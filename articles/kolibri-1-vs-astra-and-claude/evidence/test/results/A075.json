@@ -1,0 +1,16 @@
+{
+  "label": "A075",
+  "code": "M02",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:02:09.576732+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 983,
+  "answer": "- Iva – očistiti podatke – do srijede\n- Marko – poslati nacrt – do petka",
+  "finish": "stop",
+  "inp": 93,
+  "out": 27,
+  "usd": 3.3165e-05
+}

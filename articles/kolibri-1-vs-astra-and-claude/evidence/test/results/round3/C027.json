@@ -1,0 +1,19 @@
+{
+  "label": "C027",
+  "code": "M06",
+  "task": "I4",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B055",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "21b9f48f753b3ba1d573797b1ab471890f0f553884259f913147c935b59390f7",
+  "limit": 8192,
+  "utc": "2026-12-14T17:13:01.085453+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 4662,
+  "answer": "Jedinica dodjele je vozač (klaster polazaka), ne polazak. 120 vozača nasumično 1:1 na novu obuku odmah ili odgođenu obuku nakon zajedničkih 12 tjedana promatranja; raspored linija ostaje nepromijenjen. Ishod: udio polazaka zakašnjelih >5 min po vozaču i razdoblju. Analiza: mješoviti logistički model s nasumičnim efektom vozača, razdobljem, skupinom i interakcijom skupina×razdoblje. Vozače koji ne dođu na obuku zadržati u izvornoj skupini (ITT); dodatno per-protocol/CACE.",
+  "finish": "stop",
+  "inp": 282,
+  "out": 428,
+  "usd": 0.00028480000000000004
+}

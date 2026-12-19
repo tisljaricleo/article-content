@@ -1,0 +1,19 @@
+{
+  "label": "C020",
+  "code": "M01",
+  "task": "D5",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B040",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "537352f00b492b8483cb8db6c071f8f67f5645ebea980a782342f8234abaf3e8",
+  "limit": 8192,
+  "utc": "2026-12-14T17:10:45.614317+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 9276,
+  "answer": "{\"region\":\"EU\",\"retries\":3,\"logging\":true,\"timeout_s\":null}",
+  "finish": "stop",
+  "inp": 208,
+  "out": 709,
+  "usd": 0.00179795
+}

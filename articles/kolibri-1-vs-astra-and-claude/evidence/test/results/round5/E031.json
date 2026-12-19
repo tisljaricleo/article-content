@@ -1,0 +1,22 @@
+{
+  "label": "E031",
+  "code": "M06",
+  "task": "D2",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "9cdc3d9a9db95d5e8d713c34de898c38f057608da823ea5ecd45e357ae292daa",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:43.180514+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 25634,
+  "answer": "Tin | provjera podataka | do četvrtka u 9\nEna | slanje izvješća uredu | u petak u 12\nBorna | slanje podsjetnika | u petak u 15 ako do tada nema pisane potvrde ureda\nNika | objava sažetka | nakon pisane potvrde ureda",
+  "finish": "stop",
+  "inp": 431,
+  "out": 2463,
+  "usd": 0.0014482400000000002,
+  "completed_utc": "2026-12-14T17:58:08.802774+00:00",
+  "response_sha256": "659e7014bd4b5046c8681e8f31a4b979f14b54789b18f59fb89fa3a9c43bfcd4",
+  "response_id_sha256": "49ace3c32d4dc57775b6fcaade67db0d95a39374f601e9819d22265cc4e7cd6f",
+  "answer_sha256": "7254ebd37a81c3106780ca3a78d190422591701d94972acb89ad6352535f39ff"
+}

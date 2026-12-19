@@ -1,0 +1,16 @@
+{
+  "label": "A387",
+  "code": "M09",
+  "task": "K5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:27:08.610442+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 4118,
+  "answer": "function unique(xs) { const seen = new Set(); return xs.filter(s => !seen.has(s)).sort(); }",
+  "finish": "stop",
+  "inp": 104,
+  "out": 26,
+  "usd": 1.5600000000000003e-05
+}

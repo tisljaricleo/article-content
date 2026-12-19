@@ -1,0 +1,16 @@
+{
+  "label": "A379",
+  "code": "R01",
+  "task": "K5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:26:39.843948+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1792,
+  "answer": "function unique(xs) {\n  return [...new Set(xs)];\n}",
+  "finish": "stop",
+  "inp": 47,
+  "out": 17,
+  "usd": 0.001056
+}

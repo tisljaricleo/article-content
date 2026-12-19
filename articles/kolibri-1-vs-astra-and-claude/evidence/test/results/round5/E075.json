@@ -1,0 +1,22 @@
+{
+  "label": "E075",
+  "code": "M06",
+  "task": "H4",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "4bf4b16c602e50f956951ebd3abc8672adbf48f03ddd04d91f5bb0d057888897",
+  "limit": 8192,
+  "utc": "2026-12-14T18:11:29.691903+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 11032,
+  "answer": "Naslov: Svaki četvrti jedinstveni posjetitelj u veljači bio je povratnik, ne svaki drugi.\nObrazloženje: Stopa povratnika pala je s 30,0% (120/400) na 25,0% (150/600): −5,0 postotnih bodova, relativno −16,7%; broj povratnika porastao je 25,0%. Naslov brka 450/900 posjeta povratnika s udjelom povratnika među jedinstvenim posjetiteljima. Uzročnost kampanje nije dokazana zbog istodobnog besplatnog ulaza za škole i drugih čimbenika.",
+  "finish": "stop",
+  "inp": 300,
+  "out": 1680,
+  "usd": 0.0009888,
+  "completed_utc": "2026-12-14T18:11:40.725435+00:00",
+  "response_sha256": "6270f4b76adb62fb2944af8dba43371b786bbfb567b29cc8afb5472c2de3d280",
+  "response_id_sha256": "cda47895117037e6c07af2975090cfb5a55f5b9686ce0bdc10aed6ef856a162c",
+  "answer_sha256": "66a5e26a286a5c5c255c973b14cdb2367b5fbc2aa9452a8b07a67b15584088df"
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C039",
+  "code": "M06",
+  "task": "L5",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B078",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "40b58098057576bfdb191b7c8d4e659ef878d3f1722d6bad6c7d6ee7a281286b",
+  "limit": 8192,
+  "utc": "2026-12-14T17:15:20.895595+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 12001,
+  "answer": "{\"eliminated\":[\"D\",\"C\"],\"after_first\":{\"A\":38,\"B\":37,\"C\":22},\"final\":{\"A\":48,\"B\":47},\"exhausted\":5,\"minimum\":48,\"winner\":\"A\"}",
+  "finish": "stop",
+  "inp": 193,
+  "out": 1859,
+  "usd": 0.0010719200000000003
+}

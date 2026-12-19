@@ -1,0 +1,16 @@
+{
+  "label": "A234",
+  "code": "R01",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:16:42.567802+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1861,
+  "answer": "\\(v_{\\text{prosjek}} = \\frac{100 + 100}{100/50 + 100/100} = \\frac{200}{3} \\approx \\mathbf{66{,}67\\ \\text{km/h}}\\)",
+  "finish": "stop",
+  "inp": 60,
+  "out": 56,
+  "usd": 0.00272
+}

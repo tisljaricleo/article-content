@@ -1,0 +1,16 @@
+{
+  "label": "A189",
+  "code": "M10",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:12:39.392731+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3885,
+  "answer": "The 80% (80 out of 100) reflects only a 20% sample (100/500), so the claim overstates overall support significantly. The key limitation is the small, non-representative sample size.",
+  "finish": "stop",
+  "inp": 1110,
+  "out": 57,
+  "usd": 0.0004668
+}

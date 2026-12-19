@@ -1,0 +1,19 @@
+{
+  "label": "C022",
+  "code": "M06",
+  "task": "I1",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B043",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "2f14e20c3c70413f3709641d2808270bddbc10974ad01958dd1ccfe82947a6b7",
+  "limit": 8192,
+  "utc": "2026-12-14T17:11:08.906781+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 5831,
+  "answer": "U [A] promjena je −8 min; u [B] −5 min; razlika promjena = −3 min (zona mjere dodatno brža). Tvrdnja o 8 min je prejaka: sirovi pad ne dokazuje smanjenje gužve. Uzročno tumačenje traži pretpostavku paralelnih trendova (bez mjere pad bi bio kao u B). Prijetnja je [C]: novi izlaz u istoj zoni i tjednu može objasniti dodatnih 3 min, pa dokaz uzročnosti nije čvrst.",
+  "finish": "stop",
+  "inp": 273,
+  "out": 734,
+  "usd": 0.00045472000000000004
+}

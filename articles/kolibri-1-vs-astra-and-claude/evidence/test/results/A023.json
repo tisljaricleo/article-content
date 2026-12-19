@@ -1,0 +1,16 @@
+{
+  "label": "A023",
+  "code": "M02",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T15:58:33.298152+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 791,
+  "answer": "Ne znam dali će mo stići na sastanak u Rijeci, ali bismo se rado uključili online.",
+  "finish": "stop",
+  "inp": 72,
+  "out": 28,
+  "usd": 3.036e-05
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A304",
+  "code": "M01",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:21:19.003397+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7239,
+  "answer": "Aritmetička sredina iznosi 12 minuta, medijan 4 minute. Medijan bolje opisuje tipično čekanje jer sredinu remeti ekstremna vrijednost 44.",
+  "finish": "stop",
+  "inp": 85,
+  "out": 745,
+  "usd": 0.0017864
+}

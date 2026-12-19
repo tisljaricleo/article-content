@@ -1,0 +1,22 @@
+{
+  "label": "E008",
+  "code": "R02",
+  "task": "D1",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "a637059932b9498f9328673bbb2abefce75061c43a245af71d29d35f59c6019a",
+  "limit": 8192,
+  "utc": "2026-12-14T17:48:01.615222+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3810,
+  "answer": "P: usluga 31. svibnja, vrijedi A. Jedinice iznad 10: 25 ×3 = 75; član 20% popusta → 60; ukupno 100; ograničenje 90; minus 8 = 82. (C se ne primjenjuje jer je usluga prije 1. lipnja.)\n\nQ: 1. lipnja, B. Iznad 12: 15 × 4 = 60; član → 48; ukupno 88; ograničenje 90 → 88; minus 6 = 82.\n\nR: 2. lipnja, škola. Iznad 12: 18×4 = 72; prepolovljeno 36; ukupno 76; ograničenje 70; minus 5 = 65.\n\nS: 5. lipnja, škola, nečlan. Iznad 12: 4×4 = 16; prepolovljeno 8; ukupno 48; ograničenje 70; minus 50 → 0.\n\nUkupno: 82+82+65+0 = 229.\n\n{\"P\":82,\"Q\":82,\"R\":65,\"S\":0,\"ukupno\":229}",
+  "finish": "stop",
+  "inp": 487,
+  "out": 356,
+  "usd": 0.018136,
+  "completed_utc": "2026-12-14T17:48:05.427118+00:00",
+  "response_sha256": "ea4a102f7f96c8e1869db457a6eb5b3c068d90068b4dd9471b8ba8d6b760c427",
+  "response_id_sha256": "c6197ecb31b88de8646a685139166480bf27cc49332f344bfa87b5aeebc66bf3",
+  "answer_sha256": "794038fa66476f4159d591c294b45bb3c292c0f4fa57b56df9415932753fbcb1"
+}

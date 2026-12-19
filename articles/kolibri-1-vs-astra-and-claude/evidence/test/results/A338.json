@@ -1,0 +1,16 @@
+{
+  "label": "A338",
+  "code": "M04",
+  "task": "K1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:23:51.192564+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1043,
+  "answer": "```python\ndef pozitivni(xs):\n    return sum(x for x in xs if x is not None and x > 0)\n```",
+  "finish": "stop",
+  "inp": 72,
+  "out": 30,
+  "usd": 1.6830000000000003e-05
+}

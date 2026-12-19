@@ -1,0 +1,16 @@
+{
+  "label": "A147",
+  "code": "R01",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:09:33.429199+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1328,
+  "answer": "{\"godina\":2025,\"doi\":null}",
+  "finish": "stop",
+  "inp": 85,
+  "out": 15,
+  "usd": 0.00128
+}

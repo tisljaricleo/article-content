@@ -1,0 +1,22 @@
+{
+  "label": "E012",
+  "code": "M01",
+  "task": "I1",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "fd2f7f4766ae40554e674fc0cd320eeb469606a98526d1823e89214a668775e5",
+  "limit": 8192,
+  "utc": "2026-12-14T17:48:34.332673+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 20908,
+  "answer": "Prema [A], među praćenima: novo 144/180 = 80%, staro 126/150 = 84%, razlika novo − staro = −4 postotna boda. Prema [B], za sve dodijeljene: novo može biti 144–164 uspjeha (72–82%), staro 126–176 (63–88%), pa razlika leži u [72−88, 82−63] = [−16, +19] postotnih bodova. Donju granicu daje nijedan nestali u novom i svi u starom; gornju svi nestali u novom i nijedan u starom. Ako je u novoj među nestalima uspjelo 10, novo ima 154; staro treba >154, dakle najmanje 155, tj. 29 nestalih. Iz samih [A] i [B] smjer razlike za sve nije poznat.",
+  "finish": "stop",
+  "inp": 248,
+  "out": 1605,
+  "usd": 0.0038985100000000004,
+  "completed_utc": "2026-12-14T17:48:55.242436+00:00",
+  "response_sha256": "283ee1ee99777c16b9ba3e47177d26fa2bcd4d4f6c16d0553cee7684249dd724",
+  "response_id_sha256": "732c10c7f14cfd29cb2980178115d9c7d5582ff5339b05fc335ae3fa36a7dd04",
+  "answer_sha256": "4134aba3c1b4eb7545ee98cea82a2d12c9c7c360637274e4da4c74ae516997bd"
+}

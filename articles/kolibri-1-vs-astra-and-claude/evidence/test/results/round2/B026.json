@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B026",
+  "task": "D2",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:48:59.172041+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3584,
+  "answer": "Dora | preuzeti popis | ponedjeljak do 12 sati\nLuka | zatražiti pisanu suglasnost | ponedjeljak do 16 sati\nLuka | objaviti kartu | nakon pisane suglasnosti",
+  "finish": "stop",
+  "inp": 301,
+  "out": 829,
+  "usd": 0.0005124000000000001
+}

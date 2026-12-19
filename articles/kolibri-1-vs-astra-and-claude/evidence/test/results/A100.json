@@ -1,0 +1,16 @@
+{
+  "label": "A100",
+  "code": "R02",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:04:32.670356+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1399,
+  "answer": "Plaćate 54 EUR: 25 primjeraka × 2 EUR = 50 EUR, plus 4 EUR dostave. Iako naručujete više od 20 primjeraka, popust od 10 % se ne primjenjuje jer je narudžba hitna.",
+  "finish": "stop",
+  "inp": 159,
+  "out": 94,
+  "usd": 0.005032
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B075",
+  "task": "L4",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:53:58.404666+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3820,
+  "answer": "{\"put\":[\"B\",\"F\"],\"eur\":8,\"dolazak\":\"09:10\"}",
+  "finish": "stop",
+  "inp": 479,
+  "out": 316,
+  "usd": 0.016472
+}

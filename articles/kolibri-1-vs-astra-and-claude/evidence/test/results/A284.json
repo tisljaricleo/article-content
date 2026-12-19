@@ -1,0 +1,16 @@
+{
+  "label": "A284",
+  "code": "M10",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:19:51.559644+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3305,
+  "answer": "```json\n{\n  \"A\": 17,\n  \"B\": 8,\n  \"C\": 0\n}\n```",
+  "finish": "stop",
+  "inp": 1151,
+  "out": 35,
+  "usd": 0.00047440000000000004
+}

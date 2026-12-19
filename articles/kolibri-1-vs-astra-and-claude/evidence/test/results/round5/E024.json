@@ -1,0 +1,22 @@
+{
+  "label": "E024",
+  "code": "R02",
+  "task": "K1",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "82c5bfa6f4e0978021113a0332046eb4b2f16bd455c1c4684bd7f926ae3723ab",
+  "limit": 8192,
+  "utc": "2026-12-14T17:56:56.612240+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3443,
+  "answer": "def load(rows, lo, hi):\n    best = {}\n    for i, rev, s, e, w in rows:\n        if i not in best or rev >= best[i][0]:\n            best[i] = (rev, s, e, w)\n    d = {}\n    for rev, s, e, w in best.values():\n        if w is not None:\n            s, e = max(s, lo), min(e, hi)\n            if s < e:\n                d[s] = d.get(s, 0) + w\n                d[e] = d.get(e, 0) - w\n    d[lo] = d.get(lo, 0)\n    d[hi] = d.get(hi, 0)\n    ts = sorted(d)\n    m, first, dur, cur = -1, lo, 0, 0\n    for a, b in zip(ts, ts[1:]):\n        cur += d[a]\n        if cur > m:\n            m, first, dur = cur, a, b - a\n        elif cur == m:\n            dur += b - a\n    return (m, first, dur)",
+  "finish": "stop",
+  "inp": 457,
+  "out": 318,
+  "usd": 0.016376,
+  "completed_utc": "2026-12-14T17:57:00.057095+00:00",
+  "response_sha256": "eda3f1a3673e986085ff73fc9afcbbd3ed25d9836a5fc776c610acd72d62b581",
+  "response_id_sha256": "d08b76980ff0c0d2f83d6dde74375bcc76cbf04dae075a4346fec841ae54ce08",
+  "answer_sha256": "2636420c3242807b76b761562ce6d9fd5dd6f07b0d2b4d28378419eff9113241"
+}

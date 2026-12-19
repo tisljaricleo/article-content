@@ -1,0 +1,16 @@
+{
+  "label": "A053",
+  "code": "M05",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:00:44.483565+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1480,
+  "answer": "\n\nYour form must be validated to get reimbursement; approval isn’t guaranteed.",
+  "finish": "stop",
+  "inp": 79,
+  "out": 101,
+  "usd": 0.00011116467999999999
+}

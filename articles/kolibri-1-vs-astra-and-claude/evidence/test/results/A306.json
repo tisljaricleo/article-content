@@ -1,0 +1,16 @@
+{
+  "label": "A306",
+  "code": "R01",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:21:28.666649+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2123,
+  "answer": "Aritmetička sredina iznosi 12 minuta, a medijan 4 minute. Medijan bolje opisuje tipično čekanje jer ekstremna vrijednost od 44 minute znatno povećava aritmetičku sredinu.",
+  "finish": "stop",
+  "inp": 70,
+  "out": 56,
+  "usd": 0.0028
+}

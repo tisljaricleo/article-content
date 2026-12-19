@@ -1,0 +1,16 @@
+{
+  "label": "A239",
+  "code": "R02",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:17:05.977080+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1693,
+  "answer": "Zajednički slobodan termin: od 9:40 (najkasniji početak dostupnosti) do 10:50 (najraniji kraj dostupnosti).\n\nMogući početci na puni sat ili u pola sata: 10:00 (završava 10:45 ✓).\n\n**10:00**",
+  "finish": "stop",
+  "inp": 117,
+  "out": 99,
+  "usd": 0.004896
+}

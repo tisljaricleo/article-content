@@ -1,0 +1,16 @@
+{
+  "label": "A214",
+  "code": "M01",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:15:10.783320+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6096,
+  "answer": "[\"Ana\", \"Cvita\", \"Borna\", \"Dino\"]",
+  "finish": "stop",
+  "inp": 74,
+  "out": 590,
+  "usd": 0.00141988
+}

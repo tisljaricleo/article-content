@@ -1,0 +1,16 @@
+{
+  "label": "A146",
+  "code": "M10",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:09:30.394141+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2682,
+  "answer": "{\n  \"godina\": 2025,\n  \"doi\": null\n}",
+  "finish": "stop",
+  "inp": 1160,
+  "out": 23,
+  "usd": 0.0004732
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E117",
+  "code": "R02",
+  "task": "K5",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "b36e4a391eac7870dee8b383783221094d90f9fbc86cf060a8c0587e88db5a48",
+  "limit": 8192,
+  "utc": "2026-12-14T18:21:38.040804+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 17976,
+  "answer": "function peak(events, width, k) {\n  const m = new Map(), n = events.length;\n  let l = 0, good = 0, best = -1, bt = null, cnt = 0;\n  for (let i = 0; i < n;) {\n    const t = events[i][0];\n    while (events[l][0] <= t - width) {\n      const s = events[l][0], u = events[l][1], e = m.get(u);\n      l++;\n      if (e && e.r !== s) {\n        e.r = s;\n        if (e.c === k) good--;\n        if (--e.c === 0) m.delete(u);\n      }\n    }\n    while (i < n && events[i][0] === t) {\n      const u = events[i][1];\n      let e = m.get(u);\n      if (!e) m.set(u, e = { c: 0, a: null, r: null });\n      if (e.a !== t) {\n        e.a = t;\n        if (++e.c === k) good++;\n      }\n      i++;\n    }\n    if (good > best) {\n      best = good;\n      bt = t;\n      cnt = 1;\n    } else if (good === best) cnt++;\n  }\n  return n ? [best, bt, cnt] : [0, null, 0];\n}",
+  "finish": "stop",
+  "inp": 305,
+  "out": 1674,
+  "usd": 0.0694,
+  "completed_utc": "2026-12-14T18:21:56.019264+00:00",
+  "response_sha256": "a5c9344d4bf42bf2f683bc5b0d33fe72e26e4e6de5cf15fd10dbe69b0cae578c",
+  "response_id_sha256": "7236cdfceed2916b49d1a46dd939677956e32a9124095ede77e28df3c11bf7c7",
+  "answer_sha256": "52bf4ac9aa400035d762ae32a5a64d3ffcddcca73b2561bcb8bc1b83583a1286"
+}

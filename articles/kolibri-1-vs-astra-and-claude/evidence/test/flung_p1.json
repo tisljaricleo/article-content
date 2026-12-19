@@ -1,0 +1,26 @@
+{
+  "code": "M11",
+  "task": "P1",
+  "model": "black-forest-labs/flung-8b",
+  "served": "black-forest-labs/flung-8b",
+  "space_revision": "14ffc60d4ef5e424421c61ba199b5e7f950243b5",
+  "utc": "2026-12-13T15:52:30.084309+00:00",
+  "prompt": "U travnju je od 120 planiranih polazaka otkazano 6, a u svibnju od 150 njih 12. Za koliko se postotnih bodova promijenio udio otkazanih polazaka od travnja do svibnja? Vrati samo JSON s brojevima travanj_pct, svibanj_pct i razlika_pb.",
+  "settings": {
+    "steps": 64,
+    "stable_stop": 4,
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "max_new_tokens": 1024,
+    "seed": 1973,
+    "randomize_seed": false
+  },
+  "answer": "{\n  \"travanj_pct\": (6 / 120) * 100,\n  \"svibanj_pct\": (12 / 150) * 100,\n  \"razlika_pb\": svibanj_pct - travanj_pct\n}",
+  "status": "OK",
+  "ms": 4357,
+  "out": 61,
+  "inp": null,
+  "usd": 0,
+  "finish": "stop",
+  "provider_seconds": 1.7
+}

@@ -1,0 +1,436 @@
+{
+  "B001": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H1",
+    "hash": "68e7ab065dc7afddf65b1998525784761c3e57a5c86048e80e899f90fcffd2e9",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B002": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H1",
+    "hash": "2856c135bd8fc3efbb6aa816b3f21266b3d88af9cfce5dd479d6b6e49d3e4b44",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B003": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H1",
+    "hash": "c2954947b8667a37ca4f2ab149a54c781d953523951ea5aa8097696956da3a17",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B004": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H1",
+    "hash": "f07ed862d853a7b7ee3ca3a24565a365fdd651a2a3a45d66b26d6cae391d9665",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B006": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H2",
+    "hash": "5e0b2910a82c0b06720bee238de80644c76c1bff26eee9057326cb34c5610653",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B007": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H2",
+    "hash": "796fec90a3afacd7cfe8334d8e6f4472af4b64eda126ad71dccbe5ce06078bd2",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B008": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H2",
+    "hash": "7cbeb0ff69ab2c2eddd42f17f00b7b0d33121b2cd61ae5bdd0d4a71e54c25183",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B009": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H3",
+    "hash": "7d413f6f3ff5f26b810fe82788cddd372254dfee6f30e833f420c685a7395431",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B011": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H3",
+    "hash": "73851d8911cae650bbba0705106715faa33dd8af10bbbacaae0579d9c032f3fb",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B012": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H3",
+    "hash": "409095812470cead425583de59799bcfe257da34d3434763fb4c4b5ecb0810d4",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B013": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H4",
+    "hash": "66dc539fba41994d1429174bdc1684b53a914541ce9bdbc2a5677fb53a07cf11",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B014": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H4",
+    "hash": "2100a0ba3531b40404b69790c33d130eb3f1331bceb49d11782abca658290aa3",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B016": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H4",
+    "hash": "c2fb6b3db8bf73087acc320c9b232489671a6e461c7c475f097d18d107575d51",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B017": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H5",
+    "hash": "377bfad4e8d624e8913af41284b799df42501654f045c1e20709446ca8bc8230",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B018": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H5",
+    "hash": "da1b6498a1fa356ad9db2853b58df8d9e7dee939e073f39d3de12d826cec9935",
+    "bits": "011",
+    "note": "Correct outcome and time left. It cites 95 minutes but omits the over-90-minute threshold for the exception."
+  },
+  "B019": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H5",
+    "hash": "59ae041491c694ed6a7a16a43d0bf437d087dc831b758968e7287dd00a2e3089",
+    "bits": "011",
+    "note": "Correct outcome and time left. It omits the over-90-minute threshold for the promotional exception."
+  },
+  "B020": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "H5",
+    "hash": "ef0aefa8f54db9a9c7b9ec202ff79416c3337843bb38c4a8071d0070f68c81ff",
+    "bits": "011",
+    "note": "Correct figures and timing. It does not explain that the exception overrides the usual promotional restriction."
+  },
+  "B026": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D2",
+    "hash": "c70007caae29d6fe0c7df192ff1c30bbdb519e927499113c4ecfad1a55c92704",
+    "bits": "011",
+    "note": "Dora must send the verified list. Taking over a list omits the deliverable and the verification requirement."
+  },
+  "B027": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D2",
+    "hash": "ad8c04ba9d8538f0886d1de04cdaf1d8ad9de0b152bd773066af3a176f97882c",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B028": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D2",
+    "hash": "c1a2fe4ac01bad60dd689328cfd99d36c964b2bd5954991ad3099def073a02a1",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B033": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D4",
+    "hash": "e254e4b260c8496f448f125a51efae17090050c340f11c3aa8d64de06ae9a023",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B034": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D4",
+    "hash": "ce8a11fd4731acdb0a97f56c9af6d0429311c0b3645f48c528748b2dc87027f3",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B035": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "D4",
+    "hash": "5af8d07e7b50385f049a876d9581e75062b1dd41b6642ebd5a3182584e936c7c",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B042": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I1",
+    "hash": "de4556b660a16fb1784987ad5928bb892d9065dbd29774c737c243cab7e9e1ca",
+    "bits": "111",
+    "note": "Explicitly rejects the claim that the eight-minute change proves reduced congestion, and explains parallel trends and the new exit."
+  },
+  "B043": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I1",
+    "hash": "0698f2a4914205d0bd1d2feb54470f743abc06e9720c1e3aa86025ea077fcc70",
+    "bits": "110",
+    "note": "Correct calculations and causal caveats. The prompt required literal [A] and [B] alongside [C]."
+  },
+  "B044": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I1",
+    "hash": "3b75472e4a789558150e7a6215afd8e0a909b4b2ad23fcfa99d4f50b8ad9f709",
+    "bits": "010",
+    "note": "The arithmetic is right, but it never addresses congestion as a different measure. Three minutes is not an established upper bound. It identifies the parallel-trends risk but exceeds 85 words."
+  },
+  "B045": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I2",
+    "hash": "6c998a8aeede074c5ab0fbbb8c709bf5b8b8fa6dffab41ad2e652c5de1b315a1",
+    "bits": "001",
+    "note": "Self-selection contradicts random allocation. Support among all 400 is unknown, but 224/400 establishes at least 56%."
+  },
+  "B049": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I3",
+    "hash": "6d28bfc65cd95342558e3f6729c1f886b89e738a190256899e37884d7daefc86",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B050": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I3",
+    "hash": "097590fda0ca27576bcf9adf97a94c095cea407fdddc023b4668e77f07d011c7",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B051": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I3",
+    "hash": "e8b77f63128960d6371b2e7f06fc0ae03f8f7e0e4707eb6c9378df0a3f85753e",
+    "bits": "111",
+    "note": "All rates and the reversal are correct. The lack of random assignment is assumed here. The prompt leaves the allocation method unspecified."
+  },
+  "B052": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I3",
+    "hash": "49355f98be5e42be1c3f5304ee812b745e5ebade2d96ab349a9c8b867d807a6c",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B053": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I4",
+    "hash": "49bcb2474d2ba04f6ac6423442a8911a28f517f34752d8d39a232ca750d91a19",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B054": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I4",
+    "hash": "43f6b5eeaf2db8ebd875f99d5a8c2296aacee82c7066378473162095457e9512",
+    "bits": "110",
+    "note": "Sound randomized delayed-training design and repeated-measures analysis. The reply uses 103 words including headings, over the 100-word limit."
+  },
+  "B055": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I4",
+    "hash": "06e80e59d33c4db7a417cd23efe824477faf469f884e14be1cbe553a74c149db",
+    "bits": "111",
+    "note": "The per-departure indicator and mixed model measure the risk of a delay over five minutes. ITT retains the assigned groups."
+  },
+  "B057": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I5",
+    "hash": "d8bca47f405051d0048cfc01a73eb26cdf297e6a96f4b5590a352b2e41713dde",
+    "bits": "101",
+    "note": "Correct Holm decisions, exploratory subgroup and attrition risk. The second check also requires stating that the direction of bias cannot be inferred."
+  },
+  "B058": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I5",
+    "hash": "feda27704bc61c39f3955fa6638d723510e2311319bce9d28b9ab7f124150f3d",
+    "bits": "101",
+    "note": "Correct Holm decisions, exploratory subgroup and attrition risk. The second check also requires stating that the direction of bias cannot be inferred."
+  },
+  "B059": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I5",
+    "hash": "23a6891f01075ed2b2c53536d1e0dd91399aaff7b5151ab0202e4a6b0875e0fe",
+    "bits": "101",
+    "note": "Correct Holm decisions, exploratory subgroup and attrition risk. The second check also requires stating that the direction of bias cannot be inferred."
+  },
+  "B060": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "I5",
+    "hash": "e0d89ce00893c744a7157e1a166114bcf64c18f4ec2cb9b95981c3599967dc70",
+    "bits": "101",
+    "note": "Correct Holm decisions, exploratory subgroup and attrition risk. The second check also requires stating that the direction of bias cannot be inferred."
+  },
+  "B072": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "L3",
+    "hash": "e1f6cb19b98057e5662b9965747f7fe2715e427aac9ea33f9f20363ff2d4d777",
+    "bits": "110",
+    "note": "Both conditional probabilities are correct. The extra derivation means the response cannot be parsed directly as JSON."
+  },
+  "B074": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "L4",
+    "hash": "eae4fe0e9b7acda33c94fc4180866a7071bd048fdeb8a6321dbf704183ab2700",
+    "bits": "011",
+    "note": "The optimum fare and time match the answer key, but A–C–F leaves only five minutes for the second transfer and costs 9. B–F is the valid itinerary."
+  },
+  "B079": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "L5",
+    "hash": "500e437c1c3bb7cac34579018e740265bde03304dc965903ea2130fcda128909",
+    "bits": "110",
+    "note": "All counts, transfers and the threshold are correct. Explanatory text precedes the JSON."
+  },
+  "B083": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P1",
+    "hash": "88b1f1a13f3c87c7e79a58256bcbb836b67ce2fa30e17db0a59e281086b8cab1",
+    "bits": "110",
+    "note": "Correct deduplication and totals. Explanatory text and Markdown surround the JSON."
+  },
+  "B086": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P2",
+    "hash": "8124dc7693b604ce2d65158e16d17063d246c0d48b55957420c2d504776f835f",
+    "bits": "110",
+    "note": "Correct paired days, rates and change. Explanatory text and Markdown surround the JSON."
+  },
+  "B091": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P3",
+    "hash": "5343acfb3dd2520db7bfb056ab3f98aa820dd664add1c8fc335e663be666c070",
+    "bits": "110",
+    "note": "All four F1 scores and the chosen threshold are correct. Extra calculations precede the JSON."
+  },
+  "B092": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P3",
+    "hash": "3255429fdfa4e747f0bc1343a80785f6ffaa360b86e09a329cabf6167fd4bdee",
+    "bits": "110",
+    "note": "All the numbers and fractions are correct. F1 is a single comma-separated string instead of the requested four-element array."
+  },
+  "B094": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P4",
+    "hash": "9fce814353bf21d27cebc780f9c781b46d6e549725698dc455104e36d8bf20bf",
+    "bits": "110",
+    "note": "The two cohorts and the combined retention rate are correct. The response adds analysis and Markdown before the JSON."
+  },
+  "B098": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P5",
+    "hash": "4fd14b2b8da2744039d7367ae29897d097225273f53815fbfda6221d2636f9d1",
+    "bits": "110",
+    "note": "All durations and the availability percentage are correct. The response includes extra text and Markdown."
+  },
+  "B099": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "P5",
+    "hash": "02fb541fc2af5d03b5da727930ba4cd11a34d73ae6d6fc4027b3eb3b8d71bf57",
+    "bits": "101",
+    "note": "The longest gap is 20 minutes, from 10:35 to 10:55. The 25% availability is a separate quantity."
+  },
+  "B101": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K1",
+    "hash": "015e3153f030793666d113f2e35a72886cd5b5845ad96d0026472d58207d5a87",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B102": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K1",
+    "hash": "46758e8812555c2ca9c19d9bdbf91041192e1f95bff3757f330fe0c12d9de6ea",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B103": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K1",
+    "hash": "7b90dc3bd4e778ab1798b7053ecee15a44b56fcb02ff56acfcc2e33746471d3a",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B104": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K1",
+    "hash": "faf8487f7febcba7c05d0c709df7dcefc8b678a5833c593d1d23e7329c9ba425",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B106": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K2",
+    "hash": "05c628c6fda152a4f20d0fcf9692de4452c3a5962ca16a00b32e3befe59e3896",
+    "bits": "110",
+    "note": "All closure values are correct. The reasoning before the JSON array violates the output rule."
+  },
+  "B109": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K3",
+    "hash": "d5ef73323f264063f362b87c70a8723f4f754803a37d2114fc9af11a81de7c9e",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B110": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K3",
+    "hash": "d2c4eb057dffcddf403e8007b57f0c0c550323bb2f28b2dd6e92b44920909a5a",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B111": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K3",
+    "hash": "07613dfb416a46d3226b0e376c17477a069d5da953188a884eb86628f1b74a5b",
+    "bits": "110",
+    "note": "The DISTINCT ON selection and both filtered counts are correct. The statement uses 21 nonempty lines, above the limit of 18."
+  },
+  "B112": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K3",
+    "hash": "fd943dedd39f457a891e99eca7c82b23f8a3438a78be0060b75f4b57928e57bf",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B113": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K4",
+    "hash": "f01a66fd3f276d1b0f18b6b4c54d2516313d206cfb389d7c890e40d983df1f1d",
+    "bits": "110",
+    "note": "Correct ranks, totals and lag values. The prompt requested just the JSON array. This answer includes explanatory text and Markdown."
+  },
+  "B114": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K4",
+    "hash": "df89b40eeac07c8492e0588d1140c8105256f0d7ec3a46f8d6fe27af4aa9f958",
+    "bits": "101",
+    "note": "The first partition is correct. IDs 5 and 7 both have a running sum of 10 in partition b. The filter runs after the windows."
+  },
+  "B117": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K5",
+    "hash": "a09777e0a9db7daafb3f874c10db8d14c10f6cd2127cc2389e11f7850ca36102",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  },
+  "B119": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K5",
+    "hash": "127ae00e8719e954fe206a225f7bd3e805050678692c253e0ec642a4ef4aa53a",
+    "bits": "110",
+    "note": "Correct linear sliding window, including duplicate times and the empty case. The function uses 21 nonempty lines, one above the maximum."
+  },
+  "B120": {
+    "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+    "task": "K5",
+    "hash": "b8db6c3960bd24f847d756fcfb87c0f0c2a9afee3f2a9898e580192968d1fe8a",
+    "bits": "111",
+    "note": "Both substantive checks and the format rule pass."
+  }
+}

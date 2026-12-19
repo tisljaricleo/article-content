@@ -1,0 +1,16 @@
+{
+  "label": "A221",
+  "code": "M05",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:15:27.375118+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2704,
+  "answer": "\n\n[\"Ana\",\"Cvita\",\"Borna\",\"Dino\"]",
+  "finish": "stop",
+  "inp": 115,
+  "out": 215,
+  "usd": 0.00021477699999999998
+}

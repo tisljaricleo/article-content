@@ -1,0 +1,16 @@
+{
+  "label": "A301",
+  "code": "M02",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:21:11.432941+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1485,
+  "answer": "Aritmetička sredina: (3 + 4 + 4 + 5 + 44) / 5 = **12 minuta**.\nMedijan: **4 minute**.\n\nMedijan bolje opisuje tipično čekanje zbog **izuzetno visokog 44**, koji iskrivljuje aritmetičku sredinu.",
+  "finish": "stop",
+  "inp": 87,
+  "out": 77,
+  "usd": 6.5175e-05
+}

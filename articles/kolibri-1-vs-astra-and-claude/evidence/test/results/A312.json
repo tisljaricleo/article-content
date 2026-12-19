@@ -1,0 +1,16 @@
+{
+  "label": "A312",
+  "code": "M10",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:22:07.033418+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4638,
+  "answer": "Aritmetička sredina: 9,2 (3 + 4 + 4 + 5 + 44) ÷ 5. Medijan: 4.\n\nMedijan bolje opisuje tipično čekanje jer umanjuje utjecaj iznimno visoke vrijednosti (44).",
+  "finish": "stop",
+  "inp": 1136,
+  "out": 80,
+  "usd": 0.00048640000000000006
+}

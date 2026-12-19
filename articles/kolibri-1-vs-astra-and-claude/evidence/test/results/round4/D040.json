@@ -1,0 +1,19 @@
+{
+  "label": "D040",
+  "code": "R02",
+  "task": "L5",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B079",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "dac0f381962797e6afcdbd20a538c0497876854be483870722cf3acd99813745",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:18.850861+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3231,
+  "answer": "Round 1: A 38, B 29, C 20, D 13. Total 100, majority needs >50. No winner. Eliminate D.\n\nD's ballots: 8 go to B, 2 go to C, 3 exhausted.\nAfter first: A 38, B 37, C 22. Exhausted 3. Non-exhausted 97, need >48.5, i.e. 49. No winner. Eliminate C.\n\nC's ballots: 8 C>A go to A, 10 C>B go to B, 2 C exhausted, 2 D>C>A go to A.\nA 48, B 47. Exhausted 5. Non-exhausted 95, need >47.5, i.e. 48. A has 48, so A wins.\n\n{\"eliminated\":[\"D\",\"C\"],\"after_first\":{\"A\":38,\"B\":37,\"C\":22},\"final\":{\"A\":48,\"B\":47},\"exhausted\":5,\"minimum\":48,\"winner\":\"A\"}",
+  "finish": "stop",
+  "inp": 261,
+  "out": 303,
+  "usd": 0.014208
+}

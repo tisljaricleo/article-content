@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B039",
+  "task": "D5",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:49:56.039220+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1132,
+  "answer": "{\"region\":\"EU\",\"retries\":3,\"logging\":true,\"timeout_s\":null}",
+  "finish": "stop",
+  "inp": 271,
+  "out": 30,
+  "usd": 0.003368
+}

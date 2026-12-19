@@ -1,0 +1,16 @@
+{
+  "label": "A069",
+  "code": "M09",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:01:51.935274+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3233,
+  "answer": "Iva – Očistiti podatke do 14. prosinca\nBend – Razmotriti izradu karte do 14. prosinca\nMarko – Šalje nacrt karte do 14. prosinca",
+  "finish": "stop",
+  "inp": 139,
+  "out": 55,
+  "usd": 2.49e-05
+}

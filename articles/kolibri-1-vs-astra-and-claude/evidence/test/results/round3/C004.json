@@ -1,0 +1,19 @@
+{
+  "label": "C004",
+  "code": "M06",
+  "task": "H2",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B006",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "762732a83692b938eacb2f4b0b068a48c34b93be9628ea4db2be00b202a18edd",
+  "limit": 8192,
+  "utc": "2026-12-14T17:08:14.436127+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 6044,
+  "answer": "Ana je rekla Ivi da ne zna jesu li zaprimljena tri izvješća koja je Iva poslala, od kojih su točno dva bez potpisa. Iva će provjeriti je li ured već primio ta dva primjerka. Od ureda još nema potvrde.",
+  "finish": "stop",
+  "inp": 251,
+  "out": 1152,
+  "usd": 0.0006852800000000001
+}

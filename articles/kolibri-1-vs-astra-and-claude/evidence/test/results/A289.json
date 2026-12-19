@@ -1,0 +1,16 @@
+{
+  "label": "A289",
+  "code": "M01",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:20:33.355968+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 3738,
+  "answer": "{\"broj_id\": 3, \"zbroj\": 15}",
+  "finish": "stop",
+  "inp": 88,
+  "out": 388,
+  "usd": 0.00096404
+}

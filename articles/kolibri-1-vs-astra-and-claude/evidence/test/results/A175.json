@@ -1,0 +1,16 @@
+{
+  "label": "A175",
+  "code": "M05",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:11:27.029513+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 3045,
+  "answer": "\n\nJedno istraživačko pitanje: Ulježu li smanjenje buke na manja izmjerena buka posljedice posljedica učinka? Učinke provjeriti usporedbom skupine u kojoj je intervencija primjenjena s kontrolnom skupinom koja nijema intervenciju.",
+  "finish": "stop",
+  "inp": 134,
+  "out": 296,
+  "usd": 0.00028569128
+}

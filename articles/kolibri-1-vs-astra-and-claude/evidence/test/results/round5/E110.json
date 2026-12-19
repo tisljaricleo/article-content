@@ -1,0 +1,22 @@
+{
+  "label": "E110",
+  "code": "M06",
+  "task": "L5",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "8729575b8680663d7f572b6fdbfbe87d5d9f6ca8db226b6760eb7661f1c7d3c9",
+  "limit": 8192,
+  "utc": "2026-12-14T18:17:33.895281+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 66719,
+  "answer": "{\"score\":39,\"count\":2,\"schedules\":[\"ADGJ\",\"BDGJ\"],\"pick\":\"ADGJ\",\"no_waiver\":39}",
+  "finish": "stop",
+  "inp": 247,
+  "out": 6181,
+  "usd": 0.00350088,
+  "completed_utc": "2026-12-14T18:18:40.615614+00:00",
+  "response_sha256": "c56d6421183f01e703a744c3609ec926c6f88ce9bacd2c6b57c8275865a26de9",
+  "response_id_sha256": "8b89fcd446dd02cbd62fc15cc454fd62bec85e7c0aa7307efae8143660806597",
+  "answer_sha256": "99153b6c45d3701af6cc075ca795ce291a84036be35d1adab9fdeacbcf72ab3c"
+}

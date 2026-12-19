@@ -1,0 +1,16 @@
+{
+  "label": "A064",
+  "code": "R02",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:01:27.609817+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1019,
+  "answer": "We must check and confirm your form before we can pay you back. Please note that we may not approve every request.",
+  "finish": "stop",
+  "inp": 67,
+  "out": 31,
+  "usd": 0.001776
+}

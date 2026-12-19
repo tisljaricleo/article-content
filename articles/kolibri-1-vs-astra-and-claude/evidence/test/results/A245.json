@@ -1,0 +1,16 @@
+{
+  "label": "A245",
+  "code": "M08",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:17:46.074932+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3592,
+  "answer": "Najraniji mogući početak radionice je u 9:30. To je u okviru svih raspoloživih vremenskih prozora: Petra je slobodna od 9:10 nadalje, dvorana je dostupna do 10:50, a Ivan počinje tek u 9:40, pa 9:30 ne dolazi u konflikt ni s jednim od ovih rasporeda.",
+  "finish": "stop",
+  "inp": 153,
+  "out": 100,
+  "usd": 0.00041746
+}

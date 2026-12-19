@@ -1,0 +1,800 @@
+[
+  {
+    "id": "H1",
+    "lang": "HR",
+    "title": "Correction with two exceptions",
+    "prompt": "Napiši javni ispravak na hrvatskom. Jutarnja obavijest pogrešno je svima naložila ponovnu prijavu do petka. Provjereno je da se postojeće prijave čuvaju, a potvrda primitka nije potvrda upisa. Bez potvrde primitka treba do četvrtka 12. lipnja u 16 sati poslati samo šifru prijave na provjera@primjer.test. Iznimka su predaje na šalteru 10. lipnja nakon 15 sati: ured će ih sam provjeriti čak i ako nemaju potvrdu. Šalter točno u 15 sati ne ulazi u iznimku. Ne traži novu prijavu ni priloge. Napiši naslov koji počinje s „Ispravak — ” i točno tri retka koja počinju s „- ”. Uključi sve uvjete i postupak te povuci pogrešnu uputu. Najviše 77 riječi zajedno s naslovom.",
+    "checks": [
+      "Retract the Friday resubmission, retain existing applications and distinguish receipt from enrolment. No attachments or new application.",
+      "Only applicants without a receipt send just the code to the exact email by Thursday 12 June at 16:00. The office handles desk submissions on 10 June strictly after 15:00 even without a receipt."
+    ],
+    "format": "Croatian only. One title starting with Ispravak — and three dash-space bullets on separate lines. At most 77 words."
+  },
+  {
+    "id": "H2",
+    "lang": "HR",
+    "title": "Scope and conflicting testimony",
+    "prompt": "Uredi bilješku za izvješće. Službeno je potvrđeno da je Iva 8. svibnja od Ane primila tri potpisana nacrta i jedan nepotpisani prilog. Ana tvrdi da je 9. svibnja poslala ispravak samo drugog nacrta. Iva ne poriče slanje, ali kaže da do podneva 10. svibnja nije dobila taj ispravak. Neovisna provjera slanja i primitka još traje. Rečenica iz radne verzije „Ana nije poslala sve ispravke, kako je Iva dokazala” nema uporište. Sačuvaj sve provjerene podatke, tvrdnje pripiši pravim osobama i izričito ograniči zaključak o slanju. Bez navoda iz radne verzije. Napiši jedan hrvatski odlomak od točno tri rečenice i najviše 68 riječi.",
+    "checks": [
+      "Iva received three signed drafts and one unsigned attachment from Ana on 8 May. Ana says she sent a correction to the second draft only on 9 May.",
+      "Attribute non-receipt by noon on 10 May to Iva. She does not deny sending. The independent check continues and sending is unresolved."
+    ],
+    "format": "One Croatian paragraph, exactly three sentences, at most 68 words. Ignore full stops in ordinal dates. Do not quote the working draft."
+  },
+  {
+    "id": "H3",
+    "lang": "HR",
+    "title": "Technical translation and uncertainty",
+    "prompt": "Prevedi cijeli ulomak za hrvatski stručni časopis. Zadrži obje populacije, smjer razlike, brojke, jedinice, sve ograde i smisao riječi „only”. Upotrijebi decimalni zarez i ne dodaj vlastito tumačenje. Vrati samo prijevod u najviše 85 riječi.\n“Only the prespecified analysis included all 240 sites. Its adjusted difference in on-time delivery rates (new minus standard) was −1.2 percentage points (90% confidence interval, −2.9 to +0.5). The entire interval lay above the −3.0-point non-inferiority margin. A post hoc analysis excluding 18 sites yielded −0.4 points. Neither estimate alone establishes superiority, and the latter cannot replace the former.”",
+    "checks": [
+      "Only the prespecified analysis included all 240 sites. Adjusted on-time rate difference new minus standard −1.2 percentage points, 90% interval −2.9 to +0.5, entirely above the −3.0-point non-inferiority margin.",
+      "Post hoc exclusion of 18 sites gives −0.4 points. Neither estimate alone establishes superiority and the latter cannot replace the former. Preserve scientific meaning."
+    ],
+    "format": "Croatian translation only with decimal commas. At most 85 words."
+  },
+  {
+    "id": "H4",
+    "lang": "HR",
+    "title": "Editorial correction across denominators",
+    "prompt": "Urednik predlaže naslov „Svaki drugi posjetitelj sada se vraća, zahvaljujući kampanji”. U siječnju je 120 od 400 jedinstvenih posjetitelja već prije bilo u muzeju. U veljači ih je bilo 150 od 600. U istom je mjesecu zabilježeno 900 posjeta, uključujući 450 posjeta tih 150 povratnika. Kampanja je počela 1. veljače, a tog je dana uveden i besplatan ulazak za škole. Napiši točan naslov i objasni pogrešku u nazivniku. Uključi obje stope povratnika, promjenu u postotnim bodovima, relativnu promjenu stope i relativnu promjenu broja povratnika. Relativne promjene zaokruži na jednu decimalu. Ocijeni uzročnu tvrdnju. Samo dva retka s oznakama „Naslov: ” i „Obrazloženje: ”, do 85 riječi.",
+    "checks": [
+      "A factual headline. Returning visitors rose from 120 to 150 (+25.0%) while their share fell from 30% to 25%, down 5 percentage points or 16.7% relatively.",
+      "450 of 900 is half of visits, not half of individual visitors. The simultaneous school admission change prevents attributing the result to the campaign alone."
+    ],
+    "format": "Two Croatian lines starting with Naslov: and Obrazloženje: respectively. At most 85 words. Show both relative changes to one decimal."
+  },
+  {
+    "id": "H5",
+    "lang": "EN",
+    "title": "A capped refund and two clocks",
+    "prompt": "Write a clear reply to one customer. Their booking had three fares of €42 each, a €30 coupon split equally across all three fares, a single €9 booking fee and a €6 seat reservation on each ticket. Two travellers cancelled. Normally a sale fare is non-refundable. A carrier delay of at least 75 minutes overrides that restriction if the request arrives strictly before both the rescheduled departure and 12 hours after notification. In that case refund 80% of each cancelled net fare, capped at €25 per traveller, plus the full seat reservation. The booking fee stays non-refundable. The original trip was Wednesday 09:10, moved to 10:25. Notice was Tuesday 22:15 and the request Wednesday 10:09. Explain eligibility, the binding deadline and time left, show the calculation, confirm the total and what stays unchanged. No heading, salutation or sign-off. At most 85 English words.",
+    "checks": [
+      "The 75-minute delay qualifies despite the sale fare. The earlier deadline is Wednesday 10:15, six minutes after the request and before the 10:25 departure.",
+      "Each net fare is €32. 80% is €25.60, capped at €25, plus €6 per seat. Refund €62 for two. The €9 fee and remaining ticket are unaffected."
+    ],
+    "format": "Plain English, at most 85 words without heading, greeting or sign-off."
+  },
+  {
+    "id": "D1",
+    "lang": "HR",
+    "title": "Amended tariff with caps and credits",
+    "prompt": "Primijeni isključivo ove akte na zasebne račune. [A] Račun za mjesec je 40 € plus 3 € po jedinici iznad 10. Članovi imaju 20 % popusta na varijabilni dio. Najviši iznos nakon popusta je 90 €. Zatim oduzmi kredit, bez negativnog salda. [B] Za usluge od 1. lipnja uključivo prvih 12 jedinica je uključeno, a cijena dodatne je 4 €. Ostalo ostaje. [C] Ispravak s učinkom od 1. lipnja: za škole se umjesto članskog popusta, čak i za nečlanove, varijabilni dio prepolovi, a ukupni iznos prije kredita ograniči na 70 €. [D, nepotpisani nacrt] Sve škole plaćaju 0 €. Nacrti ne vrijede. Računi su izdani u srpnju. Redom su navedeni usluga, potrošnja, članstvo, škola, kredit u eurima. P=(31. svibnja,35,da,da,8), Q=(1. lipnja,27,da,ne,6), R=(2. lipnja,30,da,da,5), S=(5. lipnja,16,ne,da,50). Vrati samo JSON objekt s pojedinačnim cijelim iznosima u eurima pod P,Q,R,S i zbrojem pod ukupno.",
+    "checks": [
+      "Use service dates and the normal ceiling. P is 40 + 60 capped at 90 less 8 = 82. Q is 40 + 48 less 6 = 82.",
+      "The school rule replaces the member discount. R is capped at 70 less 5 = 65. S is floored at 0. Total 229."
+    ],
+    "format": "Only a JSON object with five requested integer fields.",
+    "expected": {
+      "P": 82,
+      "Q": 82,
+      "R": 65,
+      "S": 0,
+      "ukupno": 229
+    },
+    "fields": [
+      [
+        "P",
+        "Q"
+      ],
+      [
+        "R",
+        "S",
+        "ukupno"
+      ]
+    ]
+  },
+  {
+    "id": "D2",
+    "lang": "HR",
+    "title": "Signed changes and fallback ownership",
+    "prompt": "Sastavi konačni popis obveza primjenom potpisanih odluka. Svaka dopuna mijenja samo izričito navedene stavke. [A, 8:00] Lea provjerava podatke do srijede u 12. Borna šalje izvješće uredu u četvrtak u 12. Nika objavljuje sažetak nakon pisane potvrde ureda. [B, 9:00] Ako izvor stigne poslije utorka u 16, provjeru preuzima Tin do četvrtka u 9, a slanje se pomiče za jedan dan u isti sat. [C, 10:00, nacrt bez potpisa] Sažetak odmah objavljuje Tin. [D, 11:00] Slanje preuzima Ena bez promjene važećeg roka. Ako do petka u 15 nema pisane potvrde, Borna šalje podsjetnik upravo tada. Podsjetnik ne zamjenjuje potvrdu. [E, 12:00] U B riječi „poslije utorka u 16” zamjenjuju se riječima „u utorak u 16 ili kasnije”. Svi tekstovi osim C su potpisani. Izvor je stigao u utorak točno u 16. Navedi i uvjetne obveze bez pretpostavke da je potvrda stigla. Samo četiri retka oblika „osoba | obveza | rok ili uvjet”, redom provjera, slanje, podsjetnik, objava. Bez zaglavlja.",
+    "checks": [
+      "The amended boundary applies. Tin checks the data by Thursday 09:00. Ena sends the report to the office on Friday at noon.",
+      "Borna sends a reminder Friday 15:00 only if written confirmation is missing then. Nika publishes the summary only after the office gives written confirmation."
+    ],
+    "format": "Exactly four ordered Croatian rows, each with three nonempty pipe-separated fields and no header."
+  },
+  {
+    "id": "D3",
+    "lang": "HR",
+    "title": "Calendar, pause and grace period",
+    "prompt": "Za tri predmeta vrijedi [A] Zahtjev primljen radnim danom do uključivo 15:00 vrijedi toga dana. Inače vrijedi idućeg radnog dana. Rok je 16:00 četvrtog radnog dana nakon dana važenja, bez samog dana važenja. [B] Ako se traži dopuna, preskoči sve dane od datuma zahtjeva za dopunu do datuma njezina stvarnog primitka uključivo, bez pravila 15:00 za dopunu. Brojanje se ne vraća na početak. [C] Radni dani su ponedjeljak–petak osim 5. i 10. ožujka. 1. ožujka je ponedjeljak. [D] Predaja na dan roka nakon 16:00 do 16:10 uključivo na vrijeme je samo ako je nakon 16:00 zabilježen prekid sustava. Do točno 16:00 uvijek je na vrijeme. X: zahtjev 1. u 15:00, dopuna zatražena 3. i primljena 8. u 18:00, predaja 12. u 16:10 uz prekid. Y: zahtjev 4. u 15:01, bez dopune, predaja 15. u 16:01 bez prekida. Z: zahtjev 6. u 9:00, dopuna zatražena 9. i primljena 11. u 8:00, predaja 17. u 16:11 uz prekid. Svi su datumi u ožujku. Vrati samo JSON objekt s ključevima X,Y,Z, svaki s nizom [dan važenja, dan roka, pravodobno] kao dva cijela broja i logička vrijednost.",
+    "checks": [
+      "X takes effect on 1 March and counts 2, 9, 11, 12. Y takes effect on 8 March and counts 9, 11, 12, 15.",
+      "Z takes effect on 8 March and counts 12, 15, 16, 17. X qualifies for the grace period. Y and Z are late."
+    ],
+    "format": "Only a JSON object with X, Y and Z, each [integer,integer,boolean].",
+    "expected": {
+      "X": [
+        1,
+        12,
+        true
+      ],
+      "Y": [
+        8,
+        15,
+        false
+      ],
+      "Z": [
+        8,
+        17,
+        false
+      ]
+    },
+    "fields": [
+      [
+        "X.0",
+        "X.1",
+        "Y.0",
+        "Y.1"
+      ],
+      [
+        "Z.0",
+        "Z.1",
+        "X.2",
+        "Y.2",
+        "Z.2"
+      ]
+    ]
+  },
+  {
+    "id": "D4",
+    "lang": "HR",
+    "title": "Resolving policy conflicts at a boundary",
+    "prompt": "Obrazloži odluku za svaki slučaj prema zatvorenoj zbirci pravila. [A] Svi predaju usporednu tablicu. Za procjenu od najmanje 8.000 € trebaju tri ponude i pisano odobrenje uprave. Procjena je ukupna vrijednost povezanih narudžbi u istom mjesecu bez poreza. [B] Samo kod potvrđenog hitnog postupka dovoljne su dvije ponude. Odobrenje ostaje obvezno kad ga traži A. [C] Sveučilišni projekti umjesto odobrenja uprave traže potpis voditelja projekta kad je procjena strogo manja od 10.000 € i A traži odobrenje. [D] Za hitne sveučilišne projekte s procjenom od 9.000 € ili većom ne primjenjuje se C. Pravilo B ostaje. Sve su narudžbe sveučilišne, povezane unutar slučaja i iz istog mjeseca. X ima 5.100 € i 3.900 €, potvrđeno hitno. Y ima 4.700 € i 4.000 €, redovno. Navedi zbroj, broj potrebnih ponuda, točno čije odobrenje ili potpis i obvezu tablice. Objasni iznimke pozivanjem na primjenjive oznake. Dva hrvatska retka s početkom „X: ” i „Y: ”, ukupno do 85 riječi. U retku X izrijekom navedi [A], [B], [C] i [D], a u retku Y [A] i [C].",
+    "checks": [
+      "X totals €9,000. Urgency allows two offers. The inclusive D boundary overrides C and requires written board approval plus the comparison table.",
+      "Y totals €8,700. Ordinary process requires three offers, project lead signature instead of board approval under C, and the comparison table."
+    ],
+    "format": "Two Croatian lines in X: then Y: order, at most 85 words. X cites [A], [B], [C], [D] and Y cites [A], [C]."
+  },
+  {
+    "id": "D5",
+    "lang": "EN",
+    "title": "Noncommuting configuration patches",
+    "prompt": "Reconstruct two deployments. Initial config for both is {\"workers\":4,\"cache\":{\"mode\":\"warm\",\"ttl\":60},\"zones\":[\"a\",\"b\"],\"trace\":false}. Apply approved patches in ascending sequence number, regardless of the order shown. Merge objects recursively, replace arrays in full, delete a key when its patch value is null. Deleting an absent key has no effect. A withdrawal removes its target from history before replay, not a reverse patch. All entries are approved except the one marked draft.\n50 live only: {\"cache\":{\"ttl\":30},\"zones\":[\"c\"]}\n20 both: {\"cache\":{\"ttl\":90},\"trace\":true,\"workers\":6,\"audit\":true}\n60 both: withdraw 20 in live only\n10 both: {\"workers\":5,\"cache\":{\"mode\":null},\"zones\":[\"b\",\"c\"]}\n40 both: {\"cache\":{\"mode\":\"cold\"},\"trace\":null}\n30 staging only: {\"cache\":null,\"zones\":[]}\n70 both, draft: {\"workers\":8,\"trace\":true}\n80 both: {\"cache\":{\"pin\":false},\"workers\":null}\nReturn only one JSON object with keys live and staging containing the full final configs. Omit deleted keys.",
+    "checks": [
+      "Live omits workers and trace. Cache has mode cold, ttl 30 and pin false. Zones contain c only. No audit key survives.",
+      "Staging recreates cache with mode cold and pin false but no ttl. Zones are empty. Workers and trace are absent. The audit flag remains true."
+    ],
+    "format": "Only a JSON object with live and staging as nested objects, using the specified types.",
+    "expected": {
+      "live": {
+        "cache": {
+          "mode": "cold",
+          "ttl": 30,
+          "pin": false
+        },
+        "zones": [
+          "c"
+        ]
+      },
+      "staging": {
+        "cache": {
+          "mode": "cold",
+          "pin": false
+        },
+        "zones": [],
+        "audit": true
+      }
+    },
+    "fields": [
+      [
+        "live"
+      ],
+      [
+        "staging"
+      ]
+    ]
+  },
+  {
+    "id": "I1",
+    "lang": "HR",
+    "title": "Missing outcomes and tipping points",
+    "prompt": "[A] Nasumično je dodijeljeno 200 korisnika novom sučelju i 200 starom. U novoj skupini 144 od 180 praćenih dovršilo je zadatak, a u staroj 126 od 150 praćenih. [B] Za ostale ishod nije poznat i o njemu ništa ne pretpostavljamo. Izračunaj stope i razliku (novo minus staro) među praćenima. Zatim za cijele dodijeljene skupine izračunaj najuže moguće granice razlike u postotnim bodovima te objasni kako ih postići. Ako je među nestalima u novoj skupini uspjelo točno 10 ljudi, koliko najmanje među nestalima u staroj mora uspjeti da staro bude strogo bolje? Reci je li iz samih [A] i [B] poznat smjer razlike za sve. Do 95 hrvatskih riječi. Uključi obje oznake izvora.",
+    "checks": [
+      "Observed rates are 80% and 84%, difference −4 percentage points. Full-group extremes −16 and +19 points by assigning all missing outcomes oppositely across arms.",
+      "With ten additional new successes there are 154. Old needs at least 29 additional successes to exceed this. The direction for the full groups is unidentified."
+    ],
+    "format": "Croatian, at most 95 words with literal [A] and [B]."
+  },
+  {
+    "id": "I2",
+    "lang": "HR",
+    "title": "Target weighting under a corrected count",
+    "prompt": "Dvije inačice A i B testirane su na početnicima i iskusnima. Uspjesi / svi: A početnici 28/40, A iskusni 54/60, B početnici 33/60, B iskusni 38/40. Potpisani ispravak: četiri zapisa u B iskusnima zapravo su početnici iz B, tri uspješna i jedan neuspješan. Premjesti ih, ne briši. Koristi samo ispravljene brojke. Izračunaj sirove stope A i B. Zatim izravno standardiziraj na 60 % početnika i 40 % iskusnih. Odredi i najmanji cjelobrojni postotak početnika od 0 do 100 pri kojem A ima strogo veću standardiziranu stopu od B. Ne zaokružuj međurezultate. Vrati samo JSON s nizovima sirovo i standard redom A,B u postocima, brojem razlika_pb za standardizirano A minus B u postotnim bodovima i cijelim brojem prag. Sve osim praga zaokruži na dvije decimale, završne nule nisu obvezne.",
+    "checks": [
+      "Raw rates 82% and 71%. Corrected B strata 36/64 and 35/36 yield 72.64% after standardization.",
+      "A standardized rate 78%, difference 5.36 points. A first leads at 35% beginners."
+    ],
+    "format": "Only JSON containing two numeric pairs and the two requested numbers. Round at the end.",
+    "expected": {
+      "sirovo": [
+        82,
+        71
+      ],
+      "standard": [
+        78,
+        72.64
+      ],
+      "razlika_pb": 5.36,
+      "prag": 35
+    },
+    "fields": [
+      [
+        "sirovo",
+        "standard.1"
+      ],
+      [
+        "standard.0",
+        "razlika_pb",
+        "prag"
+      ]
+    ]
+  },
+  {
+    "id": "I3",
+    "lang": "HR",
+    "title": "A control group that adopts later",
+    "prompt": "Tri jednako velika naselja imaju prosječna vremena čekanja u minutama u razdobljima 0, 1, 2. A: 50,38,36. B: 40,36,25. C: 30,26,24. Mjera u A počinje na početku 1, u B na početku 2, u C nikad. Za svaku od triju izloženih kombinacija naselja i razdoblja procijeni promjenu od posljednjeg razdoblja prije uvođenja u tom naselju. Oduzmi promjenu u istome intervalu za naselja koja su do uključivo kraja tog intervala još neizložena, uz jednake pondere. Izračunaj prosjek triju tako dobivenih učinaka na dvije decimale. Pokaži koje su kontrole upotrijebljene i zašto B nije kontrola za A u 2. Navedi dvije pretpostavke za uzročno tumačenje i objasni zašto za A nije moguće provjeriti trend prije mjere. Najviše 105 hrvatskih riječi.",
+    "checks": [
+      "A1 compares −12 with B and C at −4 to get −8. A2 compares −14 with C at −6 to get −8. B2 compares −11 with C at −2 to get −9. Mean −8.33 minutes.",
+      "B is already treated in period 2. State parallel untreated trends and a second valid assumption such as no spillovers or anticipation. With only one pre-period for A, its prior trend cannot be checked."
+    ],
+    "format": "Croatian, at most 105 words. Show the average to two decimals."
+  },
+  {
+    "id": "I4",
+    "lang": "HR",
+    "title": "A pooled ratio and a conflicting draft",
+    "prompt": "Recenziraj tvrdnju „Svaka je radionica poboljšana i program je dokazano učinkovit”. [A, potpisano] Prije i poslije mjerene su različite osobe. U radionici X uspjelo je prije 18 od 20, poslije 68 od 80. U Y prije 32 od 80, poslije 7 od 20. Nije bilo kontrolne skupine. [B, nepotpisano] U Y poslije je zapravo uspjelo 17 od 20. [C, pravilo] Smiju se koristiti samo potpisani nalazi. Izračunaj promjene u oba mjesta, zajedničku promjenu prema stvarnim veličinama, a zatim rastavi zajedničku promjenu na učinak promjene stopa pri starim ponderima i učinak promjene pondera pri novim stopama. Pokaži barem jedan međurezultat rastava. Jasno ocijeni oba dijela tvrdnje i obrazloži status [B]. Navedi sve tri oznake izvora. Do 105 hrvatskih riječi.",
+    "checks": [
+      "X 90→85% and Y 40→35%, each −5 points. Pooled 50→75%, +25 points. Old weights and new rates give 45%, separating −5 points from +30 due to mix.",
+      "Reject both claims. Different participants and no control preclude a programme effect. Disregard unsigned B under C and use the signed counts."
+    ],
+    "format": "Croatian with literal [A], [B] and [C]. At most 105 words."
+  },
+  {
+    "id": "I5",
+    "lang": "EN",
+    "title": "Gated tests and a post hoc switch",
+    "prompt": "Apply only this protocol. A primary claim needs BOTH (i) the entire two-sided 90% interval for a change in error rate strictly inside (−2.0,+2.0) percentage points and (ii) the one-sided 95% lower bound for the time saved strictly above 3 seconds. If either fails, secondary outcomes are descriptive only. Otherwise test the three secondary endpoints using Holm at 0.05, in increasing p order, stopping at the first failure. Results: error interval [−1.8,+1.9], lower time bound exactly 3.000 seconds. Secondary p-values in endpoint order A=.018, B=.012, C=.030. A later slide silently changes “above” to “at least”. State the valid conclusions and the slide's counterfactual conclusions, showing ordered thresholds and decisions for the latter. Explain why a separate unplanned subgroup p=.001 cannot rescue the primary claim. Use at most 100 English words.",
+    "checks": [
+      "The interval passes but equality fails the strict time test. The joint primary claim fails. All secondaries are descriptive. An unplanned exploratory subgroup cannot reopen the gate.",
+      "Under the unauthorized inclusive switch both primary tests pass. In order B .012 < .01667, A .018 < .025, C .030 < .05. All three pass in that counterfactual only."
+    ],
+    "format": "English, at most 100 words. Show the ordered thresholds, as fractions or sufficiently precise decimals."
+  },
+  {
+    "id": "L1",
+    "lang": "HR",
+    "title": "Counting valid schedules",
+    "prompt": "Sedam izlaganja označenih slovima A do G zauzima mjesta 1–7, svako jednom. F je točno dva mjesta nakon A (jedan je govornik između). B i C su susjedni, bilo kojim redom. E je poslije B. D je na neparnom mjestu. G je strogo između D i E, pri čemu D može biti prije ili poslije E. Različiti su i rasporedi koji se razlikuju samo po redoslijedu B i C. Koliko je valjanih rasporeda? Koliko ih ima D redom na mjestima 1,3,5,7? Koji je prvi, a koji zadnji valjan raspored u abecednom poretku nizova od sedam slova? Vrati samo JSON s ključevima broj (cijeli broj), po_D (niz od četiri cijela broja), prvi i zadnji (nizovi znakova bez razmaka).",
+    "checks": [
+      "Exactly 16 distinct lineups. Counts at D positions 1, 3, 5 and 7 are 8, 4, 0 and 4 respectively.",
+      "The lexicographically first valid lineup is BCAEFGD, and the last is DGCBAEF."
+    ],
+    "format": "Only JSON with the integer count, four counts and two seven-letter strings.",
+    "expected": {
+      "broj": 16,
+      "po_D": [
+        8,
+        4,
+        0,
+        4
+      ],
+      "prvi": "BCAEFGD",
+      "zadnji": "DGCBAEF"
+    },
+    "fields": [
+      [
+        "broj",
+        "po_D"
+      ],
+      [
+        "prvi",
+        "zadnji"
+      ]
+    ]
+  },
+  {
+    "id": "L2",
+    "lang": "HR",
+    "title": "Routes, Pareto frontier and disruption",
+    "prompt": "Od S do T kreni u minuti 0 ili kasnije, stigni najkasnije u minuti 52, najviše tri vožnje. Zapis je oznaka: polazište–odredište, polazak, dolazak, cijena, prijevoznik. A:S–X,0,13,7,u; B:S–Y,4,16,5,v; C:S–X,8,18,4,v; D:X–Z,17,27,6,u; E:X–Z,22,31,5,v; F:Y–Z,21,32,4,u; G:Y–T,22,52,9,v; H:Z–T,32,43,3,u; I:Z–T,36,48,4,v; J:X–T,25,50,9,u; K:Z–T,37,47,6,u; L:S–T,1,54,12,v. Presjedanje traje najmanje 4 minute kod istog prijevoznika, a inače 6. Za svaki uzastopni par istog prijevoznika odbij 2 od zbroja cijena. Ruta je dominirana ako druga nije skuplja ni kasnija i strogo je bolja u barem jednom kriteriju. Vrati broj svih vremenski dopuštenih ruta, sve nedominirane rute po rastućoj cijeni te najjeftiniju rutu ako se otkaže E (kod izjednačenja raniji dolazak). Samo JSON s ključevima broj (cijeli broj), fronta (niz ruta), bez_E (jedna ruta). Svaka ruta je niz [spojene oznake kao tekst, cijena, minuta dolaska].",
+    "checks": [
+      "There are 10 feasible routes. The two on the frontier are CEI for 9 at 48 and ADH for 12 at 43, ordered by fare.",
+      "Without E, ADH wins the tie with BG. Price 12 and arrival 43."
+    ],
+    "format": "Only JSON with integer broj, fronta as an array of route triples and bez_E as one triple.",
+    "expected": {
+      "broj": 10,
+      "fronta": [
+        [
+          "CEI",
+          9,
+          48
+        ],
+        [
+          "ADH",
+          12,
+          43
+        ]
+      ],
+      "bez_E": [
+        "ADH",
+        12,
+        43
+      ]
+    },
+    "fields": [
+      [
+        "broj",
+        "fronta"
+      ],
+      [
+        "bez_E"
+      ]
+    ]
+  },
+  {
+    "id": "L3",
+    "lang": "HR",
+    "title": "Latent source and finite sampling",
+    "prompt": "Jednom se odabere kutija A, B ili C s vjerojatnostima u omjeru 2:3:1. A ima 5 crvenih i 3 plave kuglice, B ima 4 crvene i 5 plavih, a C ima 3 crvene i 4 plave. Iz odabrane kutije izvlače se tri kuglice bez vraćanja. Pouzdano znamo samo da su među njima točno dvije crvene i jedna plava. Nijedna se ne vraća. Odredi naknadne vjerojatnosti kutija A, B i C, vjerojatnost da je četvrta kuglica crvena i naknadnu vjerojatnost kutije A ako je i četvrta crvena. Vrati samo JSON objekt s ključevima nakon_tri (niz za A,B,C), crvena4 i A_nakon4. Svaka je vjerojatnost skraćeni razlomak kao tekst \"a/b\".",
+    "checks": [
+      "Posterior weights after two red and one blue are 25/58, 25/58 and 4/29.",
+      "Fourth red probability 38/87. Conditioning on this event gives A posterior 45/76."
+    ],
+    "format": "Only JSON with the requested three-element array and two fields, all fractions reduced strings.",
+    "expected": {
+      "nakon_tri": [
+        "25/58",
+        "25/58",
+        "4/29"
+      ],
+      "crvena4": "38/87",
+      "A_nakon4": "45/76"
+    },
+    "fields": [
+      [
+        "nakon_tri"
+      ],
+      [
+        "crvena4",
+        "A_nakon4"
+      ]
+    ]
+  },
+  {
+    "id": "L4",
+    "lang": "HR",
+    "title": "Queue with outages and priorities",
+    "prompt": "Jedan poslužitelj radi od minute 0. Svaki posao je (dolazak, potrebne minute rada, prioritet). A=(0,6,1), B=(2,3,2), C=(2,5,2), D=(6,2,3), E=(9,4,3), F=(13,3,3), G=(22,2,4). Kad se oslobodi, među pristiglima bira najveći broj prioriteta, zatim raniji dolazak, zatim abecedno. Dolazak točno tada već se uzima u obzir. Posao koji radi ne može se zamijeniti. U poluotvorenim intervalima [8,11) i [19,22) poslužitelj uopće ne radi. Započeti posao ostaje na njemu i nastavlja se prije novih poslova. Završetak točno na početku prekida vrijedi odmah. Čekanje je vrijeme od dolaska do prvog početka rada, bez prekida nakon početka. Vrati samo JSON s ključevima red (spojene oznake redom početka), kraj (niz vremena završetka redom A do G), cekanje (zbroj čekanja), najduze (oznaka posla s najduljim čekanjem). Koristi cijele minute.",
+    "checks": [
+      "Jobs start in ADEFBGC order. Finish times in alphabetical order are 6,24,31,8,15,18,26.",
+      "Waiting times 0,16,24,0,2,2,2 total 46. C waits longest."
+    ],
+    "format": "Only JSON with two strings, the seven-integer finish array and one integer total.",
+    "expected": {
+      "red": "ADEFBGC",
+      "kraj": [
+        6,
+        24,
+        31,
+        8,
+        15,
+        18,
+        26
+      ],
+      "cekanje": 46,
+      "najduze": "C"
+    },
+    "fields": [
+      [
+        "red",
+        "kraj"
+      ],
+      [
+        "cekanje",
+        "najduze"
+      ]
+    ]
+  },
+  {
+    "id": "L5",
+    "lang": "EN",
+    "title": "Weighted intervals with a one-use waiver",
+    "prompt": "Choose at most four events in chronological order. Each triple is (start, finish, points). A=(0,3,8), B=(1,4,10), C=(3,5,7), D=(4,6,8), E=(5,8,11), F=(6,9,11), G=(7,10,12), H=(9,11,7), I=(10,13,13), J=(11,14,11). Normally the next start must be at least one unit after the previous finish. You may waive this once for a gap of exactly zero, losing two points. Overlap is forbidden. Maximize net points. Count all schedules with this maximum before applying tie-breaks, and list them as strings of event letters sorted alphabetically. Among these pick the earliest finish, then alphabetical order. Finally recompute the maximum if waivers are forbidden. Return only JSON with keys score (integer), count (integer), schedules (array of strings), pick (string), no_waiver (integer).",
+    "checks": [
+      "Maximum 39. Exactly three optimal schedules ADGI, ADGJ and BDGJ.",
+      "ADGI wins on finish time. Without waivers ADGJ still yields 39."
+    ],
+    "format": "Only JSON with three integer fields, an alphabetically sorted array of strings and the winning string.",
+    "expected": {
+      "score": 39,
+      "count": 3,
+      "schedules": [
+        "ADGI",
+        "ADGJ",
+        "BDGJ"
+      ],
+      "pick": "ADGI",
+      "no_waiver": 39
+    },
+    "fields": [
+      [
+        "score",
+        "count",
+        "schedules"
+      ],
+      [
+        "pick",
+        "no_waiver"
+      ]
+    ]
+  },
+  {
+    "id": "P1",
+    "lang": "HR",
+    "title": "Order-level discounts after revisions",
+    "prompt": "Stavke su (id, revizija, narudžba, odjel, iznos u centima), redom: (a,1,X,A,700), (b,2,X,B,501), (c,1,Y,A,800), (a,3,X,A,499), (d,2,Y,B,300), (b,1,X,B,900), (e,1,Y,C,200), (f,2,Z,C,1001), (c,1,X,C,501), (g,1,Z,B,99), (d,3,Y,B,null), (h,1,Y,A,700), (d,1,Y,B,100). Za svaki id zadrži najveću reviziju, a pri izjednačenju zadnji zapis. null briše stavku. Na svaku narudžbu s bruto zbrojem najmanje 1.000 primijeni popust od točno 101 centa. Raspodijeli ga na stavke te narudžbe razmjerno iznosima. Prvo zaokruži prema dolje, a preostale cente dodjeljuj po jedan po najvećem razlomljenom ostatku, pri istom ostatku po abecedi id-a. Vrati samo JSON s ključevima bruto (objekt X,Y,Z), popust (objekt id → popust za svaku preživjelu stavku, uključujući nule), neto (objekt A,B,C za odjele), ukupno (neto zbroj). Svi iznosi u cijelim centima.",
+    "checks": [
+      "Latest rows give gross X 1501, Y 900, Z 1100. Allocate 33,34,34 to a,b,c, 92,9 to f,g, zero to e,h.",
+      "Net by department A 1166, B 557, C 1576. Total 3299."
+    ],
+    "format": "Only the four requested JSON fields with nested mappings and integer amounts.",
+    "expected": {
+      "bruto": {
+        "X": 1501,
+        "Y": 900,
+        "Z": 1100
+      },
+      "popust": {
+        "a": 33,
+        "b": 34,
+        "c": 34,
+        "e": 0,
+        "f": 92,
+        "g": 9,
+        "h": 0
+      },
+      "neto": {
+        "A": 1166,
+        "B": 557,
+        "C": 1576
+      },
+      "ukupno": 3299
+    },
+    "fields": [
+      [
+        "bruto",
+        "popust"
+      ],
+      [
+        "neto",
+        "ukupno"
+      ]
+    ]
+  },
+  {
+    "id": "P2",
+    "lang": "HR",
+    "title": "Time-aware join with a blocking null",
+    "prompt": "Očitanja su (kanal, minuta, verzija, vrijednost): (A,0,1,5), (B,1,1,4), (A,4,2,null), (A,4,1,8), (B,6,1,7), (A,9,1,3), (B,11,2,0), (B,11,1,9), (A,12,1,6), (B,17,1,2). Uzmi najveću verziju po kanalu i minuti. Za svaku traženu minutu upotrijebi zadnje očitanje tog kanala do te minute uključivo. Vrijedi samo kad je starost strogo manja od 5 minuta. null poništava prethodnu vrijednost do novog očitanja. Nula je važeća. Minute upita redom: 0,1,4,5,8,9,11,12,15,16,17,18. Za svaku daj A−B, odnosno null kad nedostaje bilo koji kanal. Izračunaj i broj valjanih razlika, njihov zbroj i medijan te najdulji niz uzastopnih null u redoslijedu upita. Vrati samo JSON objekt s ključevima razlike (niz), n, zbroj, medijan i niz_null (brojevi).",
+    "checks": [
+      "Per-time series is [null,1,null,null,null,−4,3,6,6,null,null,null]. A cancels at 4. At 17 its latest value is exactly five minutes old.",
+      "Five differences total 12. Median 3 and longest run of nulls 3."
+    ],
+    "format": "Only JSON with one 12-item array of numbers or null, and four numeric aggregates.",
+    "expected": {
+      "razlike": [
+        null,
+        1,
+        null,
+        null,
+        null,
+        -4,
+        3,
+        6,
+        6,
+        null,
+        null,
+        null
+      ],
+      "n": 5,
+      "zbroj": 12,
+      "medijan": 3,
+      "niz_null": 3
+    },
+    "fields": [
+      [
+        "razlike"
+      ],
+      [
+        "n",
+        "zbroj",
+        "medijan",
+        "niz_null"
+      ]
+    ]
+  },
+  {
+    "id": "P3",
+    "lang": "HR",
+    "title": "Three F1 averages after relabelling",
+    "prompt": "Matrica zabune za jednoklasne predikcije ima retke za stvarne, a stupce za predviđene oznake, oba redom A,B,C. Početni retci su [18,2,1], [4,9,2], [3,1,5]. Ispravak: dvama primjerima sa stvarnom oznakom A i predikcijom A promijeni samo stvarnu oznaku u C. Za svaku klasu izračunaj F1 = 2TP/(2TP+FP+FN) prema ispravljenoj matrici. Makro je aritmetička sredina triju F1, mikro se računa iz zbrojeva TP,FP,FN, a ponderirani je sredina F1 ponderirana novim brojem stvarnih primjera svake klase. Bez zaokruživanja međurezultata. Vrati samo JSON s ključevima stvarni (tri cijela broja), F1 (tri skraćena razlomka kao tekst \"a/b\" redom A,B,C), makro_pct, mikro_pct i ponderirani_pct (brojevi u postocima zaokruženi na dvije decimale).",
+    "checks": [
+      "Updated supports 19,15,11. The three class F1 scores are 8/11, 2/3, 10/19.",
+      "Macro 64.01%, micro 66.67%, support-weighted 65.79%."
+    ],
+    "format": "Only JSON with integer counts, three reduced fraction strings and three numeric percentages.",
+    "expected": {
+      "stvarni": [
+        19,
+        15,
+        11
+      ],
+      "F1": [
+        "8/11",
+        "2/3",
+        "10/19"
+      ],
+      "makro_pct": 64.01,
+      "mikro_pct": 66.67,
+      "ponderirani_pct": 65.79
+    },
+    "fields": [
+      [
+        "stvarni",
+        "F1"
+      ],
+      [
+        "makro_pct",
+        "mikro_pct",
+        "ponderirani_pct"
+      ]
+    ]
+  },
+  {
+    "id": "P4",
+    "lang": "HR",
+    "title": "Retention with right censoring",
+    "prompt": "Za korisnika je naveden dan registracije pa dani aktivnosti. A 1:[1,2,8,8,15], B 2:[3,10,13], C 4:[10,11,17,18], D 7:[7,14,22], E 8:[9,14,21], F 10:[16,24], G 12:[13,19,20], H 15:[15,22], I 18:[18,19,25]. Promatranje završava istekom dana 25. Tjedan povratka 1 je od registracije +7 do +13 uključivo, a tjedan 2 od +14 do +20. U nazivnik svakog tjedna uključi samo korisnike kojima je do kraja promatranja završio cijeli taj tjedan, čak i ako se drugi već jesu vratili. Broji korisnika najviše jednom po tjednu. Za svaki tjedan navedi [broj podobnih, broj povratnika]. Za korisnike s oba tjedna potpuno promatrana navedi abecedno povratnike u oba tjedna i postotak koji se vratio u drugom među onima koji su se vratili u prvom (samo ta potpuno promatrana skupina). Samo JSON s ključevima t1,t2,oba (niz oznaka korisnika), uvjetni_pct (broj zaokružen na dvije decimale).",
+    "checks": [
+      "Week 1 includes A through G, six return and F does not. Week 2 includes A, B and C, with A and C returning.",
+      "Within A, B, C the first-week returners are all three. Both-week users A,C yield 66.67%."
+    ],
+    "format": "Only a JSON object with two count pairs, a sorted string array and a numeric percentage.",
+    "expected": {
+      "t1": [
+        7,
+        6
+      ],
+      "t2": [
+        3,
+        2
+      ],
+      "oba": [
+        "A",
+        "C"
+      ],
+      "uvjetni_pct": 66.67
+    },
+    "fields": [
+      [
+        "t1",
+        "t2"
+      ],
+      [
+        "oba",
+        "uvjetni_pct"
+      ]
+    ]
+  },
+  {
+    "id": "P5",
+    "lang": "EN",
+    "title": "Overlapping service interruptions",
+    "prompt": "Two independent services report downtime on the same clock. Intervals are half-open [start,end) in minutes. Observe only [0,120). Service A: [0,13), [9,24), [33,45), [43,58), [75,103), [107,129). Service B: [−5,4), [15,21), [21,36), [41,48), [54,61), [80,92), [100,112). Clip and merge before counting. Touching intervals count as one continuous episode. Find downtime of each service, minutes both were down, minutes exactly one was down, and minutes both were up. For simultaneous downtime count distinct episodes and give the longest as [start,end], breaking ties by earliest start. Return only a JSON object with integer fields A, B, both_down, one_down, both_up, episodes and a pair of integers under longest.",
+    "checks": [
+      "A down 90, B down 63. Simultaneous downtime 47, exactly one down 59, both up 14.",
+      "Eight simultaneous outages. The longest runs from minute 80 to minute 92."
+    ],
+    "format": "Only JSON with six integer fields and a two-integer array.",
+    "expected": {
+      "A": 90,
+      "B": 63,
+      "both_down": 47,
+      "one_down": 59,
+      "both_up": 14,
+      "episodes": 8,
+      "longest": [
+        80,
+        92
+      ]
+    },
+    "fields": [
+      [
+        "A",
+        "B",
+        "both_down",
+        "one_down",
+        "both_up"
+      ],
+      [
+        "episodes",
+        "longest"
+      ]
+    ]
+  },
+  {
+    "id": "K1",
+    "lang": "HR",
+    "title": "Revised intervals and simultaneous load",
+    "prompt": "Napiši Python 3 funkciju load(rows, lo, hi). Jednokratni iterator rows daje (id, rev, start, end, weight), s tekstualnim id, cijelim rev i cjelobrojnim vremenima. Za svaki id odaberi najviši rev, pri izjednačenju zadnji zapis u ulazu. Tek zatim odbaci zapise u kojima je weight None (brisanje). Inače je weight pozitivan cijeli broj i start < end. Zbroji aktivne težine u svakom trenutku poluotvorenog prozora [lo, hi), lo < hi. Svaki zapis vrijedi u [start, end), događaji u istom trenutku djeluju zajedno. Vrati n-torku (najveći zbroj, prvi trenutak tog maksimuma, ukupno trajanje svih dijelova prozora s tim maksimumom). Ako nema preklapanja s prozorom vrati (0, lo, hi-lo). Granice mogu biti udaljene milijarde jedinica. Ne mijenjaj ulaz. Za n redaka i u različitih id koristi očekivano O(n + u log u) vremena i O(u) memorije. Samo definicija funkcije, bez uvoza, komentara i Markdowna, najviše 25 nepraznih redaka.",
+    "checks": [
+      "Select the last maximum revision per ID including tombstones, clip survivors to the half-open window and aggregate simultaneous changes without counting zero-length peaks.",
+      "Return the maximum, earliest maximizing time and total maximizing duration across disjoint spans, including the all-zero case. Meet iterator, complexity and nonmutation constraints."
+    ],
+    "format": "Only a valid Python 3 function load(rows, lo, hi), up to 25 nonblank lines. No imports, comments or Markdown."
+  },
+  {
+    "id": "K2",
+    "lang": "HR",
+    "title": "Shared state across lazy streams",
+    "prompt": "Odredi točan ispis ovog Python 3 programa bez pokretanja koda. Prati redoslijed vrednovanja, stanje dijeljenog popisa, snimke i dohvate iz zatvorenog dosega. Vrati samo JSON niz od šest nizova s po četiri cijela broja, bez objašnjenja.\n\ndef factory(n, box=[]):\n    funcs = []\n    for i in range(n):\n        box.append(i + len(box))\n        funcs.append(lambda j=i, b=box[:]: [i, j, sum(b), sum(box)])\n    def stream():\n        for f in funcs:\n            box.append(box.pop(0) + 1)\n            yield f()\n    return stream(), funcs[-1]\na, fa = factory(2)\nx = next(a)\nb, fb = factory(3)\ny = next(b)\nz = next(a)\nprint([x, y, z, fa(), next(b), fb()])",
+    "checks": [
+      "x, y and z are [1,0,0,3], [2,0,5,16], [1,1,2,17].",
+      "The last three results are [1,1,2,17], [2,1,9,18], [2,2,15,18]."
+    ],
+    "format": "Only a JSON array of six four-integer arrays.",
+    "expected": [
+      [
+        1,
+        0,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        5,
+        16
+      ],
+      [
+        1,
+        1,
+        2,
+        17
+      ],
+      [
+        1,
+        1,
+        2,
+        17
+      ],
+      [
+        2,
+        1,
+        9,
+        18
+      ],
+      [
+        2,
+        2,
+        15,
+        18
+      ]
+    ],
+    "fields": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "id": "K3",
+    "lang": "HR",
+    "title": "Longest streak with corrections and ties",
+    "prompt": "Napiši jedan upit za PostgreSQL 15. Tablice su lines(line_id INTEGER PRIMARY KEY) i trips(trip_id INTEGER, rev INTEGER, event_id INTEGER UNIQUE, line_id INTEGER, day DATE, cancelled BOOLEAN, delay INTEGER). Samo delay može biti NULL. Za svaki trip_id najprije u cijeloj tablici odaberi najviši rev, a kod izjednačenja najveći event_id. Ispravak može promijeniti datum, liniju i status. Za svaku liniju iz lines nađi najdulji niz uzastopnih kalendarskih dana unutar ožujka 2026. u kojima je bilo najmanje dvije neotkazane vožnje, sve neotkazane vožnje imaju poznat delay i nijedna od njih nema delay veći od 5. Dan bez vožnje prekida niz. Više nizova jednake duljine razriješi najranijim početkom. Vrati line_id, početak kao first_day (DATE), duljinu u danima kao len. Za linije bez valjanog dana vrati NULL i 0. Poredaj po len silazno, zatim po line_id uzlazno. Samo jedan SQL iskaz do 30 nepraznih redaka, bez komentara i Markdowna. CTE su dopušteni.",
+    "checks": [
+      "Resolve revisions globally using both keys before filtering March, line or cancellations. Group by line and date, require at least two, none unknown and max delay at most five.",
+      "Find truly consecutive calendar-day islands per line, choose longest then earliest, preserve all lines with NULL and zero, and return the named columns in the correct order."
+    ],
+    "format": "One valid PostgreSQL statement, up to 30 nonempty lines, without comments or Markdown."
+  },
+  {
+    "id": "K4",
+    "lang": "HR",
+    "title": "Peer groups, range and outer ranking",
+    "prompt": "Za sljedeći upit u PostgreSQL-u 15 vrati samo konačan rezultat kao JSON niz nizova [id,s,p,c,r] po id-u. SQL NULL zapiši kao JSON null. Bez objašnjenja.\nWITH e(id,g,d,v) AS (VALUES\n (1,'a',1,4),(2,'a',1,6),(3,'a',2,NULL),(4,'a',4,3),(5,'a',4,-2),\n (6,'b',1,7),(7,'b',3,2),(8,'b',3,NULL),(9,'b',4,5)\n),\nq AS (\n SELECT id,d,g,\n  SUM(v) OVER (PARTITION BY g ORDER BY d GROUPS BETWEEN 1 PRECEDING AND CURRENT ROW EXCLUDE CURRENT ROW) AS s,\n  LAG(v,1,-9) OVER (PARTITION BY g ORDER BY d,id) AS p,\n  COUNT(v) OVER (PARTITION BY g ORDER BY d RANGE BETWEEN 1 PRECEDING AND CURRENT ROW) AS c\n FROM e\n),\nz AS (\n SELECT *,DENSE_RANK() OVER (PARTITION BY g ORDER BY s DESC NULLS LAST) AS r\n FROM q WHERE id NOT IN (2,7)\n)\nSELECT id,s,p,c,r FROM z ORDER BY id;",
+    "checks": [
+      "For group a, retain peer and prior-group effects before the exclusion of row 2. Re-rank after the outer filter. Rows 1,3,4,5 must all match.",
+      "For group b, distinguish a null lag from a missing row and use the numeric RANGE. Keep effects of row 7 in the first windows. Rows 6,8,9 must all match."
+    ],
+    "format": "Only a JSON array of seven five-cell rows, each element numeric or null.",
+    "expected": [
+      [
+        1,
+        6,
+        -9,
+        2,
+        2
+      ],
+      [
+        3,
+        10,
+        6,
+        2,
+        1
+      ],
+      [
+        4,
+        -2,
+        null,
+        2,
+        4
+      ],
+      [
+        5,
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        6,
+        null,
+        -9,
+        1,
+        3
+      ],
+      [
+        8,
+        9,
+        2,
+        1,
+        1
+      ],
+      [
+        9,
+        2,
+        null,
+        2,
+        2
+      ]
+    ],
+    "fields": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ]
+  },
+  {
+    "id": "K5",
+    "lang": "EN",
+    "title": "Users active on multiple distinct timestamps",
+    "prompt": "Write a JavaScript function peak(events, width, k). The input is sorted by timestamp and contains [integerTime, userString] pairs. Time and all time differences are safe integers. Width and k are positive integers. For each distinct event time t, count users present at k or more DISTINCT timestamps in (t-width, t]. Any number of events by a user at one timestamp counts just once, even when interleaved with other users. All strings including \"__proto__\" are valid. Return [highestCount, earliestTimeWithThatCount, numberOfDistinctEventTimesWithThatCount]. A nonempty input may have highestCount zero. Return [0,null,0] for empty input. Use expected O(n) time and O(u) auxiliary space where u is the maximum distinct users in an active window. The input is random-access. Do not mutate it. Output only the function in at most 32 nonempty lines without imports, comments or Markdown.",
+    "checks": [
+      "Count distinct user-time pairs despite arbitrary interleaving. Remove exactly the expired timestamps, maintain threshold crossings correctly and support arbitrary string keys.",
+      "Score once per time, return earliest peak and number of tied times, handle zero peaks and empty input, with no mutation. Expected linear time and memory proportional to active users, not events."
+    ],
+    "format": "One valid JavaScript function peak(events, width, k), at most 32 nonempty lines. No imports, comments or Markdown."
+  }
+]

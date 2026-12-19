@@ -1,0 +1,22 @@
+{
+  "label": "E096",
+  "code": "M01",
+  "task": "K4",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "39063c9f0816f47ea46e7079fe684e1d15cf84f19b1f2e140f6b03e9a5be9fe1",
+  "limit": 8192,
+  "utc": "2026-12-14T18:15:42.002261+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 15537,
+  "answer": "[[1,null,-9,2,2],[3,10,6,2,1],[4,null,null,2,2],[5,null,3,2,2],[6,null,-9,1,3],[8,7,2,1,1],[9,2,null,2,2]]",
+  "finish": "stop",
+  "inp": 296,
+  "out": 1751,
+  "usd": 0.00427273,
+  "completed_utc": "2026-12-14T18:15:57.540946+00:00",
+  "response_sha256": "d79eb7a873ac6822d0d114176a54e9e48c5bc472cb7d6f8de84c38a6f960863c",
+  "response_id_sha256": "aa36eeb7c2f7357c5d1165bb829ffba1805ec1a7222285b550c2db54e5de3d55",
+  "answer_sha256": "13ffafab88a773282d6bf5b34015e6058a38942ac048b09ac76ee94bca8661ec"
+}

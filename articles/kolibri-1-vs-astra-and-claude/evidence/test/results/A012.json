@@ -1,0 +1,16 @@
+{
+  "label": "A012",
+  "code": "M09",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T15:57:30.168462+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3665,
+  "answer": "Poštovani, dostavite tablicu za ožujak do 14. travnja u 12:00. Alternativno, obavijestite nas danas ako to nije moguće. Unaprijed zahvaljujem.",
+  "finish": "stop",
+  "inp": 141,
+  "out": 58,
+  "usd": 2.57e-05
+}

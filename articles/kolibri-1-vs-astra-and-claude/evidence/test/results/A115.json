@@ -1,0 +1,16 @@
+{
+  "label": "A115",
+  "code": "M10",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:06:11.022582+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4271,
+  "answer": "Od 2. do 4. svibnja dizalo ne radi od 9 do 13 sati, 3. svibnja do 16 sati. Stubište je otvoreno. Izvođač je prošle godine ugradio nova vrata. S poštovanjem, stanari. (32 riječi)",
+  "finish": "stop",
+  "inp": 1158,
+  "out": 90,
+  "usd": 0.0004992000000000001
+}

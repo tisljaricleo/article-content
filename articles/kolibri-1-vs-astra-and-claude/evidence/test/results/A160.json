@@ -1,0 +1,16 @@
+{
+  "label": "A160",
+  "code": "M08",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:10:09.041268+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2951,
+  "answer": "Studija B je korisnija jer ima veću reprezentativnost. Studija A: 8/10 = 80%. Studija B: 130/200 = 65%. Studija B je pouzdanija jer uključuje veći, nasumičan uzorak korisnika, što bolje odražava stvarno stanje u ukupnoj populaciji korisnika.",
+  "finish": "stop",
+  "inp": 165,
+  "out": 93,
+  "usd": 0.00040686
+}

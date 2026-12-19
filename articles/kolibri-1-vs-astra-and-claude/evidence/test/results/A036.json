@@ -1,0 +1,16 @@
+{
+  "label": "A036",
+  "code": "R02",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T15:59:38.734432+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1480,
+  "answer": "**Informativan:** Gradski bicikli besplatni vikendom tijekom cijelog svibnja\n\n**Duhovit:** Svibanj časti: pedalirajte vikendom, novčanik neka odmara",
+  "finish": "stop",
+  "inp": 89,
+  "out": 74,
+  "usd": 0.003672
+}

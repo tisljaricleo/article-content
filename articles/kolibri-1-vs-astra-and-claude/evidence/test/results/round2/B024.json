@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B024",
+  "task": "D1",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:48:46.499853+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2928,
+  "answer": "{\"Iva\":36,\"Leo\":25,\"Ena\":50,\"Tin\":60}",
+  "finish": "stop",
+  "inp": 360,
+  "out": 489,
+  "usd": 0.00033144000000000007
+}

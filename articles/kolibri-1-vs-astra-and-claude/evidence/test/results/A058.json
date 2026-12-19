@@ -1,0 +1,16 @@
+{
+  "label": "A058",
+  "code": "M06",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:01:15.530166+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 1208,
+  "answer": "You must submit a valid form to get reimbursed. Even then, approval is not guaranteed.",
+  "finish": "stop",
+  "inp": 63,
+  "out": 119,
+  "usd": 7.672e-05
+}

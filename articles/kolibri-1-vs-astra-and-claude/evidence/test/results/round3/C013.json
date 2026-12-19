@@ -1,0 +1,19 @@
+{
+  "label": "C013",
+  "code": "M01",
+  "task": "D2",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B025",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "e8de0cd990fcd380e96741363ce74467c70336757208af24835fae213c9aea09",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:33.147780+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 16679,
+  "answer": "Dora | šalje provjereni popis | ponedjeljak do 12 sati\nLuka | traži pisanu suglasnost | ponedjeljak do 16 sati\nLuka | objavljuje kartu | utorak u 9 sati uz pismenu suglasnost",
+  "finish": "stop",
+  "inp": 269,
+  "out": 1950,
+  "usd": 0.0047116300000000005
+}

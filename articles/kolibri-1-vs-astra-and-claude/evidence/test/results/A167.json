@@ -1,0 +1,16 @@
+{
+  "label": "A167",
+  "code": "M02",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:11:01.332544+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1478,
+  "answer": "Studija B je korisnija jer koristi nasumični uzorak (130/200 = 65% zadovoljnih), dok Studija A ima pristranost (8/10 = 80%) zbog samostalnog izbora.",
+  "finish": "stop",
+  "inp": 118,
+  "out": 61,
+  "usd": 5.9730000000000006e-05
+}

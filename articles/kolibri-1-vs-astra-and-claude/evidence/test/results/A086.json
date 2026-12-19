@@ -1,0 +1,16 @@
+{
+  "label": "A086",
+  "code": "M04",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:03:27.293291+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 950,
+  "answer": "Verzija **A** dopušta **12 prijava po timu do 1. lipnja**, dok **B** ograničava na **8 prijava do 8. lipnja**, dok **besplatnost prijava** ostaje nepromijenjena.",
+  "finish": "stop",
+  "inp": 95,
+  "out": 60,
+  "usd": 2.5575e-05
+}

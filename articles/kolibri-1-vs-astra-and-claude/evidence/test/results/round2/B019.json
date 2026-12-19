@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B019",
+  "task": "H5",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:48:21.692710+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2237,
+  "answer": "Your cancellation qualifies for a €38 refund (€41 paid minus the non-refundable €3 service fee). The operator moved your trip by 95 minutes, so the 24-hour refund window applies even to promotional tickets. You requested cancellation at 14:50 Wednesday, 10 minutes before the window closed.",
+  "finish": "stop",
+  "inp": 149,
+  "out": 65,
+  "usd": 0.003792
+}

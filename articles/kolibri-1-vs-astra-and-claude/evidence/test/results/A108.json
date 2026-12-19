@@ -1,0 +1,16 @@
+{
+  "label": "A108",
+  "code": "M01",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:05:18.503381+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6398,
+  "answer": "Dizalo neće raditi od 2. do 4. svibnja od 9 do 13 sati, osim 3. svibnja do 16 sati. Stubište ostaje otvoreno.",
+  "finish": "stop",
+  "inp": 106,
+  "out": 666,
+  "usd": 0.0016200799999999999
+}

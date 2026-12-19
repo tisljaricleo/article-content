@@ -1,0 +1,16 @@
+{
+  "label": "A389",
+  "code": "M04",
+  "task": "K5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:27:13.084425+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 773,
+  "answer": "```javascript\nfunction unique(xs) { return xs.filter((v, i, a) => a.indexOf(v) === i); }\n```",
+  "finish": "stop",
+  "inp": 46,
+  "out": 31,
+  "usd": 1.2705000000000001e-05
+}

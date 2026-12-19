@@ -1,0 +1,16 @@
+{
+  "label": "A291",
+  "code": "M04",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:20:37.449631+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 2005,
+  "answer": "Za zadane parove `(1, 8)`, `(2, 0)`, `(1, 6)`, `(3, 5)`, `(2, 4)`, zadnje stanje za svaki identifikator je:\n\n- `1` → `8` (jer je zadnji par `(1, 8)`)\n- `2` → `4` (jer je zadnji par `(2, 4)`)\n- `3` → `5` (jedini par za `3`)\n\nZbroj svih zadnjih stanja je `8 + 4 + 5 = 17`.\n\nJSON odgovor:\n```json\n{\n  \"broj_id\": 3,\n  \"zbroj\": 17\n}\n```",
+  "finish": "stop",
+  "inp": 79,
+  "out": 158,
+  "usd": 3.9105000000000006e-05
+}

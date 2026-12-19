@@ -1,0 +1,22 @@
+{
+  "label": "E105",
+  "code": "R01",
+  "task": "I5",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "8e075245d1c0174f4f517d86f7aedff55335a7b8c8aa29db117aa101476294bb",
+  "limit": 8192,
+  "utc": "2026-12-14T18:17:02.171865+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3499,
+  "answer": "**Valid protocol:** The error interval passes, but the time bound fails because 3.000 is not strictly above 3 seconds. The primary claim fails; all secondary outcomes are descriptive only.\n\n**Slide’s counterfactual:** “At least” makes both primary criteria pass. Holm testing proceeds:\n\n| Endpoint | p-value | Threshold | Decision |\n|---|---:|---:|---|\n| B | .012 | .05/3 ≈ .0167 | Reject |\n| A | .018 | .05/2 = .025 | Reject |\n| C | .030 | .05/1 = .050 | Reject |\n\nAll three secondary endpoints would be significant.\n\nThe unplanned subgroup p=.001 cannot rescue the primary claim because it cannot replace a failed prespecified criterion.",
+  "finish": "stop",
+  "inp": 205,
+  "out": 165,
+  "usd": 0.00824,
+  "completed_utc": "2026-12-14T18:17:05.673394+00:00",
+  "response_sha256": "794643ac1d018317c9f89f30c1c5d25601c6a56aaf95f43ea048adb84f4e5b1b",
+  "response_id_sha256": "2fb7156692d180d1135ea83cc6ec3dd1e790d15bc409bbe82c1ad4688b485277",
+  "answer_sha256": "48768221a124fc0dd4a4765e288ab8075b238e356d107fbee97da72ff5c17211"
+}

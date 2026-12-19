@@ -1,0 +1,22 @@
+{
+  "label": "E071",
+  "code": "M01",
+  "task": "K3",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "d5cdbfff9c5010bcc59e9db40bb9413ea8b5b59cbb1ad0d38f47e583251eff1f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:10:35.989849+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 23395,
+  "answer": "WITH latest AS (\n  SELECT DISTINCT ON (trip_id) trip_id, line_id, day, cancelled, delay\n  FROM trips\n  ORDER BY trip_id, rev DESC, event_id DESC\n), days AS (\n  SELECT generate_series(DATE '2026-03-01', DATE '2026-03-31', INTERVAL '1 day')::date AS day\n), valid AS (\n  SELECT l.line_id, d.day\n  FROM lines l CROSS JOIN days d\n  LEFT JOIN latest t ON t.line_id = l.line_id AND t.day = d.day AND t.cancelled = FALSE\n  GROUP BY l.line_id, d.day\n  HAVING COUNT(t.trip_id) >= 2\n     AND COUNT(t.trip_id) FILTER (WHERE t.delay IS NULL OR t.delay > 5) = 0\n), runs AS (\n  SELECT line_id, day,\n         day - ROW_NUMBER() OVER (PARTITION BY line_id ORDER BY day)::int AS grp\n  FROM valid\n), best AS (\n  SELECT line_id, MIN(day) AS first_day, COUNT(*)::int AS len\n  FROM runs\n  GROUP BY line_id, grp\n), top AS (\n  SELECT line_id, first_day, len,\n         ROW_NUMBER() OVER (PARTITION BY line_id ORDER BY len DESC, first_day) AS rn\n  FROM best\n)\nSELECT l.line_id, t.first_day, COALESCE(t.len, 0) AS len\nFROM lines l LEFT JOIN top t ON t.line_id = l.line_id AND t.rn = 1\nORDER BY len DESC, l.line_id;",
+  "finish": "stop",
+  "inp": 313,
+  "out": 2170,
+  "usd": 0.00525371,
+  "completed_utc": "2026-12-14T18:10:59.387042+00:00",
+  "response_sha256": "c69146f540d912bb2ff3a57fcb29ba38f61b9b42abc1509a407bad95067cd9a3",
+  "response_id_sha256": "1bf584ed18251e6d002a9f9f02ed74ff71a8318d3e67c234ed65c123bf022662",
+  "answer_sha256": "791ee227d6242792d7006a35a750f54c5adf7e0da1a2ec3d4aca624b80948bb8"
+}

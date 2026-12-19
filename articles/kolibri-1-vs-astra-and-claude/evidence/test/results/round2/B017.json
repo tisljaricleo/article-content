@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B017",
+  "task": "H5",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:48:06.651036+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5437,
+  "answer": "Your cancellation is approved, and we will refund €38. You paid €41: the €38 fare is refundable, but the €3 service fee is not. Promotional tickets normally can't be refunded, but the operator moved your trip by 95 minutes, which exceeds the 90-minute threshold. You applied with 10 minutes left of the 24-hour window.",
+  "finish": "stop",
+  "inp": 238,
+  "out": 609,
+  "usd": 0.026264
+}

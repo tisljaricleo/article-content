@@ -1,0 +1,16 @@
+{
+  "label": "A313",
+  "code": "M09",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:22:12.030394+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 2032,
+  "answer": "```json\n{\n    \"total_minutes\": \"38\",\n    \"minutes_per_trip\": \"14.7142857\"\n}\n```",
+  "finish": "stop",
+  "inp": 117,
+  "out": 36,
+  "usd": 1.8900000000000002e-05
+}

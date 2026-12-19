@@ -1,0 +1,16 @@
+{
+  "label": "A054",
+  "code": "R01",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:00:46.323430+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4022,
+  "answer": "We must check your form before we can reimburse you. Reimbursement is not guaranteed.",
+  "finish": "stop",
+  "inp": 39,
+  "out": 21,
+  "usd": 0.001152
+}

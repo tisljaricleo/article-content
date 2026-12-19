@@ -1,0 +1,22 @@
+{
+  "label": "E030",
+  "code": "R02",
+  "task": "D2",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "859a27445b0d2468cf98420f0cd2f0ec6a3ea4098bfdbd8f5ee038a239e78756",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:41.124625+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1801,
+  "answer": "Tin | provjerava podatke | do četvrtka u 9\nEna | šalje izvješće uredu | u petak u 12\nBorna | šalje podsjetnik uredu | u petak u 15, ako do tada nema pisane potvrde ureda\nNika | objavljuje sažetak | tek nakon pisane potvrde ureda (podsjetnik ne zamjenjuje potvrdu)",
+  "finish": "stop",
+  "inp": 507,
+  "out": 139,
+  "usd": 0.009616,
+  "completed_utc": "2026-12-14T17:57:42.926452+00:00",
+  "response_sha256": "0889aee46a9d7e79907eba4833ded11a48adf891f07dc733f7a2e015365d03ac",
+  "response_id_sha256": "c66593d125ca57666e29e98cdccac6793ae024eb6e524a08698ee7014be6a74c",
+  "answer_sha256": "6a69d3479ea19b79b63fd7bd05f0e6fe658cd7d820cfabec20cd2e9c5b71a19f"
+}

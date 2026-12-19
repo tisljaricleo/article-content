@@ -1,0 +1,16 @@
+Od deset europskih AI modela koje smo isprobali najviše me iznenadio njemački Kolibri-1.
+
+Na 48 zadataka na hrvatskom osvojio je 91 od mogućih 96 bodova. Astra je osvojila 94, a Claude 95.
+
+U završnu usporedbu uključili smo i francuski Mistral Large 4. Uz tih 48 zadataka sva četiri modela dobila su još 12 na engleskom.
+
+Zanimalo nas je kako pišu i prevode, uspoređuju dokumente, provjeravaju tvrdnje prema priloženim izvorima, rješavaju logičke zadatke, obrađuju podatke i pišu kod.
+
+Bodovi za sadržaj i procijenjeni trošak za svih 60 zadataka
+
+• Kolibri-1 — 108/120 za 0,07 USD
+• GPT-6.3 Astra — 116/120 za 0,40 USD
+• Claude Fable 5.2 — 118/120 za 1,30 USD
+• Mistral Large 4 — 98/120 za 0,32 USD
+
+Poveznicu na cijelu analizu ostavljam u prvom komentaru.

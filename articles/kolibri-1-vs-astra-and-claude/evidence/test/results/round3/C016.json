@@ -1,0 +1,19 @@
+{
+  "label": "C016",
+  "code": "M01",
+  "task": "D3",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B031",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "5d2884e129b283cb68c53dd721a33d919e8cd9314656e15d7826edc9ead42316",
+  "limit": 8192,
+  "utc": "2026-12-14T17:10:04.454556+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 15170,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 280,
+  "out": 747,
+  "usd": 0.0019411699999999999
+}

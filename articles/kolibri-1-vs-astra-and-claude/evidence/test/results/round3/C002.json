@@ -1,0 +1,19 @@
+{
+  "label": "C002",
+  "code": "M06",
+  "task": "H1",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B002",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "5a7b0cce0d9a955b35044a1401bb152d0c0e24eca7d2e8b743cdc2e6b46e7e3f",
+  "limit": 8192,
+  "utc": "2026-12-14T17:07:57.421994+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3330,
+  "answer": "Predmet: Ispravak obavijesti o prijavama\nUred mjesnog odbora netočno je javio da su sve prijave odbijene i da treba ponovno poslati obrazac. Prijave su zaprimljene; odluka još nije donesena. Samo oni bez potvrde trebaju do 18. lipnja u 14:00 poslati broj prijave na prijave@primjer.test, bez priloga. Obrazac nije potrebno ponovno slati.",
+  "finish": "stop",
+  "inp": 218,
+  "out": 714,
+  "usd": 0.00043472000000000004
+}

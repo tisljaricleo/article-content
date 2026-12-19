@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B106",
+  "task": "K2",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:57:28.480005+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3473,
+  "answer": "build(2): acc shared default list. i=0: acc=[0], lambda k=1. i=1: acc=[0,1], k=2. After the loop i=1 (build's local, closure for this call).\n\nfirst = a[0]() -> (1, 1, sum(acc)=1) -> (1,1,1).\n\nbuild(3): same acc. i=0: acc=[0,1,0], k=3. i=1: acc=[0,1,0,1], k=4. i=2: acc=[0,1,0,1,2], k=5. i=2 in this call's closure.\n\na[-1]() -> k=2, i=1 (first call's closure), sum(acc)=4 -> (2,1,4)\nb[0]() -> (3,2,4)\nb[-1]() -> (5,2,4)\n\n[[1,1,1],[2,1,4],[3,2,4],[5,2,4]]",
+  "finish": "stop",
+  "inp": 220,
+  "out": 283,
+  "usd": 0.01308
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C006",
+  "code": "M06",
+  "task": "H3",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B011",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "1e07c02a5458222f28a6554bcb157bf890ec4ad494499fc3166d53d9ada3573d",
+  "limit": 8192,
+  "utc": "2026-12-14T17:08:30.126244+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 20240,
+  "answer": "Kraća vremena čekanja bila su poželjnija. Prilagođena srednja razlika (novi minus standardni) iznosila je −0,8 minuta (95 % CI, −2,1 do +0,5). Gornja granica bila je ispod unaprijed određene granice neinferiornosti od jedne minute. To podupire neinferiornost, ali ne utvrđuje superiornost.",
+  "finish": "stop",
+  "inp": 173,
+  "out": 871,
+  "usd": 0.00051544
+}

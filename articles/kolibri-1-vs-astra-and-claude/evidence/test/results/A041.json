@@ -1,0 +1,16 @@
+{
+  "label": "A041",
+  "code": "M05",
+  "task": "H4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:00:14.324667+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2110,
+  "answer": "\n\nRazlika nije bila statistički značajna. To ne izključuje umjeren efekat, posebno u malim gradovima.",
+  "finish": "stop",
+  "inp": 98,
+  "out": 170,
+  "usd": 0.00017273048
+}

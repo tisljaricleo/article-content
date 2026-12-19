@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B014",
+  "task": "H4",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:47:34.749238+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2678,
+  "answer": "- Broj pritužbi porastao je sa 120 na 144 (za 20 %). Udio pritužbi u ukupnom broju vožnji smanjio se s 5 % (120 na 2.400 vožnji) na 4 % (144 na 3.600 vožnji), odnosno za 1 postotni bod ili relativno 20 %.\n- Na temelju podataka iz samo dvaju razdoblja ne može se zaključiti da su nova pravila uzrokovala smanjenje udjela pritužbi.",
+  "finish": "stop",
+  "inp": 157,
+  "out": 125,
+  "usd": 0.006256
+}

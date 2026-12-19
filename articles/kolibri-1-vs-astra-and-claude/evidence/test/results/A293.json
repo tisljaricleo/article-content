@@ -1,0 +1,16 @@
+{
+  "label": "A293",
+  "code": "M05",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:20:41.128468+00:00",
+  "status": "LIMIT",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 10591,
+  "answer": "",
+  "finish": "length",
+  "inp": 135,
+  "out": 1024,
+  "usd": 0.00085324356
+}

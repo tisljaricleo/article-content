@@ -1,0 +1,16 @@
+{
+  "label": "A347",
+  "code": "M07",
+  "task": "K2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "nextbit:eu/alia-salamandra:40b",
+  "utc": "2026-12-14T16:24:10.539859+00:00",
+  "status": "OK",
+  "served": "nextbit:eu/alia-salamandra:40b",
+  "ms": 9175,
+  "answer": "The user wants to modify the given function `avg(xs)`.\nAccording to the prompt:\n- If the list is empty, return `None`\n- If the list is not empty, return the average (which is currently `sum(xs) / len(xs)`)\n\nSo the modified expression should be:\n`sum(xs) / len(xs) if xs else None`\n\nLet's check the constraints.\n- Python 3\n- Return value: `sum(xs) / len(xs)` for non-empty, `None` for empty.\n- The prompt says \"Zamijeni izraz nakon return tako da prazan spisak daje None, a ostali prosjek. Vrati samo zamjenski izraz bez riječi return.\"\n- So just `.avg(xs) = sum(xs) / len(xs) if xs else None`\n\nWait, the original code has `return sum(xs) / len(xs)`.\nIf xs is empty, `sum([])` raises a ValueError.\nThe prompt specifically says: \"zamijeni izraz nakon return tako da prazan spisak daje None\".\nSo `return sum(xs) / len(xs) if xs else None` is correct.\n\nLet's write out the updated code block.\n</think>sum(xs) / len(xs) if xs else None",
+  "finish": "stop",
+  "inp": 72,
+  "out": 283,
+  "usd": 0.0001914
+}

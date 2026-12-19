@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B053",
+  "task": "I4",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:51:24.944829+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4301,
+  "answer": "Nasumično rasporediti 120 vozača u dvije skupine po 60, bez promjene rasporeda linija. Eksperimentalna skupina prolazi obuku prije početka praćenja, a kontrolna nakon njegova završetka. Obje skupine pratiti tijekom ista četiri tjedna na svih osam linija. Ishod je udio polazaka kod kojih stvarno vrijeme polaska premašuje planirano za više od pet minuta. Primijeniti logistički mješoviti model sa slučajnim učinkom vozača zbog ponovljenih mjerenja te fiksnim učincima skupine, linije, datuma i početka smjene. Analizirati prema načelu namjere liječenja (ITT): vozače koji ne pristupe obuci zadržati u izvorno dodijeljenoj skupini.",
+  "finish": "stop",
+  "inp": 220,
+  "out": 189,
+  "usd": 0.00932
+}

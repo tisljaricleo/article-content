@@ -1,0 +1,22 @@
+{
+  "label": "E029",
+  "code": "M01",
+  "task": "D2",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "5d812413105e7ec6b3c5584c047ab01c63093c3c968da281d46fd9b996f2dcca",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:29.761143+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 11101,
+  "answer": "Tin | provjerava podatke | do četvrtka u 9\nEna | šalje izvješće uredu | petak u 12\nBorna | šalje podsjetnik | ako do petka u 15 nema pisane potvrde, upravo u petak u 15\nNika | objavljuje sažetak | nakon pisane potvrde ureda",
+  "finish": "stop",
+  "inp": 392,
+  "out": 1385,
+  "usd": 0.00350119,
+  "completed_utc": "2026-12-14T17:57:40.862695+00:00",
+  "response_sha256": "63c001fb4de49b0ce163d33a6daa62d4620eab2bed49361fd33a13411cc45609",
+  "response_id_sha256": "bb09ce4088f6586d1df3bffbb897829daee2c2603a775e50601fe530f4f74634",
+  "answer_sha256": "6809df0b5e877d6eafbd3470c940c19cc48d8fa577274f5d38b3d7e305878461"
+}

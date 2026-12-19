@@ -1,0 +1,16 @@
+{
+  "label": "A283",
+  "code": "M08",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:19:44.083355+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 7118,
+  "answer": "```json\n{\n  \"A\": 17,\n  \"B\": 8,\n  \"C\": 0\n}\n```",
+  "finish": "stop",
+  "inp": 150,
+  "out": 29,
+  "usd": 0.00020768
+}

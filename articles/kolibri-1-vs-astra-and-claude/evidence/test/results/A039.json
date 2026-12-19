@@ -1,0 +1,16 @@
+{
+  "label": "A039",
+  "code": "R01",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T15:59:45.936220+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2160,
+  "answer": "1. **Informativan:** Besplatna posudba gradskih bicikala vikendom tijekom svibnja\n2. **Duhovit:** Svibanjski vikendi: pedale rade, novčanik odmara!",
+  "finish": "stop",
+  "inp": 59,
+  "out": 52,
+  "usd": 0.002552
+}

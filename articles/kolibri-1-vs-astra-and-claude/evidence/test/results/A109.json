@@ -1,0 +1,16 @@
+{
+  "label": "A109",
+  "code": "M02",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:05:25.258074+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1101,
+  "answer": "Od 2. do 4. svibnja dizalo ne radi 9–13 h, 3. svibnja do 16 h. Stubište je otvoreno. Vrata su zamijenjena prošle godine.",
+  "finish": "stop",
+  "inp": 106,
+  "out": 52,
+  "usd": 5.181e-05
+}

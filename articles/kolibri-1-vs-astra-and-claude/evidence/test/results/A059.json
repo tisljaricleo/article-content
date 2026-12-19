@@ -1,0 +1,16 @@
+{
+  "label": "A059",
+  "code": "M09",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:01:17.098191+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3289,
+  "answer": "To get your money back, your form needs to be okay. But there's no promise it will be okay. Please check before you send it in.",
+  "finish": "stop",
+  "inp": 97,
+  "out": 32,
+  "usd": 1.6100000000000002e-05
+}

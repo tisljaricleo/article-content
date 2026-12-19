@@ -1,0 +1,19 @@
+{
+  "label": "C014",
+  "code": "M06",
+  "task": "D2",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B026",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "5345af907f8068fe3cf035a3f736d19e2ada52428aa89bfc744f017c86b19cbd",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:50.025851+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 11383,
+  "answer": "Dora | preuzima provjereni popis | ponedjeljak do 12 sati\nLuka | traži pisanu suglasnost | ponedjeljak do 16 sati\nLuka | objavljuje kartu | nakon pisane suglasnosti",
+  "finish": "stop",
+  "inp": 301,
+  "out": 2033,
+  "usd": 0.00118664
+}

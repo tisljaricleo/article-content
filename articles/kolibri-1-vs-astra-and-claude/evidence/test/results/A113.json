@@ -1,0 +1,16 @@
+{
+  "label": "A113",
+  "code": "M09",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:05:35.203555+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3269,
+  "answer": "Od 2. do 4. svibnja radovi na dizalu od 9 do 13 sati, 3. svibnja do 16 sati, a stubište i dalje otvoreno. Vrata su zamijenjena prošle godine s novim bezbjednosnim sustavom.",
+  "finish": "stop",
+  "inp": 152,
+  "out": 70,
+  "usd": 2.92e-05
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C052",
+  "code": "M01",
+  "task": "K1",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B102",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "3ed2d74a8dfafe7c48426bc8c9cdd98d51a307e9189955d43e9781fffff9d118",
+  "limit": 8192,
+  "utc": "2026-12-14T17:17:32.178207+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 14677,
+  "answer": "def totals(rows):\n    best = {}\n    for i, r, g, v in rows:\n        if i not in best or r >= best[i][0]:\n            best[i] = (r, g, v)\n    res = {}\n    for r, g, v in best.values():\n        if v is not None:\n            res[g] = res.get(g, 0) + v\n    return res",
+  "finish": "stop",
+  "inp": 238,
+  "out": 1509,
+  "usd": 0.00366905
+}

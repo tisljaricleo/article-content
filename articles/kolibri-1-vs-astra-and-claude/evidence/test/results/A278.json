@@ -1,0 +1,16 @@
+{
+  "label": "A278",
+  "code": "M05",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:19:36.854951+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1246,
+  "answer": "\n\n{\"A\":17,\"B\":8,\"C\":0}",
+  "finish": "stop",
+  "inp": 146,
+  "out": 76,
+  "usd": 0.00011923640000000001
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A197",
+  "code": "M02",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:13:30.930544+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 971,
+  "answer": "```json\n{\n  \"iznos\": 240.0,\n  \"promjena_pct\": -4.0\n}\n```",
+  "finish": "stop",
+  "inp": 79,
+  "out": 31,
+  "usd": 3.3495000000000004e-05
+}

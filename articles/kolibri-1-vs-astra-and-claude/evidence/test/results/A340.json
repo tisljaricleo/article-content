@@ -1,0 +1,16 @@
+{
+  "label": "A340",
+  "code": "M10",
+  "task": "K2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:23:54.009763+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2894,
+  "answer": "return xs and sum(xs) / len(xs) or None",
+  "finish": "stop",
+  "inp": 1140,
+  "out": 16,
+  "usd": 0.00046239999999999996
+}

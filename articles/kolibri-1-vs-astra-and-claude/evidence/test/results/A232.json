@@ -1,0 +1,16 @@
+{
+  "label": "A232",
+  "code": "M01",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:16:33.375670+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 2708,
+  "answer": "Prosječna brzina = 200 / (100/50 + 100/100) = 200/3 = **66.67 km/h**",
+  "finish": "stop",
+  "inp": 75,
+  "out": 171,
+  "usd": 0.00045275999999999997
+}

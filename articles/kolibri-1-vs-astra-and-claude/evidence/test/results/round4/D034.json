@@ -1,0 +1,19 @@
+{
+  "label": "D034",
+  "code": "R02",
+  "task": "L2",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B068",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "6d093c25958ef6a82e0f4651a9a894c2247debdc83bafd079be653cf147298b4",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:02.614675+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2145,
+  "answer": "Od 08:00 do 08:10: neto +13 L/min → 30 + 130 = 160 L.\nOd 08:10 do 08:16: samo odvod −5 L/min → 160 − 30 = 130 L.\nOd 08:16: 18 + 12 − 5 = +25 L/min; potrebno 300 − 130 = 170 L → 170/25 = 6,8 min = 6 min 48 s → 08:22:48.\n\n{\"l10\": 160, \"l16\": 130, \"cilj\": \"08:22:48\"}",
+  "finish": "stop",
+  "inp": 304,
+  "out": 178,
+  "usd": 0.009552
+}

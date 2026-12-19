@@ -1,0 +1,16 @@
+{
+  "label": "A095",
+  "code": "M03",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:04:18.396268+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1215,
+  "answer": "Platit ćeš **56 EUR** (25 × 2 = 50 EUR + 4 EUR dostave), jer se popust ne primjenjuje zbog hitne narudžbe, a dostava se računa po narudžbi.",
+  "finish": "stop",
+  "inp": 104,
+  "out": 57,
+  "usd": 3.542e-05
+}

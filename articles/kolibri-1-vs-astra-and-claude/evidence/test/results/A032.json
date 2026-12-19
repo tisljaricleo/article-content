@@ -1,0 +1,16 @@
+{
+  "label": "A032",
+  "code": "M02",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T15:58:58.488557+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1398,
+  "answer": "1. **Besplatna gradska bicikla vikendom u svibnju**\n2. **Vozi, ne plaćaj – bicikli za vikend!**",
+  "finish": "stop",
+  "inp": 69,
+  "out": 40,
+  "usd": 3.7785000000000005e-05
+}

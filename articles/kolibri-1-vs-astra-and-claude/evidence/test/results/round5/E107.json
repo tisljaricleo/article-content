@@ -1,0 +1,22 @@
+{
+  "label": "E107",
+  "code": "M01",
+  "task": "I5",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "9b9f4de6b2bd5958b756e4136073e13cdebd394a53385aa1bc90885d9f4bf5ca",
+  "limit": 8192,
+  "utc": "2026-12-14T18:17:15.894758+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 8319,
+  "answer": "Valid: error interval passes, but lower time bound = 3.000 is not strictly >3, so primary fails; secondaries descriptive only. Slide counterfactual: changing “above” to “at least” makes primary pass; Holm sorted p: B .012 vs .0167 reject, A .018 vs .025 reject, C .030 vs .05 reject—all secondaries significant. An unplanned subgroup p=.001 cannot rescue because primary gating is pre-specified and deterministic; the subgroup is not a primary condition.",
+  "finish": "stop",
+  "inp": 216,
+  "out": 909,
+  "usd": 0.00226611,
+  "completed_utc": "2026-12-14T18:17:24.215483+00:00",
+  "response_sha256": "8c0d5bb6b0055eaac6eb5dd0dd6b0b9e61df4c264f1382cdaf451b394836595c",
+  "response_id_sha256": "952e842f26dd0c8ab64a0a7e5bfe903754e84afc939566712376ff21c7b746c8",
+  "answer_sha256": "7e192602da9d269bbdf72a6bf568eb45eb62691560ddedce08befdaa4a01920a"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A235",
+  "code": "M09",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:16:44.788544+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3130,
+  "answer": "Ivan može započeti radionicu najranije u 10:10. Može to učiniti jer je njegova raspoloživost od 9:40 do 11:30, a dvorana mu je dostupna od 9:00 do 10:50. Sve ostale kombinacije su veće od 10:10.",
+  "finish": "stop",
+  "inp": 152,
+  "out": 84,
+  "usd": 3.2e-05
+}

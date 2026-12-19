@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+<title>Output limits · Round 3 | API comparison</title>
+<style>
+:root{--ink:#162c36;--soft:#516772;--light:#e0e8e7;--teal:#066b60;--blue:#34519a;--rust:#9f5019;--paper:#f7f8f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main,header>div{max-width:1240px;padding:0 32px;margin:auto}
+header{background:#122f3b;color:#f6faf8;padding:38px 0 32px;border-bottom:5px solid #27b69f}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-weight:650;font-size:11px;color:#95ddd1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(32px,4.6vw,56px)/1.1 Georgia,serif;margin:24px 0 11px;letter-spacing:-1.2px}
+header p{color:#d8e9e8;max-width:850px;font-size:16px}
+.stats{display:grid;grid-template-columns:1.18fr 1.2fr 1fr .83fr;margin:24px 0;border-bottom:1px solid #cbdad9;padding:0 0 24px;gap:20px}
+.stats div{padding-left:21px;border-left:1px solid #cbdad9}
+.stats div:first-child{padding:0;border:none}
+small,.detail{display:block;color:var(--soft);line-height:1.5;font-size:13px}
+.stats strong{display:block;font-size:21px;line-height:1.25;margin:5px 0;letter-spacing:-.35px}
+section{margin:34px 0 44px}
+h2{font-size:23px;letter-spacing:-.45px}
+h3{font-size:16px}
+.intro{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin:0 0 14px}
+.intro p{color:var(--soft);font-size:14px;margin-top:3px}
+label{font-size:12px;font-weight:650;color:var(--soft);display:grid;gap:4px}
+.controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+select,button{font:inherit;font-size:14px;background:white;border:1px solid #bccfce;padding:9px 10px;border-radius:6px;color:var(--ink);cursor:pointer;max-width:100%}
+select{font-weight:500}
+button:hover,select:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid #bd6423;outline-offset:2px}
+.box{border:1px solid #d8e3e0;border-radius:10px;background:white;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+th,td{padding:11px 13px;border-bottom:1px solid #e5ecea;text-align:right}
+thead th{background:#eaf0ee;font-size:12px;color:#3b555e}
+tbody tr:last-child>*{border-bottom:none}
+tbody tr:hover{background:#f2f7f5}
+tbody th,thead th:first-child{text-align:left}
+tbody th{font-weight:600}
+td.score{min-width:155px}
+.scoreline{display:grid;grid-template-columns:minmax(75px,1fr) 41px;gap:9px;align-items:center}
+.track{height:8px;border-radius:3px;background:#ebf2ef;overflow:hidden}
+.track>div{height:100%;background:var(--teal);border-radius:3px}
+.ref .track>div{background:var(--blue)}
+.ref th{color:var(--blue)}
+.chip{font-size:10px;border:1px solid #c6d2ef;padding:2px 5px;margin-left:7px;border-radius:4px;font-weight:600}
+
+body{line-height:1.5}
+header{padding:32px 0}
+header p{max-width:900px}
+h1{font-size:clamp(33px,4.4vw,52px);margin-top:18px}
+nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:17px;font-size:13px}
+nav a{color:#aff0df;text-underline-offset:4px}
+h2{line-height:1.28}
+.kicker{letter-spacing:1.8px}
+.stats{grid-template-columns:repeat(4,1fr)}
+.capt{font-size:13px;color:var(--soft);margin:10px 0 0}
+.insight{padding:13px 18px;margin-top:16px;background:#e6efeb;border-left:3px solid var(--teal)}
+#matrix td{padding:3px;text-align:center}
+#matrix button{width:100%;border:none;border-radius:4px;font-size:15px;padding:8px 12px;font-weight:650}
+#matrix button:hover{outline:2px solid var(--ink)}
+#matrix th:not(:first-child){text-align:center}
+.good{color:#006256}
+.bad{color:#974415}
+.btns{display:grid;grid-template-columns:repeat(6,1fr);gap:17px;margin:16px 0}
+.btns div{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}
+.btns b{grid-column:1/-1;font-size:12px;color:var(--soft);margin-bottom:3px}
+.btns button{padding:7px 0;font-size:12px;font-weight:600;background:white;border:1px solid transparent}
+.btns button.gap{background:#ffe0c6;color:#723a10}
+.btns button.match{background:#cdece3;color:#0b5046}
+.btns button[aria-pressed="true"],.btns button:hover{box-shadow:inset 0 0 0 1px var(--ink);border-color:var(--ink)}
+#question{background:#e6efec;border-radius:9px;padding:22px}
+#question p,#question code{white-space:pre-wrap;display:block;overflow-wrap:anywhere;margin:11px 0}
+#question small{color:#234d46;margin-top:4px}
+#question code{margin-bottom:0}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
+article{border-radius:9px;background:white;padding:19px;border:1px solid var(--light);border-top:4px solid var(--teal)}
+article.ref{border-top-color:var(--blue)}
+article h3{font-weight:650;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;margin-bottom:6px}
+.marks{font-size:13px;white-space:nowrap}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 Menlo,Consolas,monospace;margin:14px 0}
+article p{border-top:1px solid var(--light);padding-top:12px;font-size:13px;color:var(--soft)}
+details{border:1px solid var(--light);padding:20px;border-radius:8px;background:white;margin-bottom:40px}
+summary{cursor:pointer;font-size:17px;font-weight:600}
+details p{margin-top:12px;font-size:14px;max-width:1000px}
+#compare{scroll-margin-top:18px}
+@media(max-width:1050px){.btns{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){padding:0;border:none}}
+@media(max-width:740px){main,header>div{padding:0 15px}.btns{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.btns div{grid-template-columns:repeat(5,minmax(0,1fr))}#cards{grid-template-columns:minmax(0,1fr)}.controls,label,select{min-width:0;max-width:100%}.stats strong{font-size:18px}.box th:first-child{position:sticky;left:0;background:#f0f5f4;white-space:normal;min-width:127px;max-width:147px}.box td,.box th{padding:8px}section{margin:22px 0 32px}nav{gap:12px}.stats div{padding-left:12px}#question{padding:15px}h2{font-size:21px}}
+@media print{main,header>div{padding:0}header{padding:0 0 12px}body,header{background:white;color:#142a32}header p,.kicker{color:inherit}nav,.controls,.btns,.track{display:none}.box{overflow:visible}table,.capt,pre,td,th,#matrix button{font-size:8pt}td,th{padding:5px}td.score{min-width:44px}.scoreline{display:block}.stats{grid-template-columns:repeat(4,1fr)}.stats strong{font-size:11pt}#compare{break-before:page}article,tr{break-inside:avoid}*{print-color-adjust:exact}}
+
+.delta{font-weight:700}
+.after th,.after .number{color:var(--teal)}
+tr.before{color:var(--soft);background:#f9fbfa}
+#rank td.score{min-width:130px}
+#rank .scoreline{grid-template-columns: minmax(50px, 1fr) 44px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:16px 0}
+.split article p{border-top:0;padding:0;margin-top:6px;color:var(--ink);font-size:14px}
+#cards pre{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#cards pre.code{font:13px/1.55 Menlo,Consolas,monospace}
+#cards article p{margin-top:12px}
+#matrix button.neutral{background:#eff3f3}
+#matrix button.good{background:#d9f2eb}
+#matrix button.bad{background:#ffebdc}
+#matrix button span{font-weight:400;font-size:12px}
+a{color:var(--teal);text-underline-offset:3px}
+.routes{overflow-wrap:anywhere}
+@media(max-width:740px){.split{grid-template-columns:minmax(0,1fr)}.controls{width:100%}.controls label{flex:1 1 135px}#compare .controls label:nth-child(2){flex-basis:200px}#pick{width:100%}td.score{min-width:auto!important}.scoreline{display:block}.track{display:none}.stats{gap:15px 10px}.box th:first-child{min-width:105px;max-width:125px}.stats small{font-size:12px}.marks{white-space:normal}}
+</style></head>
+<body>
+<header><div>
+<div class="kicker"><span>European language models &nbsp; / &nbsp; Round 03</span><span id="stamp"></span></div>
+<h1>What changed with 8,192 tokens?</h1>
+<p id="lead"></p>
+<nav><a href="#rankings">Before and after</a><a href="#groups">Task groups</a><a href="#compare">Compare answers</a><a href="#usage">Time and cost</a><a href="#method">Method</a></nav>
+</div></header>
+<main>
+<div class="stats" id="stats"></div>
+<section id="rankings">
+<div class="intro"><div><h2>Quality on the same questions</h2><p>Two content points per question. A full pass also requires the requested format.</p></div>
+<div class="controls">
+<label>Task group<select id="area"><option value="">All six groups</option></select></label>
+<label>Matched questions<select id="sample"><option value="">All attempts</option><option value="common">Finished in both rounds</option><option value="cut">Cut off in Round 2</option><option value="over">Over 1,024 tokens in R3</option></select></label>
+</div></div>
+<div class="box"><table id="rank"><thead><tr><th>Model</th><th>Round</th><th>Finished</th><th>Content</th><th>Change</th><th>Both points</th><th>Format</th><th>Full pass</th><th>Median</th><th>Cost</th></tr></thead><tbody id="ranks"></tbody></table></div>
+<p class="capt" id="scope"></p>
+<div class="split" id="insights"></div>
+<div class="capt" id="refs"></div>
+</section>
+<section id="groups">
+<div class="intro"><div><h2>Where the points changed</h2><p>Round 2 → Round 3 out of ten points. Select a group to inspect an answer.</p></div></div>
+<div class="box"><table id="matrix"></table></div>
+</section>
+<section id="compare">
+<div class="intro"><div><h2>Read the paired answers</h2><p><b class="good">Green</b> means more content points, <b class="bad">orange</b> means fewer. White means the same score.</p></div>
+<div class="controls"><label>Model<select id="model"></select></label><label>Question<select id="pick"></select></label></div></div>
+<div class="btns" id="buttons"></div>
+<div id="question"></div>
+<div id="cards"></div>
+</section>
+<section id="usage"><div class="intro"><div><h2>Time and cost across all 30 tasks</h2><p>Compare the same completed questions in the matched column. The last column covers all attempts.</p></div></div>
+<div class="box"><table><thead><tr><th>Model</th><th>Round</th><th>Input</th><th>Output</th><th>Over 1,024</th><th>All median</th><th>Matched median</th><th>Cost, USD</th></tr></thead><tbody id="cost"></tbody></table></div>
+<p class="capt">Inputs and outputs are reported tokens, including any billed reasoning. Total response time includes network and gateway time. The all-attempt median includes cutoffs. Reusing Round 2 answers incurred no new charges.</p>
+<div class="intro" style="margin-top:24px"><div><h3>How much of the extra allowance did they use?</h3><p>Number of Round 3 calls in each output range, including reasoning tokens.</p></div></div>
+<div class="box"><table><thead><tr><th>Model</th><th>Up to 1,024</th><th>1,025–2,048</th><th>2,049–4,096</th><th>4,097–8,192</th><th>Peak tokens</th><th>Peak task</th></tr></thead><tbody id="bins"></tbody></table></div>
+<p class="capt">These are observed lengths under the 8,192-token cap. A model may use its tokens differently at a lower limit.</p>
+</section>
+<details id="method" open><summary>Experiment and scoring</summary>
+<p>Both European models received the same 24 Croatian and six English prompts as in Round 2 through Opper, once each. Only the requested output cap changed, from 1,024 to 8,192 tokens. Both rounds used low reasoning effort, no tools and no conversation history. A higher cap allows longer reasoning even when the final answer must be short.</p>
+<p>Each question has two content checks and one format check fixed in Round 2. A cutoff scores zero on all three. The script checked exact JSON matches, including detection of correct JSON wrapped in a Markdown block. An AI reviewer graded the remaining responses by ID with model labels hidden, using the same rubric. Code was reviewed by inspection. No generated code was run. Only the returned answer is shown.</p>
+<p>One sample per model and question cannot isolate the effect of the output cap from variation between runs. Each group contains only five items. When filtering to completed pairs, the questions can differ between models. The two reference scores come from Round 2 and used the smaller cap.</p>
+<p class="routes" id="rates"></p>
+</details>
+</main>
+<script type="application/json" id="data">PAIRED_DATA</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), ds=JSON.parse($("data").textContent);
+const {tasks,models,areas,pairs}=ds;
+const esc=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const sum=(xs,fn)=>xs.reduce((a,x)=>a+fn(x),0);
+const usd=x=>"$"+x.toFixed(x<.01?6:4);
+const time=x=>x==null?"—":(x/1000).toFixed(2)+" s";
+const median=a=>{if(!a.length)return null;const s=a.slice().sort((x,y)=>x-y);return (s[Math.floor(s.length/2)]+s[Math.floor((s.length-1)/2)])/2};
+const map=new Map(pairs.map(p=>[p.code+p.task,p]));
+const get=(m,t)=>map.get(m.code+t.id);
+const name=m=>m.code==="M06"?"Kolibri-1":m.name;
+const modelHeader=m=>'<th scope="row" title="'+esc(m.route)+'">'+esc(name(m))+'</th>';
+const kind=d=>d>0?'good':d<0?'bad':'neutral', signed=d=>d>0?'+'+d:String(d).replace('-','−');
+const stat=(label,value,caption)=>'<div><small>'+esc(label)+'</small><strong>'+esc(value)+'</strong><small>'+esc(caption)+'</small></div>';
+const fmt=x=>x.toLocaleString("en-US"), score=m=>m.before.points+' → '+m.after.points+' / 60';
+const opts=(id,rows)=>rows.forEach(([value,label])=>$(id).add(new Option(label,value)));
+const a=models[0];
+const finished=sum(models,m=>m.after.complete), old=sum(models,m=>m.before.complete);
+$('stamp').textContent=ds.date+"  /  Opper API";
+$('lead').textContent="Mistral Large 4 and Kolibri-1 completed "+finished+" of 60 attempts, up from "+old+". Each model answered the same 30 questions with eight times the output allowance and the same low reasoning effort.";
+$('stats').innerHTML=models.map(m=>stat(name(m),score(m),signed(m.after.points-m.before.points)+" points · "+m.after.full+" full passes")).join("")+
+ stat("Cutoffs", (60-old)+" → "+(60-finished),sum(models,m=>m.after.over)+" responses used over 1,024 tokens")+
+ stat("Round 3 estimate",usd(ds.total), (100*ds.total/ds.cap).toFixed(1)+"% of the $"+ds.cap+" limit");
+opts("area",areas.map(x=>[x,x]));
+opts("model",models.map(m=>[m.code,name(m)]));
+opts("pick",tasks.map(t=>[t.id,t.id+" · "+t.title]));
+
+function renderRank(){
+ const area=$("area").value, s=$("sample").value;
+ const table=[];
+ for(const m of models){
+  const set=tasks.filter(t=>!area||area===t.area).map(t=>get(m,t)).filter(p=>s==="common"?p.before.status==="OK"&&p.after.status==="OK":s==="cut"?p.before.status==="LIMIT":s==="over"?p.after.out>ds.old_limit:true);
+  const n=set.length;
+  if(!n){table.push('<tr>'+modelHeader(m)+'<td colspan="9">No matching questions</td></tr>');continue}
+  const old=sum(set,p=>p.before.content);
+  for(const r of ["before","after"]){
+   const xs=set.map(p=>p[r]),done=xs.filter(x=>x.status==="OK");
+   const points=sum(xs,x=>x.content),d=points-old;
+   const delta=r==="after"?'<span class="delta '+kind(d)+'">'+signed(d)+'</span>':"—";
+   const td=v=>'<td>'+v+'</td>';
+   table.push('<tr class="'+r+'">'+modelHeader(m)+td(r==="before"?"R2":"R3")+td(done.length+'/'+n)+'<td class="score"><div class="scoreline"><div class="track"><div style="width:'+(50*points/n)+'%"></div></div><b class="number">'+points+'/'+(n*2)+'</b></div></td>'+td(delta)+td(xs.filter(x=>x.content===2).length+'/'+n)+td(sum(xs,x=>x.fmt)+'/'+n)+td(sum(xs,x=>x.full)+'/'+n)+td(time(median(done.map(x=>x.ms))))+td(usd(sum(xs,x=>x.usd)))+'</tr>');
+  }
+ }
+ $("ranks").innerHTML=table.join("");
+ $("scope").textContent="These filters apply to the table above. "+(s?"Questions are matched within each model. ":"")+"The median includes completed responses only. Cost includes cutoffs.";
+}
+for(const x of ["area","sample"])$(x).onchange=renderRank;
+renderRank();
+$("insights").innerHTML=models.map(m=>{
+ const r=m.recovered,p=m.common_before,q=m.common_after;
+ return '<article><h3>'+esc(name(m))+'<span class="marks">'+m.up+' higher · '+m.same+' tied · '+m.down+' lower</span></h3><p>On the '+r.n+(r.n===1?' question':' questions')+' cut short in Round 2, '+esc(name(m))+' earned <b>'+r.points+'/'+(2*r.n)+' points</b> in Round 3. On the '+p.n+' questions it finished both times, its score went from <b>'+p.points+' to '+q.points+'</b> out of '+(p.n*2)+'.</p></article>';
+}).join("");
+$("refs").innerHTML='<b>Saved Round 2 benchmarks.</b> '+ds.reference.map(m=>esc(m.name)+' scored '+m.points+'/60 with '+m.full+' full passes').join('. ')+'. Both used the 1,024-token cap. Neither was rerun.';
+$("matrix").innerHTML='<thead><tr><th>Model</th>'+areas.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+models.map(m=>'<tr>'+modelHeader(m)+m.before.areas.map((x,i)=>{
+ const y=m.after.areas[i];
+ return '<td><button class="'+kind(y-x)+'" data-code="'+m.code+'" data-i="'+i+'" aria-label="'+esc(name(m)+' · '+areas[i]+' · '+x+' to '+y)+'">'+x+' → '+y+' <span>('+signed(y-x)+')</span></button></td>';
+}).join("")+'</tr>').join("")+'</tbody>';
+function show(){
+ const m=models.find(m=>m.code===$("model").value), t=tasks.find(t=>t.id===$("pick").value), pair=get(m,t);
+ $("buttons").innerHTML=areas.map(ar=>'<div><b>'+esc(ar)+'</b>'+tasks.filter(q=>q.area===ar).map(q=>{
+  const p=get(m,q),d=p.after.content-p.before.content;
+  return '<button data-task="'+q.id+'" class="'+(d>0?'match':d<0?'gap':'')+'" aria-pressed="'+(q===t)+'" title="'+esc(q.title)+' · '+p.before.content+' → '+p.after.content+'">'+q.id+'</button>';
+ }).join("")+'</div>').join("");
+ $("question").innerHTML='<h3>'+t.id+' &nbsp; '+esc(t.title)+' · '+t.lang+'</h3><p lang="'+t.lang.toLowerCase()+'">'+esc(t.prompt)+'</p>'+t.checks.map((v,i)=>'<small><b>Check '+(i+1)+'</b> &nbsp; '+esc(v)+'</small>').join("")+'<small><b>Format</b> &nbsp; '+esc(t.format)+'</small>'+(t.expected?'<code>Target &nbsp; '+esc(JSON.stringify(t.expected))+'</code>':'');
+ $("cards").innerHTML=[pair.before,pair.after].map((x,i)=>{
+  const check=(label,value)=>'<span class="'+(value?"good":"bad")+'">'+label+' '+(value?"✓":"✗")+'</span>';
+  return '<article class="'+(i?'':'ref')+'"><h3>R'+(i+2)+' · '+fmt(i?ds.limit:ds.old_limit)+' limit <span class="marks">'+x.content+'/2 content · '+(x.status==="LIMIT"?"Cut off":x.full?"Full pass":"Missed checks")+'</span></h3><small>'+x.label+' &nbsp; '+time(x.ms)+' &nbsp; '+fmt(x.out)+' output tokens &nbsp; '+usd(x.usd)+'</small><pre lang="'+t.lang.toLowerCase()+'" class="'+(t.id.startsWith("K")||t.expected?"code":"")+'">'+esc(x.answer)+'</pre><p>'+check('Check 1',x.c1)+' · '+check('Check 2',x.c2)+' · '+check('Format',x.fmt)+'</p><small>'+esc(x.note)+'</small></article>';
+ }).join("");
+}
+$("matrix").onclick=e=>{
+ const button=e.target.closest('button');if(!button)return;
+ const m=models.find(m=>m.code===button.dataset.code);
+ const qs=tasks.filter(q=>q.area===areas[Number(button.dataset.i)]);
+ const delta=q=>Math.abs(get(m,q).after.content-get(m,q).before.content);
+ $("model").value=m.code;$("pick").value=qs.sort((a,b)=>delta(b)-delta(a))[0].id;show();
+ $("compare").scrollIntoView();
+};
+$("buttons").onclick=e=>{const id=e.target.dataset.task;if(id){$("pick").value=id;show();$("buttons").querySelector('[aria-pressed="true"]').focus({preventScroll:true})}};
+$("model").onchange=$("pick").onchange=show;
+$("pick").value=(tasks.find(t=>get(a,t).before.status==="LIMIT"&&get(a,t).after.full)||tasks[0]).id;
+show();
+$("cost").innerHTML=models.map(m=>["before","after"].map((r,i)=>{
+ const v=m[r],c=i?m.common_after:m.common_before;
+ return '<tr class="'+r+'">'+modelHeader(m)+['R'+(i+2),fmt(v.inp),fmt(v.out),v.over+'/30',time(v.median_all),time(c.median)+' · '+c.n+' pairs',usd(v.usd)].map(x=>'<td>'+x+'</td>').join("")+'</tr>';
+}).join("")).join("");
+$("bins").innerHTML=models.map(m=>{
+ const calls=pairs.filter(p=>p.code===m.code).map(p=>p.after);
+ const max=calls.reduce((a,b)=>a.out>b.out?a:b);
+ const thresholds=[-1,1024,2048,4096,8192];
+ const counts=thresholds.slice(1).map((x,i)=>calls.filter(c=>c.out>thresholds[i]&&c.out<=x).length);
+ return '<tr>'+modelHeader(m)+[...counts,fmt(max.out),max.task].map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+}).join("");
+$("rates").innerHTML="Round 3 charges use standard Opper rates per million input and output tokens, excluding taxes, discounts and purchase fees. "+models.map(m=>'<a href="'+esc(m.price_source)+'" rel="noreferrer" target="_blank">'+esc(name(m))+'</a> ('+esc(m.route)+') costs $'+m.input_rate.toFixed(2)+' in and $'+m.output_rate.toFixed(2)+' out.').join(" ");
+</script>
+</body></html>

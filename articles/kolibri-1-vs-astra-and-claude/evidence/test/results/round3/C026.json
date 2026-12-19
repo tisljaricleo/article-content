@@ -1,0 +1,19 @@
+{
+  "label": "C026",
+  "code": "M06",
+  "task": "I3",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B050",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "f62bb70fea5c15525e357cb6d2f1a66d98d6e9ab957a6d48200fea9e4f9ad6cb",
+  "limit": 8192,
+  "utc": "2026-12-14T17:12:54.635798+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 6186,
+  "answer": "A ukupno: 42/100=42%; B: 68/100=68%. Laki: A 90%, B 80%; teški: A 30%, B 20%. Standardizirano na 50% lakih i 50% teških: A=0,5·90+0,5·30=60%; B=0,5·80+0,5·20=50%. Po sirovim podacima vodi B, nakon standardizacije A. Razlog je različita struktura težine (Simpsonov paradoks). To ne dokazuje da je tim uzrok razlike; mogući su zbunjujući čimbenici i selekcija.",
+  "finish": "stop",
+  "inp": 210,
+  "out": 302,
+  "usd": 0.00020272
+}

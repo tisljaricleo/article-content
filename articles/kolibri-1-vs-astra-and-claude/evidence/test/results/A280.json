@@ -1,0 +1,16 @@
+{
+  "label": "A280",
+  "code": "M02",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:19:39.881909+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1058,
+  "answer": "```json\n{\n  \"A\": 17,\n  \"B\": 8,\n  \"C\": 0\n}\n```",
+  "finish": "stop",
+  "inp": 103,
+  "out": 29,
+  "usd": 3.6135000000000006e-05
+}

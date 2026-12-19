@@ -1,0 +1,19 @@
+{
+  "label": "C011",
+  "code": "M01",
+  "task": "D1",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B022",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "717f1a7ba0b1961da2e3438918555103430660957e708074656d1a2aa8fad2b0",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:21.402983+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6889,
+  "answer": "{\"Iva\": 36, \"Leo\": 25, \"Ena\": 50, \"Tin\": 60}",
+  "finish": "stop",
+  "inp": 310,
+  "out": 689,
+  "usd": 0.0018302900000000003
+}

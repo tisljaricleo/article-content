@@ -1,0 +1,16 @@
+{
+  "label": "A193",
+  "code": "R01",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:12:48.087580+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2303,
+  "answer": "80% of respondents supported the proposal, not necessarily 80% of all residents. The low response rate (20%) creates potential nonresponse bias, limiting the generalizability of the results.",
+  "finish": "stop",
+  "inp": 56,
+  "out": 43,
+  "usd": 0.002168
+}

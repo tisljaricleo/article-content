@@ -1,0 +1,19 @@
+{
+  "label": "D018",
+  "code": "R01",
+  "task": "D4",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B034",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "f5e1fea1022b39cdd7592cf44800f1eb3c399e68c54f138a7c91334b1e39efe1",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:40.312042+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2815,
+  "answer": "Broje se 3., 10., 11., 12. i 13. lipnja. Dan primitka, 2. lipnja, ne broji se [A]. Brojanje miruje od 4. do 9. lipnja uključivo, zatim se nastavlja s četiri preostala dana [B]. Vikend i 6. lipnja neradni su [C].\n\n**Rok istječe u petak 13. lipnja u 16:00 [A].** Predaja u 16:01 nije pravodobna; kasni jednu minutu.",
+  "finish": "stop",
+  "inp": 247,
+  "out": 130,
+  "usd": 0.007176
+}

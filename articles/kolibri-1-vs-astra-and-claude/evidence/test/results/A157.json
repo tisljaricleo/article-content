@@ -1,0 +1,16 @@
+{
+  "label": "A157",
+  "code": "M03",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:10:00.341768+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1910,
+  "answer": "**Studija A:** 80% (8/10) zadovoljnih.\n**Studija B:** 65% (130/200) zadovoljnih.\n\n**Korisnija je B** – veći uzorak (200) bolje predstavlja ukupno stanovništvo, smanjujući slučajnost.",
+  "finish": "stop",
+  "inp": 106,
+  "out": 79,
+  "usd": 4.07e-05
+}

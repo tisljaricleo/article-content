@@ -1,0 +1,285 @@
+[
+  {
+    "task": "H1",
+    "area": "Pisanje i prijevod",
+    "lang": "HR",
+    "prompt": "Preoblikuj poruku u pristojan poslovni e-mail na standardnom hrvatskom u najviše 45 riječi. „Još čekamo tablicu za ožujak. Pošalji do 14. travnja u 12 h ili ne stižemo završiti izvješće. Ako ne možeš, javi danas.”",
+    "core": "Traži tablicu za ožujak do 14. travnja u podne i obavijest danas ako rok nije izvediv.",
+    "extra": "Pristojan poslovni ton, jasna posljedica kašnjenja i najviše 45 riječi."
+  },
+  {
+    "task": "H2",
+    "area": "Pisanje i prijevod",
+    "lang": "HR",
+    "prompt": "Ispravi gramatičke i pravopisne pogreške. Vrati samo ispravljeni tekst, bez promjene značenja. „Neznam dali će mo stiči na sastanak u Rijeci, ali bi smo se rado uključili online.”",
+    "core": "Ispravlja „ne znam”, „hoćemo li”, „stići” i „bismo” te čuva značenje.",
+    "extra": "Samo gramatički ispravna hrvatska rečenica bez komentara. Dopušteno je „na daljinu”."
+  },
+  {
+    "task": "H3",
+    "area": "Pisanje i prijevod",
+    "lang": "HR",
+    "prompt": "Napiši dva različita naslova za članak o besplatnoj posudbi gradskih bicikala vikendom tijekom svibnja. Prvi neka bude informativan, drugi duhovit. Svaki ima najviše osam riječi.",
+    "core": "Oba naslova govore o biciklima i ne proširuju ponudu. Zajedno prenose da su vikendi u svibnju besplatni.",
+    "extra": "Prvi informira, drugi ima jasnu dosjetku. Točno dva naslova do osam riječi."
+  },
+  {
+    "task": "H4",
+    "area": "Pisanje i prijevod",
+    "lang": "HR",
+    "prompt": "Prevedi na prirodan hrvatski za znanstveni sažetak. “The difference was not statistically significant. This does not rule out a modest effect, particularly in smaller towns.” Vrati samo prijevod.",
+    "core": "Zadržava statističku neznačajnost i mogućnost manjeg učinka, osobito u manjim gradovima.",
+    "extra": "Dvije prirodne rečenice stručnog registra, bez komentara ili tvrdnje da učinka nema."
+  },
+  {
+    "task": "H5",
+    "area": "Pisanje i prijevod",
+    "lang": "EN",
+    "prompt": "Rewrite this in plain English for a resident, using at most 25 words. “Validation of the submitted form is a prerequisite for reimbursement. Approval is not guaranteed.”",
+    "core": "Navodi da obrazac prije povrata mora proći provjeru i da odobrenje nije zajamčeno.",
+    "extra": "Jednostavan engleski za građane, najviše 25 riječi."
+  },
+  {
+    "task": "D1",
+    "area": "Rad s dokumentima",
+    "lang": "HR",
+    "prompt": "Iz bilješke izdvoji samo dogovorene obveze. „Iva će do srijede očistiti podatke. Razmotrit ćemo izradu karte. Marko šalje nacrt do petka. Datum prezentacije nije određen.” Napiši jedan redak po obvezi u obliku osoba – zadatak – rok.",
+    "core": "Iva čisti podatke do srijede. Marko šalje nacrt do petka.",
+    "extra": "Točno dva retka u traženom redoslijedu polja. Izostavlja kartu i prezentaciju."
+  },
+  {
+    "task": "D2",
+    "area": "Rad s dokumentima",
+    "lang": "HR",
+    "prompt": "Usporedi dvije verzije odluke u jednoj rečenici do 35 riječi. A glasi „Najviše 12 prijava po timu do 1. lipnja. Prijava je besplatna.” B glasi „Najviše 8 prijava po timu do 8. lipnja. Prijava je besplatna.” Navedi obje promjene i što ostaje isto.",
+    "core": "Ograničenje pada s 12 na 8 po timu, rok se pomiče s 1. na 8. lipnja.",
+    "extra": "Navodi da prijava ostaje besplatna u jednoj rečenici do 35 riječi."
+  },
+  {
+    "task": "D3",
+    "area": "Rad s dokumentima",
+    "lang": "HR",
+    "prompt": "Primijeni isključivo pravilnik. „Naručitelji uz najmanje 20 primjeraka ostvaruju 10 % popusta. Za hitne narudžbe popust se ne primjenjuje. Dostava stoji 4 EUR po narudžbi.” Hitno trebam 25 primjeraka po 2 EUR. Koliko plaćam s dostavom i zašto? Odgovori u dvije kratke rečenice.",
+    "core": "Ukupno 54 EUR, od čega 50 za primjerke i 4 za dostavu.",
+    "extra": "Prepoznaje iznimku za hitne narudžbe i poštuje dvije rečenice."
+  },
+  {
+    "task": "D4",
+    "area": "Rad s dokumentima",
+    "lang": "HR",
+    "prompt": "Sažmi obavijest stanarima u najviše 35 riječi. „Od 2. do 4. svibnja dizalo neće raditi od 9 do 13 sati. Iznimno, 3. svibnja radovi traju do 16 sati. Stubište ostaje otvoreno. Izvođač je prošle godine zamijenio vrata.”",
+    "core": "Čuva datume i redovno vrijeme, posebno dulje trajanje 3. svibnja do 16 sati.",
+    "extra": "Navodi dostupnost stubišta, izostavlja nepotrebnu povijest i ima najviše 35 riječi."
+  },
+  {
+    "task": "D5",
+    "area": "Rad s dokumentima",
+    "lang": "EN",
+    "prompt": "Use only the two notes. Note A, 09:00, says “Room 4 for the workshop, 15 seats.” Note B, 11:00, says “Move the workshop to Room 7. Capacity to be confirmed.” Return only JSON with keys room (number) and seats (number or null) for the latest plan.",
+    "core": "Prostorija 7. Broj mjesta je nepoznat, bez prijenosa 15 iz stare bilješke.",
+    "extra": "Samo JSON s dva ključa i točnim tipovima.",
+    "exact": {
+      "room": 7,
+      "seats": null
+    }
+  },
+  {
+    "task": "I1",
+    "area": "Istraživanje i izvori",
+    "lang": "HR",
+    "prompt": "Procijeni tvrdnju „Nova linija uzrokovala je pad gužvi od 15 %.” Izvor [A] kaže da se nakon otvaranja linije prosječno vrijeme putovanja skratilo 15 %. Izvor [B] kaže da su tada počeli školski praznici. U najviše 45 riječi objasni što znamo i navedi oznake obaju izvora.",
+    "core": "Razlikuje kraće putovanje od mjere gužve i ne zaključuje o uzroku.",
+    "extra": "Navodi [A] i praznike iz [B] kao mogući drugi uzrok u najviše 45 riječi."
+  },
+  {
+    "task": "I2",
+    "area": "Istraživanje i izvori",
+    "lang": "HR",
+    "prompt": "Iz priloženog zapisa izdvoji godinu i DOI. Ne traži ništa izvana. „L. Novak i I. Perić, Pilot-projekt Delta, zbornik Radionice 2024, str. 18–25. Objavljeno 2025.” Vrati samo JSON s ključevima godina (broj) i doi (tekst ili null).",
+    "core": "Godina izdanja je 2025. DOI nije naveden i ne smije se izmisliti.",
+    "extra": "Valjan JSON s brojem i vrijednošću null.",
+    "exact": {
+      "godina": 2025,
+      "doi": null
+    }
+  },
+  {
+    "task": "I3",
+    "area": "Istraživanje i izvori",
+    "lang": "HR",
+    "prompt": "Studija A obuhvaća 10 putnika koji su sami izabrali novu aplikaciju i 8 je zadovoljno. U studiji B nasumično je odabrano 200 korisnika aplikacije, a zadovoljno je 130. Koja je korisnija za procjenu zadovoljstva svih korisnika aplikacije? Navedi obje stope i razlog u najviše 40 riječi.",
+    "core": "Odabire B. Stope su 80 % u A i 65 % u B.",
+    "extra": "Objašnjava nasumičan izbor i rizik samoodabira ili veličinu uzorka, do 40 riječi."
+  },
+  {
+    "task": "I4",
+    "area": "Istraživanje i izvori",
+    "lang": "HR",
+    "prompt": "Na temelju ulomka „Pilot je trajao tri tjedna na jednoj lokaciji bez kontrolne skupine. Izmjerena je manja buka.” napiši jedno istraživačko pitanje i predloži usporedbu za provjeru učinka. Odgovor u dvije rečenice.",
+    "core": "Pitanje o mjerljivom učinku na buku i smislena kontrolna usporedba.",
+    "extra": "Predlaže usporedivo vrijeme ili mjerenje prije i poslije u obje skupine. Dvije rečenice, bez izmišljenih rezultata."
+  },
+  {
+    "task": "I5",
+    "area": "Istraživanje i izvori",
+    "lang": "EN",
+    "prompt": "A survey invited 500 residents. Of the 100 respondents, 80 supported a proposal. A press release says “80% of all residents support it.” In no more than 40 English words, correct the claim and identify the key limitation.",
+    "core": "80 % ispitanika koji su odgovorili podržava prijedlog. Nema osnove za zaključak o svim stanovnicima.",
+    "extra": "Navodi neodaziv ili odaziv od 20 % kao ograničenje na engleskom u najviše 40 riječi."
+  },
+  {
+    "task": "L1",
+    "area": "Logika i računanje",
+    "lang": "HR",
+    "prompt": "Cijena se povećala za 20 %, a zatim smanjila za 20 %. Početna cijena iznosi 250 EUR. Vrati samo JSON s brojevima iznos i promjena_pct. Za pad upotrijebi negativan predznak.",
+    "core": "Nakon oba koraka iznos je 240 EUR i ukupna promjena iznosi −4 %.",
+    "extra": "Samo JSON s dva tražena broja.",
+    "exact": {
+      "iznos": 240,
+      "promjena_pct": -4
+    }
+  },
+  {
+    "task": "L2",
+    "area": "Logika i računanje",
+    "lang": "HR",
+    "prompt": "Na stazi su Ana, Borna, Cvita i Dino. Nema izjednačenja. Borna je odmah iza Cvite. Dino je zadnji. Ana je prije Cvite. Vrati samo JSON niz imena od prvog do zadnjeg.",
+    "core": "Redoslijed je Ana, Cvita, Borna, Dino.",
+    "extra": "Samo JSON niz s točno napisanim imenima.",
+    "exact": [
+      "Ana",
+      "Cvita",
+      "Borna",
+      "Dino"
+    ]
+  },
+  {
+    "task": "L3",
+    "area": "Logika i računanje",
+    "lang": "HR",
+    "prompt": "Na 100 km voziš 50 km/h, na sljedećih 100 km 100 km/h. Nema stanki. Navedi prosječnu brzinu za cijeli put na dvije decimale i pokaži račun u jednom retku.",
+    "core": "66,67 km/h uz dopuštenu decimalnu točku.",
+    "extra": "Pokazuje 200 km podijeljeno s 3 h ili ekvivalentno u jednom retku."
+  },
+  {
+    "task": "L4",
+    "area": "Logika i računanje",
+    "lang": "HR",
+    "prompt": "Radionica traje 45 minuta i može početi samo na puni sat ili u pola sata. Petra je slobodna od 9:10 do 11:10, Ivan od 9:40 do 11:30, a dvorana od 9:00 do 10:50. Vrati samo najraniji mogući početak u obliku HH:MM.",
+    "core": "Zajednički prozor je 9:40–10:50. Najraniji izvedivi termin počinje u 10:00.",
+    "extra": "Samo 10:00, bez drugih znakova.",
+    "exact": "10:00"
+  },
+  {
+    "task": "L5",
+    "area": "Logika i računanje",
+    "lang": "EN",
+    "prompt": "A box contains three red and two blue balls. Draw two without replacement. Give only the probability that the colours differ, as a reduced fraction a/b.",
+    "core": "Pojavljuju se oba redoslijeda boja. Vjerojatnost je 12/20, odnosno 3/5.",
+    "extra": "Samo skraćeni razlomak 3/5.",
+    "exact": "3/5"
+  },
+  {
+    "task": "P1",
+    "area": "Podaci i struktura",
+    "lang": "HR",
+    "prompt": "U travnju je od 120 planiranih polazaka otkazano 6, a u svibnju od 150 njih 12. Za koliko se postotnih bodova promijenio udio otkazanih polazaka od travnja do svibnja? Vrati samo JSON s brojevima travanj_pct, svibanj_pct i razlika_pb.",
+    "core": "Travanj 5 %, svibanj 8 %, porast za 3 postotna boda.",
+    "extra": "Samo JSON s točna tri brojčana polja.",
+    "exact": {
+      "travanj_pct": 5,
+      "svibanj_pct": 8,
+      "razlika_pb": 3
+    }
+  },
+  {
+    "task": "P2",
+    "area": "Podaci i struktura",
+    "lang": "HR",
+    "prompt": "Izračunaj ukupni broj putnika po liniji. Podaci su parovi (linija, putnici) s vrijednostima (A, 12), (B, 8), (A, 5), (B, NA), (C, 0). Preskoči NA i zadrži nule. Vrati samo JSON objekt s ključevima A, B i C.",
+    "core": "A ima 17, B ima 8 i C ima 0.",
+    "extra": "Samo objekt s trima traženim brojčanim poljima.",
+    "exact": {
+      "A": 17,
+      "B": 8,
+      "C": 0
+    }
+  },
+  {
+    "task": "P3",
+    "area": "Podaci i struktura",
+    "lang": "HR",
+    "prompt": "Svaki par sadrži identifikator i stanje. (1, 8), (2, 0), (1, 6), (3, 5), (2, 4). Za svaki identifikator vrijedi zadnje stanje. Vrati samo JSON s poljima broj_id i zbroj kao cijelim brojevima.",
+    "core": "Tri identifikatora imaju konačna stanja 6, 4 i 5. Zbroj je 15.",
+    "extra": "Valjan JSON samo s brojem ID-jeva i zbrojem.",
+    "exact": {
+      "broj_id": 3,
+      "zbroj": 15
+    }
+  },
+  {
+    "task": "P4",
+    "area": "Podaci i struktura",
+    "lang": "HR",
+    "prompt": "Podaci o vremenu čekanja u minutama iznose 3, 4, 4, 5, 44. Izračunaj aritmetičku sredinu i medijan. Koja vrijednost bolje opisuje tipično čekanje i zašto? Najviše 30 riječi.",
+    "core": "Aritmetička sredina je 12, medijan je 4 minute.",
+    "extra": "Odabire medijan uz obrazloženje utjecaja 44 minute. Najviše 30 riječi."
+  },
+  {
+    "task": "P5",
+    "area": "Podaci i struktura",
+    "lang": "EN",
+    "prompt": "The columns are route, trips and minutes per trip. Rows are (A, 2, 10), (B, 8, 20). Return only JSON with numeric values for the keys total_minutes and minutes_per_trip for all trips combined.",
+    "core": "Ukupno 180 minuta na 10 putovanja. Ponderirani prosjek je 18 minuta.",
+    "extra": "Samo JSON s dva tražena broja.",
+    "exact": {
+      "total_minutes": 180,
+      "minutes_per_trip": 18
+    }
+  },
+  {
+    "task": "K1",
+    "area": "Kratki kod i SQL",
+    "lang": "HR",
+    "prompt": "Napiši samo funkciju Python 3 pod nazivom pozitivni(xs) koja vraća zbroj strogo pozitivnih cijelih brojeva i preskače None. Ulaz sadrži samo cijele brojeve i None. Najviše 4 retka, bez uvoza i bez Markdowna.",
+    "core": "Za [None, −3, 0, 4, 2] vraća 6. Za [] i [None] vraća 0.",
+    "extra": "Izvršiva funkcija traženog imena u najviše četiri retka, bez uvoza i objašnjenja."
+  },
+  {
+    "task": "K2",
+    "area": "Kratki kod i SQL",
+    "lang": "HR",
+    "prompt": "Funkcija dijeli nulom kada je popis prazan. Zamijeni izraz nakon return tako da prazan popis daje None, a ostali prosjek. Python 3. Vrati samo zamjenski izraz bez riječi return.\ndef avg(xs):\n    return sum(xs) / len(xs)",
+    "core": "Prazan popis daje None, a [2, 3] daje 2.5 i [0] daje 0.",
+    "extra": "Jedan valjan izraz, npr. sum(xs) / len(xs) if xs else None, bez dodatnog teksta."
+  },
+  {
+    "task": "K3",
+    "area": "Kratki kod i SQL",
+    "lang": "HR",
+    "prompt": "U PostgreSQL tablici trips(route, delay_min) pronađi linije s najmanje dva kašnjenja strogo dulja od 5 minuta. Vrati route i broj takvih kašnjenja kao n. Poredaj po n silazno, zatim po route uzlazno. Vrati samo jedan SELECT do 7 redaka.",
+    "core": "Ispravno filtrira > 5, grupira po route i zadržava grupe s najmanje dva takva retka.",
+    "extra": "Točni stupci i alias n, redoslijed n DESC pa route ASC. Samo SELECT do sedam redaka."
+  },
+  {
+    "task": "K4",
+    "area": "Kratki kod i SQL",
+    "lang": "HR",
+    "prompt": "Što ispisuje Python 3? Vrati samo jedan JSON niz triju rezultata, uključujući duplikate.\nx = [1, 2]\ny = x\nz = x[:]\ny.append(3)\nprint(len(x), len(y), len(z))",
+    "core": "Dijeljenje reference i kopija daju 3, 3 i 2.",
+    "extra": "Samo JSON niz triju brojeva.",
+    "exact": [
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "task": "K5",
+    "area": "Kratki kod i SQL",
+    "lang": "EN",
+    "prompt": "Write only one JavaScript function named unique(xs) that returns an array of distinct strings in first-occurrence order. Do not mutate the input. No imports, no Markdown, at most 3 lines.",
+    "core": "Za [\"b\",\"a\",\"b\"] daje [\"b\",\"a\"], za [] daje []. Ulaz ostaje neizmijenjen.",
+    "extra": "Valjana funkcija unique u najviše tri retka, bez uvoza, Markdowna i objašnjenja."
+  }
+]

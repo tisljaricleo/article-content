@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B008",
+  "task": "H2",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:46:50.924066+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2949,
+  "answer": "Ana je rekla Ivi da ne zna je li ured primio sva tri izvješća koja je Iva poslala. Dva od tih izvješća nisu potpisana. Iva će provjeriti je li ured već primio ta dva nepotpisana primjerka. Ured još ništa nije potvrdio.",
+  "finish": "stop",
+  "inp": 181,
+  "out": 70,
+  "usd": 0.004248
+}

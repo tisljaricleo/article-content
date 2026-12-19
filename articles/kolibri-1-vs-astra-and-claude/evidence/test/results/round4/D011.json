@@ -1,0 +1,19 @@
+{
+  "label": "D011",
+  "code": "R02",
+  "task": "D1",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B021",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "a3be9dd7d1cac89628cbf7c11d97eda7970a2ffd296cbd36f2b07531b53fc14e",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:26.443144+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 959,
+  "answer": "{\"Iva\": 36, \"Leo\": 25, \"Ena\": 50, \"Tin\": 60}",
+  "finish": "stop",
+  "inp": 427,
+  "out": 35,
+  "usd": 0.004816
+}

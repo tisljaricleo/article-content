@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B035",
+  "task": "D4",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:49:25.267459+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 14327,
+  "answer": "Broje se: 3., 10., 11., 12. i 13. lipnja. [B] Od početka 4. do kraja 9. lipnja brojanje miruje, pa se nastavlja preostalim danima. [C] 6. lipnja nije radni dan. [A] Rok istječe u petak 13. lipnja u 16:00. Predaja 13. lipnja u 16:01 nije pravodobna.",
+  "finish": "stop",
+  "inp": 304,
+  "out": 888,
+  "usd": 0.0005459200000000001
+}

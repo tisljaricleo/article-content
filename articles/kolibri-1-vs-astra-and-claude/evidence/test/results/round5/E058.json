@@ -1,0 +1,22 @@
+{
+  "label": "E058",
+  "code": "R01",
+  "task": "I3",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "963128b08c93c3fe15d6bd2a0c0ebfc0c165cbe6e0ee1faaf810f16e33fc1622",
+  "limit": 8192,
+  "utc": "2026-12-14T18:07:06.491308+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3998,
+  "answer": "| Naselje i razdoblje | Promjena | Kontrole | Promjena kontrola | Učinak |\n|---|---:|---|---:|---:|\n| A, 1 (0→1) | −12 | B, C | −4 | −8 |\n| A, 2 (0→2) | −14 | C | −6 | −8 |\n| B, 2 (1→2) | −11 | C | −2 | −9 |\n\n**Prosječni učinak:** (−8 − 8 − 9)/3 = **−8,33 minute**.\n\nB nije kontrola za A u 2 jer je od početka tog razdoblja izložen mjeri.\n\n**Pretpostavke za uzročno tumačenje:**\n1. Paralelni trendovi bez mjere.\n2. Izostanak anticipacijskih učinaka mjere.\n\nZa A nije moguće provjeriti prethodni trend jer postoji samo jedno razdoblje prije mjere (0), a za utvrđivanje trenda potrebna su najmanje dva.",
+  "finish": "stop",
+  "inp": 254,
+  "out": 254,
+  "usd": 0.012192,
+  "completed_utc": "2026-12-14T18:07:10.490756+00:00",
+  "response_sha256": "161de0963c1497956dddd26d39b0c87bf2ed357961c42245609d239cf61e124a",
+  "response_id_sha256": "ee3bf3be889c22028e7a0533c5380bb125490face5710cba7512e8383494f9e9",
+  "answer_sha256": "43af8f78b8d436d03d863ce825a374d4e3e817098bd6fcf3a89503fc618eba5e"
+}

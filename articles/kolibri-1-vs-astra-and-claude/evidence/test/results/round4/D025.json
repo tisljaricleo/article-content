@@ -1,0 +1,19 @@
+{
+  "label": "D025",
+  "code": "R02",
+  "task": "I3",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B051",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "1ed809da9184e061942633f8b5f975f91f27f2acab75f64dadb91b640bca5962",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:28.194067+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3170,
+  "answer": "**Sirovo:** A 42/100 = 42 %, B 68/100 = 68 % – vodi B.\n\n**Po težini:** laki A 90 % : B 80 %; teški A 30 % : B 20 % – A je bolji u obje skupine.\n\n**Standardizirano (50/50):** A 60 %, B 50 % – vodi A.\n\n**Zašto:** Simpsonov paradoks. A rješava pretežno teške predmete (80 %), B pretežno lake, pa struktura predmeta iskrivljuje ukupnu stopu.\n\n**Uzročnost:** Nije dokazana. Standardizacija uklanja samo utjecaj težine; mogući su drugi čimbenici (nenasumična dodjela predmeta, resursi, razlike unutar kategorija, mali uzorci).",
+  "finish": "stop",
+  "inp": 228,
+  "out": 275,
+  "usd": 0.012824
+}

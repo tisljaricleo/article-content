@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B057",
+  "task": "I5",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:51:55.926594+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 4229,
+  "answer": "**Holm’s procedure (familywise α = 0.05):**\n\n| Endpoint | p-value | Threshold | Decision |\n|---|---:|---:|---|\n| B | 0.009 | 0.0125 | Reject |\n| D | 0.016 | 0.0167 | Reject |\n| A | 0.030 | 0.0250 | Do not reject; stop |\n| C | 0.041 | 0.0500 | Do not reject (stopping rule) |\n\n**Only B and D survive correction.**\n\nThe unplanned subgroup (p = 0.002) is exploratory, not confirmatory, and requires independent validation.\n\nDifferential dropout (25% versus 5%) raises substantial attrition-bias concerns, potentially undermining treatment-effect estimates. Missing-data sensitivity analyses are needed to assess robustness.",
+  "finish": "stop",
+  "inp": 174,
+  "out": 184,
+  "usd": 0.008752
+}

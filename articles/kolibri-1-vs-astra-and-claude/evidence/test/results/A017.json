@@ -1,0 +1,16 @@
+{
+  "label": "A017",
+  "code": "R01",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T15:57:50.938674+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1665,
+  "answer": "„Ne znam hoćemo li stići na sastanak u Rijeci, ali bismo se rado uključili online.”",
+  "finish": "stop",
+  "inp": 60,
+  "out": 30,
+  "usd": 0.00168
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A098",
+  "code": "M06",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:04:27.197922+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2513,
+  "answer": "Plaćate 54 EUR: 25 primjeraka po 2 EUR iznosi 50 EUR, plus dostava 4 EUR. Popust od 10 % ne primjenjuje se jer je narudžba hitna.",
+  "finish": "stop",
+  "inp": 137,
+  "out": 153,
+  "usd": 0.00010760000000000001
+}

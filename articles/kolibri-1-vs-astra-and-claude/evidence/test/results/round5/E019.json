@@ -1,0 +1,22 @@
+{
+  "label": "E019",
+  "code": "R01",
+  "task": "P1",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "2dee7aa3d9593be4fbb42f74c4b10b0365726dd82a28e1737ec2ece61033f997",
+  "limit": 8192,
+  "utc": "2026-12-14T17:53:09.292214+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3785,
+  "answer": "{\n  \"bruto\": {\n    \"X\": 1501,\n    \"Y\": 900,\n    \"Z\": 1100\n  },\n  \"popust\": {\n    \"a\": 33,\n    \"b\": 34,\n    \"c\": 34,\n    \"e\": 0,\n    \"f\": 92,\n    \"g\": 9,\n    \"h\": 0\n  },\n  \"neto\": {\n    \"A\": 1166,\n    \"B\": 557,\n    \"C\": 1576\n  },\n  \"ukupno\": 3299\n}",
+  "finish": "stop",
+  "inp": 350,
+  "out": 218,
+  "usd": 0.01152,
+  "completed_utc": "2026-12-14T17:53:13.078796+00:00",
+  "response_sha256": "bf927832fe34cf6d7c9964b441ba4eb9b31f01f10d41345df667c81aaa2946e8",
+  "response_id_sha256": "a26b737694f38c25d92192307af4d032c61b7961f9d19a4901fdf1223a462f8d",
+  "answer_sha256": "5418b10561c90626994fda6201d8064a16db385d42ac8585214f595f795ebc07"
+}

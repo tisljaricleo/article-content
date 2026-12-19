@@ -1,0 +1,22 @@
+{
+  "label": "E073",
+  "code": "M01",
+  "task": "H4",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "ce8ed9d696eb7d53e653ebd875c3a3f7653f7e5c304dc8f8f6ef8ae831e11ba5",
+  "limit": 8192,
+  "utc": "2026-12-14T18:11:04.241655+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 12860,
+  "answer": "Naslov: U veljači se vraća četvrtina jedinstvenih posjetitelja, a ne svaki drugi\n\nObrazloženje: Stopa povratnika pala je s 30% (120/400) na 25% (150/600), što je -5 pb i -16,7% relativno, dok je broj povratnika porastao za 25,0%. Pogreška: 450 od 900 su posjete, ne jedinstveni posjetitelji. Uzročnu tvrdnju ne možemo potvrditi jer je istovremeno uvedeno besplatno za škole.",
+  "finish": "stop",
+  "inp": 259,
+  "out": 1705,
+  "usd": 0.00413798,
+  "completed_utc": "2026-12-14T18:11:17.102505+00:00",
+  "response_sha256": "d1023204ce5b3d9990e73f36990b103046df61d35a385156d9516f9d51132788",
+  "response_id_sha256": "787f78557b7cabe50e8ba6ea4563c0294d90e2ea329183ce61ea668d4c473973",
+  "answer_sha256": "51843e4cfedae1b1b4ba0eed0a28853d5490be5bcc04ce34ca2836e6d4fe006b"
+}

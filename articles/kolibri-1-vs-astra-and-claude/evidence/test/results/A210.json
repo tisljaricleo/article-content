@@ -1,0 +1,16 @@
+{
+  "label": "A210",
+  "code": "R02",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:14:31.034956+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 918,
+  "answer": "[\"Ana\", \"Cvita\", \"Borna\", \"Dino\"]",
+  "finish": "stop",
+  "inp": 100,
+  "out": 24,
+  "usd": 0.00176
+}

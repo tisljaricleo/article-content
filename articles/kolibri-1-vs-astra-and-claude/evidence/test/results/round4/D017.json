@@ -1,0 +1,19 @@
+{
+  "label": "D017",
+  "code": "R02",
+  "task": "D4",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B033",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "9ef14e8970b6c6a1cbe5d5a5e883f85acadf30034b3195542ce12d32cbe41801",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:36.944134+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3111,
+  "answer": "Primitak 2. lipnja ne broji se [A].\n\nBroje se:\n1. utorak 3. lipnja\n2. utorak 10. lipnja\n3. srijeda 11. lipnja\n4. četvrtak 12. lipnja\n5. petak 13. lipnja\n\nMirovanje traje od početka 4. lipnja do kraja 9. lipnja, pa ti dani otpadaju; nastavlja se s preostala četiri dana [B]. Petak 6. lipnja ionako je neradan, vikend također [C].\n\n**Rok: petak 13. lipnja u 16:00** [A].\n\nPredaja u 16:01 nije pravodobna – zakašnjela je jednu minutu.",
+  "finish": "stop",
+  "inp": 353,
+  "out": 238,
+  "usd": 0.012344
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B050",
+  "task": "I3",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:51:06.450412+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 10101,
+  "answer": "A: laki 90%, teški 30%, ukupno 42/100=42%. B: laki 80%, teški 20%, ukupno 68/100=68%. Po sirovim podacima vodi B (68% vs 42%). Standardizirano na 50% lakih i 50% teških: A=0,5·90+0,5·30=60%; B=0,5·80+0,5·20=50%, pa vodi A. Uzrok je različit sastav: A ima 80% teških, B 80% lakih (Simpsonov paradoks). To ne dokazuje da je tim uzrok razlike; moguće su selekcija i zbunjujuće varijable.",
+  "finish": "stop",
+  "inp": 210,
+  "out": 817,
+  "usd": 0.0004911200000000001
+}

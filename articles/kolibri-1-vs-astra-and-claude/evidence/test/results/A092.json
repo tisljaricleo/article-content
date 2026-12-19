@@ -1,0 +1,16 @@
+{
+  "label": "A092",
+  "code": "M04",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:04:08.623573+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 961,
+  "answer": "Platićemo **54 EUR** (25 × 2 EUR = 50 EUR + 4 EUR dostava), jer hitna narudžba isključuje popust.",
+  "finish": "stop",
+  "inp": 104,
+  "out": 42,
+  "usd": 2.409e-05
+}

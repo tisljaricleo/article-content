@@ -1,0 +1,19 @@
+{
+  "label": "D014",
+  "code": "R01",
+  "task": "D2",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B028",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "04263054f2a27db79ae3b1f25ba8a2ef78a0e83e95cb917faa0245874c1ef923",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:31.851915+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1642,
+  "answer": "Dora | šalje provjeren popis | ponedjeljak do 12 sati\nLuka | traži pisanu suglasnost | ponedjeljak do 16 sati\nLuka | objavljuje kartu | nakon dobivanja pisane suglasnosti",
+  "finish": "stop",
+  "inp": 245,
+  "out": 60,
+  "usd": 0.00436
+}

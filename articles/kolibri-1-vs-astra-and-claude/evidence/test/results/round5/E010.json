@@ -1,0 +1,22 @@
+{
+  "label": "E010",
+  "code": "R02",
+  "task": "I1",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "974e7630c94913a289a5cb65d70f5ce63d97777122cf710ec611b795568eefe1",
+  "limit": 8192,
+  "utc": "2026-12-14T17:48:26.690412+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3650,
+  "answer": "**Među praćenima [A]:** novo 144/180 = 80 %, staro 126/150 = 84 %; razlika −4 postotna boda.\n\n**Granice za sve dodijeljene [A][B]:** nestalo je 20 (novo) i 50 (staro).\n- Donja: nitko nestali u novoj ne uspije, svi u staroj uspiju: 144/200 − 176/200 = 72 % − 88 % = **−16 p. b.**\n- Gornja: svi nestali u novoj uspiju, nitko u staroj: 164/200 − 126/200 = 82 % − 63 % = **+19 p. b.**\n\n**Scenarij:** novo ima 154 uspjeha; staro treba 126 + x > 154, dakle x ≥ **29**.\n\n**Smjer:** iz [A] i [B] nije poznat jer interval [−16, +19] sadrži nulu.",
+  "finish": "stop",
+  "inp": 327,
+  "out": 305,
+  "usd": 0.014816,
+  "completed_utc": "2026-12-14T17:48:30.342364+00:00",
+  "response_sha256": "21df28c6e9d292a1684f156d8dbb1e6274b3d688256c8a6112b612e7a5383856",
+  "response_id_sha256": "1d6460f0b1c39aba662f87e42265f387a53a0ede5dbe033fe94366b312b5d3de",
+  "answer_sha256": "1a28d13ddd586d8241a3d703a101bca71723ccbd6e7c76b0b607e100633b0021"
+}

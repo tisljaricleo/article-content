@@ -1,0 +1,16 @@
+{
+  "label": "A093",
+  "code": "M01",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:04:09.946398+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 4928,
+  "answer": "Plaćate 54 EUR zato što se za hitne narudžbe popust ne primjenjuje. Zbroj je 50 EUR za 25 primjeraka po 2 EUR plus 4 EUR dostave.",
+  "finish": "stop",
+  "inp": 117,
+  "out": 477,
+  "usd": 0.00119196
+}

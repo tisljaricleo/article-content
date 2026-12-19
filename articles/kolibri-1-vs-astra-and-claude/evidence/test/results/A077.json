@@ -1,0 +1,16 @@
+{
+  "label": "A077",
+  "code": "M04",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:02:35.486357+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 870,
+  "answer": "1. **Iva** – očistiti podatke – **do srijede**\n2. **Marko** – šaljati nacrt – **do petka**",
+  "finish": "stop",
+  "inp": 81,
+  "out": 39,
+  "usd": 1.98e-05
+}

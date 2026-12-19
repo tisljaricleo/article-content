@@ -1,0 +1,22 @@
+{
+  "label": "E112",
+  "code": "M01",
+  "task": "L5",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "6c786dbd6aff1791498b1054b85161d345f659e37b2d966d9b4a9030c90dc484",
+  "limit": 8192,
+  "utc": "2026-12-14T18:18:55.222294+00:00",
+  "status": "LIMIT",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 86031,
+  "answer": "",
+  "finish": "length",
+  "inp": 235,
+  "out": 8192,
+  "usd": 0.019104470000000002,
+  "completed_utc": "2026-12-14T18:20:21.255022+00:00",
+  "response_sha256": "4f0ecc3ccc7405616b089de6f5116513f070c1a6f9c48e6902ce033bc309a868",
+  "response_id_sha256": "7d865dba6a498793c41ef93d62e7e64f1c2efe6f4436dabf91f07c265f0bf937",
+  "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

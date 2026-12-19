@@ -1,0 +1,22 @@
+{
+  "label": "E015",
+  "code": "R01",
+  "task": "L1",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "304a07097d914069f5c8ab6a380353c0fdbacf7589904a4b18741b15ef10bbcc",
+  "limit": 8192,
+  "utc": "2026-12-14T17:52:21.347944+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 6837,
+  "answer": "{\"broj\":20,\"po_D\":[12,4,0,4],\"prvi\":\"BCAEFGD\",\"zadnji\":\"DGCBAEF\"}",
+  "finish": "stop",
+  "inp": 220,
+  "out": 261,
+  "usd": 0.0122,
+  "completed_utc": "2026-12-14T17:52:28.186169+00:00",
+  "response_sha256": "646a5d087c1f8d43c356cbbcfc2fc2e2cc65034351a19417f4aa8f749f33f107",
+  "response_id_sha256": "cb70895b94a3886e98a59986efbf2918796be9b0a2d5f7cbdcc245300269681b",
+  "answer_sha256": "12481725fdfdba2d81f8392b9a6ef615250e9de416185f7fbfa0bc6af8e9cb87"
+}

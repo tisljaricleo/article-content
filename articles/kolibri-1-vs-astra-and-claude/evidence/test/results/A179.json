@@ -1,0 +1,16 @@
+{
+  "label": "A179",
+  "code": "M08",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:11:34.824258+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 4593,
+  "answer": "Istraživačko pitanje: Je li provedba pilota rezultirala značajnim smanjenjem razine buke u odnosu na uobičajene uvjete?\n\nUsporedba za provjeru učinka: Provjera bi se mogla izvršiti usporedbom mjerenja razine buke tijekom trajanja pilot projekta s mjerenjima na sličnim lokacijama koje nisu uključene u pilot projekt, ili usporedbom mjerenja prije i nakon pilota na istoj lokaciji.",
+  "finish": "stop",
+  "inp": 133,
+  "out": 114,
+  "usd": 0.00044194
+}

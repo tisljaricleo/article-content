@@ -1,0 +1,22 @@
+{
+  "label": "E048",
+  "code": "R01",
+  "task": "K2",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "a569a409299f3dd60208c1669bcdef1bb3ad59cc030642679f791bc94970a0ba",
+  "limit": 8192,
+  "utc": "2026-12-14T18:04:45.667371+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2499,
+  "answer": "[[1,0,0,3],[2,0,5,16],[1,1,2,17],[1,1,2,17],[2,1,9,18],[2,2,15,18]]",
+  "finish": "stop",
+  "inp": 209,
+  "out": 96,
+  "usd": 0.005512,
+  "completed_utc": "2026-12-14T18:04:48.168558+00:00",
+  "response_sha256": "489613349fde30c0dbeba4c744a7105249164a4750a43dee8734f143989525dd",
+  "response_id_sha256": "4bf72cffc9c9d2c8bfa3f909004d772fd0f7dc23f270a80f68dd67ae5e81e361",
+  "answer_sha256": "c14221ba07b8027a621919292c5e35110f4cb4fc7aaecd0176d5be958a97cb10"
+}

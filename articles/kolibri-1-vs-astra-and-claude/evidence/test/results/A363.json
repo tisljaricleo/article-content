@@ -1,0 +1,16 @@
+{
+  "label": "A363",
+  "code": "M04",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:25:29.499887+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 2151,
+  "answer": "# PostgreSQL Query for Routes with Multiple Delays Over 5 Minutes\n\nHere's the SQL query that finds routes with at least two delays strictly greater than 5 minutes, returns the route and count of such delays, and orders the results as specified:\n\n```sql\nSELECT\n    route,\n    COUNT(*) AS n\nFROM\n    trips\nWHERE\n    delay_min > 5\nGROUP BY\n    route\nHAVING\n    COUNT(*) >= 2\nORDER BY\n    n DESC,\n    route ASC\nLIMIT 7;\n```\n\nThis query:\n1. Filters for delays strictly greater than 5 minutes (`delay_min > 5`)\n2. Groups by route\n3. Only includes routes with at least 2 such delays (`HAVING COUNT(*) >= 2`)\n4. Orders first by count (descending) then by route (ascending)\n5. Limits to 7 rows as requested",
+  "finish": "stop",
+  "inp": 82,
+  "out": 190,
+  "usd": 4.4880000000000004e-05
+}

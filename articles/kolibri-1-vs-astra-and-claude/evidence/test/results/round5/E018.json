@@ -1,0 +1,22 @@
+{
+  "label": "E018",
+  "code": "M06",
+  "task": "P1",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "21313d3848c4514de7c9fbd264ed62e33bb9c5ce82881d2d1100f883c90bd60a",
+  "limit": 8192,
+  "utc": "2026-12-14T17:52:47.768649+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 21265,
+  "answer": "{\"bruto\":{\"X\":1501,\"Y\":900,\"Z\":1100},\"popust\":{\"a\":33,\"b\":34,\"c\":34,\"e\":0,\"f\":92,\"g\":9,\"h\":0},\"neto\":{\"A\":1166,\"B\":557,\"C\":1576},\"ukupno\":3299}",
+  "finish": "stop",
+  "inp": 398,
+  "out": 2410,
+  "usd": 0.0014132800000000003,
+  "completed_utc": "2026-12-14T17:53:09.035113+00:00",
+  "response_sha256": "b9d4f58a673b973f5916bf8b18f038d845c4e7ef76e0e812547571fd0d1377dc",
+  "response_id_sha256": "65d5e5a452bf85e36caf091ef8b99be5918bbb44aed5e847e147b8cdfc7a0963",
+  "answer_sha256": "f98557fd0070b878ecfcae30f93041bcf5e272d7a7b16ec939edb909359d31bf"
+}

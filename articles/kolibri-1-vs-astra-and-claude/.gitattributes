@@ -1,0 +1,7 @@
+# Preserve the original bytes checked by the evidence manifest on all platforms.
+evidence/** -text
+# The original TSV files use CRLF or trailing tabs for empty fields.
+evidence/test/results/**/*.tsv whitespace=cr-at-eol,-blank-at-eol
+*.zip binary
+*.xlsx binary
+*.png binary

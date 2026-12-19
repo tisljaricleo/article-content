@@ -1,0 +1,19 @@
+{
+  "label": "C025",
+  "code": "M01",
+  "task": "I3",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B049",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "c0f23b27106c049cd854d72f5d3c23659613d2702eb32acc02d0a2f178c60fdc",
+  "limit": 8192,
+  "utc": "2026-12-14T17:12:45.972897+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 8400,
+  "answer": "Tim B vodi sirovim stopama (68% naspram 42%), ali nakon standardizacije na strukturu 50:50 tim A vodi (60% naspram 50%). To je Simpsonov paradoks: tim A je bolji u obje kategorije, ali je rješavao više teških zadataka. Razlika ne dokazuje da je tim uzrok—objašnjava je različita struktura težine zadataka, a ne nužno sposobnost tima.",
+  "finish": "stop",
+  "inp": 180,
+  "out": 948,
+  "usd": 0.00232848
+}

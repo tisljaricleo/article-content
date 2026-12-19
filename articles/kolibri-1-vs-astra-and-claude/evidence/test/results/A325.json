@@ -1,0 +1,16 @@
+{
+  "label": "A325",
+  "code": "M02",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:22:54.564679+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 660,
+  "answer": "```json\n{\n  \"total_minutes\": 180,\n  \"minutes_per_trip\": 18\n}\n```",
+  "finish": "stop",
+  "inp": 71,
+  "out": 29,
+  "usd": 3.0855e-05
+}

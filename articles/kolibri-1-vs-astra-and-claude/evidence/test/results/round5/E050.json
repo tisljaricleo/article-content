@@ -1,0 +1,22 @@
+{
+  "label": "E050",
+  "code": "R01",
+  "task": "H3",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "b70b9b724a7a4c72aabd8775222b71409c3581573026f7d2c0a82efe75d7465e",
+  "limit": 8192,
+  "utc": "2026-12-14T18:04:59.527716+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3063,
+  "answer": "Samo je unaprijed određena analiza obuhvatila svih 240 lokacija. U toj je analizi prilagođena razlika u stopama pravodobne isporuke (nova minus standardna) iznosila −1,2 postotna boda (90-postotni interval pouzdanosti od −2,9 do +0,5). Cijeli je interval bio iznad granice neinferiornosti od −3,0 postotna boda. U naknadnoj analizi iz koje je isključeno 18 lokacija razlika je iznosila −0,4 postotna boda. Nijedna procjena sama po sebi ne dokazuje superiornost, a druga ne može zamijeniti prvu.",
+  "finish": "stop",
+  "inp": 176,
+  "out": 158,
+  "usd": 0.007728,
+  "completed_utc": "2026-12-14T18:05:02.592167+00:00",
+  "response_sha256": "eaf04892295a18e3ae424b3d130991a0fa526524b35400860a3732975f56fb5b",
+  "response_id_sha256": "49c178e8c38d8fe075b6a5b03cec7dac3c3f560753b50ab566b6522af214f7ab",
+  "answer_sha256": "457f3f73507b3f1308c00bdd19a0028039d005260140a1fcddba83554a6aa221"
+}

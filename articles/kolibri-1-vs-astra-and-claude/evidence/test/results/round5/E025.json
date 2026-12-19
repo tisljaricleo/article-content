@@ -1,0 +1,22 @@
+{
+  "label": "E025",
+  "code": "R02",
+  "task": "H2",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "63f115aac993bd1adcad4a4a70d4ac8d280fd9372c06e3a2bd25d72e78eb99c5",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:00.317853+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 8595,
+  "answer": "Službeno je potvrđeno da je Iva 8. svibnja od Ane primila tri potpisana nacrta i jedan nepotpisani prilog. Ana tvrdi da je 9. svibnja poslala ispravak samo drugog nacrta, a Iva to slanje ne poriče, ali navodi da ispravak nije dobila do podneva 10. svibnja. Budući da neovisna provjera slanja i primitka još traje, zasad se ne može zaključiti ni da je ispravak poslan ni da nije.",
+  "finish": "stop",
+  "inp": 314,
+  "out": 954,
+  "usd": 0.040672,
+  "completed_utc": "2026-12-14T17:57:08.915133+00:00",
+  "response_sha256": "4c35ed3eaea818efe55baff5b2952c898ed290d42ca0aa027faa7fff51ed0778",
+  "response_id_sha256": "cc0c70f69b400959f6b55b48464f2b0d1a26ae0654dc5d24581deff524163a4a",
+  "answer_sha256": "a860cc3dbbc54b264122025a1271c7f683672e8afacbf72c1196e47e0e7f9e96"
+}

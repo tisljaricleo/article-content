@@ -1,0 +1,16 @@
+{
+  "label": "A097",
+  "code": "R01",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:04:24.873999+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1965,
+  "answer": "Plaćate 54 EUR (25 × 2 EUR + 4 EUR dostave). Popust od 10 % ne primjenjuje se jer je narudžba hitna.",
+  "finish": "stop",
+  "inp": 100,
+  "out": 43,
+  "usd": 0.00252
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A287",
+  "code": "M08",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:19:58.110358+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 1828,
+  "answer": "{\n  \"broj_id\": 2,\n  \"zbroj\": 4\n}",
+  "finish": "stop",
+  "inp": 138,
+  "out": 21,
+  "usd": 0.00017448
+}

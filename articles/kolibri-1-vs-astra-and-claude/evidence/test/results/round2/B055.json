@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B055",
+  "task": "I4",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:51:34.369319+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 9985,
+  "answer": "Jedinica je vozač. 120 vozača nasumično podijeliti 1:1 na novu obuku i odgođenu obuku (kontrola), stratificirano po linijama/iskustvu; kontrola dobije obuku po završetku. Zajednički okvir: 8 tjedana, obuka prve skupine prije početka, kontrolna nakon. Ishod: polazak zakašnjen >5 min (stvarno−planirano >5 min), po polasku. Analiza: mješoviti model s fiksnim efektima skupina×vrijeme i slučajnim efektom vozača (i linije/dana) zbog ponovljenih polazaka; klaster-robusne SE. Neodaziv na obuku: ITT analiza uz per-protocol osjetljivost; kontroli omogućiti obuku nakon pokusa.",
+  "finish": "stop",
+  "inp": 282,
+  "out": 994,
+  "usd": 0.0006017600000000001
+}

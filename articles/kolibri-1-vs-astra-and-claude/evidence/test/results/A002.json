@@ -1,0 +1,16 @@
+{
+  "label": "A002",
+  "code": "M02",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T15:56:20.228761+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1844,
+  "answer": "Poštovani,\n\nmolim Vas da tablicu za ožujak pošaljete do 14. travnja u 12 sati kako bismo završili izvješće. Ako to nije moguće, javite mi danas.\n\nHvala,\n[Vaše ime]",
+  "finish": "stop",
+  "inp": 95,
+  "out": 64,
+  "usd": 5.7915000000000004e-05
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A132",
+  "code": "R01",
+  "task": "I1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:07:05.295095+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2428,
+  "answer": "Tvrdnja nije dokazana. Nakon otvaranja linije prosječno vrijeme putovanja skratilo se za 15 % [A], što ne znači da su se gužve smanjile za isti postotak. Istodobno su počeli školski praznici [B], koji su također mogli pridonijeti kraćem vremenu putovanja.",
+  "finish": "stop",
+  "inp": 94,
+  "out": 82,
+  "usd": 0.004032
+}

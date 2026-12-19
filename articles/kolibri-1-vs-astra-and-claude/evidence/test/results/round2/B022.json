@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B022",
+  "task": "D1",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:48:35.816201+00:00",
+  "status": "LIMIT",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 8561,
+  "answer": "```json\n{\n  \"Iva\": 36,\n  \"Leo\": 25",
+  "finish": "length",
+  "inp": 310,
+  "out": 1024,
+  "usd": 0.00260414
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A238",
+  "code": "M03",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:16:59.536107+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 6083,
+  "answer": "Da bismo odredili najraniji mogući početak radionice, moramo uzeti u obzir sljedeće uvjete:\n\n1. Radionica traje 45 minuta i može početi samo na puni sat ili u pola sata.\n2. Petra je slobodna od 9:10 do 11:10.\n3. Ivan je slobodan od 9:40 do 11:30.\n4. Dvorana je slobodna od 9:00 do 10:50.\n\n### Koraci za određivanje najranijeg početka:\n\n1. **Mogući početni vremena radionice** (s obzirom na trajanje i uvjet da mora početi na puni sat ili u pola sata):\n   - 9:00, 9:30, 10:00, 10:30\n\n2. **Provjera slobodnosti Petra**:\n   - Petra je slobodna od 9:10, pa može početi radionicu u 9:30 (jer je 9:00 prije 9:10, a 9:30 je nakon 9:10).\n\n3. **Provjera slobodnosti Ivana**:\n   - Ivan je slobodan od 9:40, pa može početi radionicu u 9:30 (jer 9:30 je prije 9:40, ali radionica traje do 10:15, što je nakon 9:40).\n\n   Međutim, Ivan mora biti slobodan za cijelo trajanje radionice. Radionica koja počinje u 9:30 završava u 10:15, a Ivan je slobodan od 9:40, što znači da je slobodan za cijelo trajanje radionice.\n\n4. **Provjera slobodnosti dvorane**:\n   - Dvorana je slobodna od 9:00 do 10:50, pa je slobodna za radionicu koja počinje u 9:30 i traje do 10:15.\n\n### Zaključak:\nNajraniji mogući početak radionice koji zadovoljava sve uvjete je **9:30**.",
+  "finish": "stop",
+  "inp": 94,
+  "out": 506,
+  "usd": 0.000132
+}

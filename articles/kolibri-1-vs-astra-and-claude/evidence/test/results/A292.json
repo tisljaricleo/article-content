@@ -1,0 +1,16 @@
+{
+  "label": "A292",
+  "code": "R02",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:20:39.813394+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 961,
+  "answer": "{\"broj_id\": 3, \"zbroj\": 15}",
+  "finish": "stop",
+  "inp": 111,
+  "out": 21,
+  "usd": 0.001728
+}

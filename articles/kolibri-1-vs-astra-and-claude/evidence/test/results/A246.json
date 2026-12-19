@@ -1,0 +1,16 @@
+{
+  "label": "A246",
+  "code": "M05",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:17:50.023107+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 811,
+  "answer": "\n\n09:40",
+  "finish": "stop",
+  "inp": 153,
+  "out": 10,
+  "usd": 7.069788000000001e-05
+}

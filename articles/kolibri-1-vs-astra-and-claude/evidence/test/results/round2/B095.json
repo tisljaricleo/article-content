@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B095",
+  "task": "P4",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:55:54.535674+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 14733,
+  "answer": "{\"k1\":[4,2,2],\"k2\":[3,2,1],\"zajedno_pct\":42.86}",
+  "finish": "stop",
+  "inp": 312,
+  "out": 800,
+  "usd": 0.0004979200000000001
+}

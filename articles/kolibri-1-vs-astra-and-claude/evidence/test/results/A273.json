@@ -1,0 +1,16 @@
+{
+  "label": "A273",
+  "code": "M01",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T11:18:42.217168+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 1747,
+  "answer": "{\"travanj_pct\": 5, \"svibanj_pct\": 8, \"razlika_pb\": 3}",
+  "finish": "stop",
+  "inp": 96,
+  "out": 178,
+  "usd": 0.00048510000000000003
+}

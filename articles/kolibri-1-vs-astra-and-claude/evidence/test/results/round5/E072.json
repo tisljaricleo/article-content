@@ -1,0 +1,22 @@
+{
+  "label": "E072",
+  "code": "R02",
+  "task": "K3",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "59d4129efd5ec711c2b247b49065f56a286e95aa444f9d59d9ae3636969ed087",
+  "limit": 8192,
+  "utc": "2026-12-14T18:10:59.649454+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4332,
+  "answer": "WITH latest AS (\n  SELECT DISTINCT ON (trip_id) trip_id, line_id, day, cancelled, delay\n  FROM trips\n  ORDER BY trip_id, rev DESC, event_id DESC\n),\ngood AS (\n  SELECT line_id, day\n  FROM latest\n  WHERE NOT cancelled\n    AND day BETWEEN DATE '2026-03-01' AND DATE '2026-03-31'\n  GROUP BY line_id, day\n  HAVING COUNT(*) >= 2\n     AND COUNT(*) = COUNT(delay)\n     AND MAX(delay) <= 5\n),\ngrp AS (\n  SELECT line_id, day,\n         day - (ROW_NUMBER() OVER (PARTITION BY line_id ORDER BY day))::int AS g\n  FROM good\n),\nruns AS (\n  SELECT line_id, MIN(day) AS first_day, COUNT(*)::int AS len\n  FROM grp\n  GROUP BY line_id, g\n),\nbest AS (\n  SELECT DISTINCT ON (line_id) line_id, first_day, len\n  FROM runs\n  ORDER BY line_id, len DESC, first_day\n)\nSELECT l.line_id, b.first_day, COALESCE(b.len, 0) AS len\nFROM lines l\nLEFT JOIN best b ON b.line_id = l.line_id\nORDER BY len DESC, l.line_id",
+  "finish": "stop",
+  "inp": 475,
+  "out": 493,
+  "usd": 0.02352,
+  "completed_utc": "2026-12-14T18:11:03.983135+00:00",
+  "response_sha256": "7ead53c86daf02d52c27f83deac63adf55b9be52591a0e4bb7ab2d6ae9577aad",
+  "response_id_sha256": "e1256de162522a081c50a1e8d4c789866affb0278cb8661359b7d8a6d9b76a7d",
+  "answer_sha256": "a16abeec52389d1cd6dccec9e56eaa9fa95104e6101526dc85dc8735a5824b78"
+}

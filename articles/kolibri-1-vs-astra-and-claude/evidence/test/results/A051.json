@@ -1,0 +1,16 @@
+{
+  "label": "A051",
+  "code": "M08",
+  "task": "H4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:00:39.245786+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3058,
+  "answer": "Razlika nije bila statistički značajna. To ne isključuje skroman učinak, pogotovo u manjim gradovima.",
+  "finish": "stop",
+  "inp": 107,
+  "out": 32,
+  "usd": 0.00018118
+}

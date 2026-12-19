@@ -1,0 +1,16 @@
+{
+  "label": "A178",
+  "code": "M04",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:11:32.964580+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1501,
+  "answer": "**Istraživačko pitanje:**\n*Kako utječe trajanje izloženosti buci na razinu stresa kod pilota u usporedbi s kontrolnom grupom koja nije izložena istom bučnom okruženju?*\n\n**Predložena usporedba:**\nZa provjeru učinka, pilotima bi trebalo pružiti kontrolnu skupinu koja radi u tišoj lokaciji ili s aktivnim bučnim kontrolama (npr. slušalice za redukciju buke), te mjeriti fizičke (npr. razinu kortizola) i psihološke parametre (npr. razinu umora ili performanse) u oba slučaja.",
+  "finish": "stop",
+  "inp": 74,
+  "out": 157,
+  "usd": 3.8115000000000004e-05
+}

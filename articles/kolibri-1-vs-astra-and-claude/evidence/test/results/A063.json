@@ -1,0 +1,16 @@
+{
+  "label": "A063",
+  "code": "M04",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:01:26.071721+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1179,
+  "answer": "**\"Fill out the form correctly first—we can’t pay you until it’s approved, but we can’t promise we’ll say yes.\"**",
+  "finish": "stop",
+  "inp": 39,
+  "out": 30,
+  "usd": 1.1385000000000002e-05
+}

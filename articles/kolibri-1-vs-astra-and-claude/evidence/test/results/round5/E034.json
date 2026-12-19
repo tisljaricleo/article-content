@@ -1,0 +1,22 @@
+{
+  "label": "E034",
+  "code": "R02",
+  "task": "I2",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "014f193f88f6a42b7a2dc3c1abf8976ed8973c77faa9ce078c9554e91b0a94ed",
+  "limit": 8192,
+  "utc": "2026-12-14T17:58:13.636610+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5052,
+  "answer": "```json\n{\"sirovo\": [82, 71], \"standard\": [78, 72.64], \"razlika_pb\": 5.36, \"prag\": 35}\n```",
+  "finish": "stop",
+  "inp": 381,
+  "out": 494,
+  "usd": 0.022808,
+  "completed_utc": "2026-12-14T17:58:18.689143+00:00",
+  "response_sha256": "b5828cd1da2a305dfa1686a73b495eab4f3aeb4d63ba2491909ef841e07b3146",
+  "response_id_sha256": "6ae7f319f67eb3dccef7a88434df1ed14169403d670266b48c3c1d8483df7d6c",
+  "answer_sha256": "a37c851198f7b8d1f45bd339fce23f3f72f5c8a1a6388bf1d543149fe414cf9d"
+}

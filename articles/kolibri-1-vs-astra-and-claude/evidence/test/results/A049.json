@@ -1,0 +1,16 @@
+{
+  "label": "A049",
+  "code": "M01",
+  "task": "H4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:00:30.787315+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6608,
+  "answer": "Razlika nije bila statistički značajna. To ne isključuje umjeren učinak, osobito u manjim gradovima.",
+  "finish": "stop",
+  "inp": 61,
+  "out": 535,
+  "usd": 0.0012828200000000003
+}

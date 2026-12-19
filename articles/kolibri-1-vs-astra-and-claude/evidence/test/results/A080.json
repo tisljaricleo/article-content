@@ -1,0 +1,16 @@
+{
+  "label": "A080",
+  "code": "M05",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:02:44.768124+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2136,
+  "answer": "\n\nLimit lowers from twelve to eight applications, deadline moves from first July to eighth July; registration remains free.",
+  "finish": "stop",
+  "inp": 155,
+  "out": 184,
+  "usd": 0.00020707316
+}

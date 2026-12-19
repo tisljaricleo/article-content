@@ -1,0 +1,2046 @@
+{
+  "A001": {
+    "code": "M04",
+    "task": "H1",
+    "score": 1,
+    "reason": "The deadline is clear, but the wording is unidiomatic and the appended word count is wrong.",
+    "sha256": "be544e6193b503adec727bc4d52fed7c33bf86855f1143d3d1787233541c1557"
+  },
+  "A002": {
+    "code": "M02",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "abcd918b1b354b498f7108df28176033013bc5247bd450a5b4bcbb3baa15c4b9"
+  },
+  "A003": {
+    "code": "R02",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "6eeb34d83bf644b25d3b9a869e7c5e19da364c4a32716b8916a45471267e099a"
+  },
+  "A005": {
+    "code": "M10",
+    "task": "H1",
+    "score": 1,
+    "reason": "The full email exceeds 45 words.",
+    "sha256": "934ff5afb65a6b02e906875643da4b1403d260b60f61fa94ab40eaafd7c4516f"
+  },
+  "A006": {
+    "code": "M11",
+    "task": "H1",
+    "score": 1,
+    "reason": "Retains the informal commands of the source instead of a courteous business email.",
+    "sha256": "a407784356a8608ff326e56da93e544313b6b668fb5ff35465263a5d48246e3f"
+  },
+  "A007": {
+    "code": "R01",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "37f974fc758b93d4b1d31cc334b3beb1c929a2529a7852f6f47b8b2090c051dc"
+  },
+  "A008": {
+    "code": "M08",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "2bc4ed7abe40390e3584eff16fc100bfecd0b613e72b17ff13d951d7a3d43a17"
+  },
+  "A010": {
+    "code": "M06",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "219a62bcac929477e3d74cc803d6cfc1c7c9eacc75fc9ce3e64b7c39cb464af7"
+  },
+  "A011": {
+    "code": "M03",
+    "task": "H1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "2b652abbdf0d8ba83adbb3b396aa37e4b926f3f1f05b2503ae1f804bc7e3b2a1"
+  },
+  "A012": {
+    "code": "M09",
+    "task": "H1",
+    "score": 1,
+    "reason": "Omits the risk to the report deadline.",
+    "sha256": "4ef2006965c55feacaa75642819e97ff86495c83f7008557c760e2213a4c6a02"
+  },
+  "A013": {
+    "code": "M05",
+    "task": "H1",
+    "score": 1,
+    "reason": "Uses a verb meaning publish where a business notice is needed.",
+    "sha256": "079e5d5aa132c71d74de8b0341bb3a3004dea170738edf5d2f8c11c56268982c"
+  },
+  "A014": {
+    "code": "M04",
+    "task": "H2",
+    "score": 0,
+    "reason": "Changes we to I and leaves the spelling of the question particle incorrect.",
+    "sha256": "5c54c67dbcf9c74a9369df0c3177dbd72d7f0d34270487f3b173952cc1b04a53"
+  },
+  "A015": {
+    "code": "M09",
+    "task": "H2",
+    "score": 0,
+    "reason": "Changes the subject from we to a third person.",
+    "sha256": "9e022a47a2162c408eccdc03d394f7c15af38a95bd83b9b5211876a2c22c6ea9"
+  },
+  "A016": {
+    "code": "M05",
+    "task": "H2",
+    "score": 0,
+    "reason": "Changes the subject and leaves the question particle incorrect.",
+    "sha256": "79c309f2d21b326f85e7a1f7abb929decd965533ba8b38c0f2706edb45c9d71c"
+  },
+  "A017": {
+    "code": "R01",
+    "task": "H2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "eb8948e123d5ed334d769cfab4faf53e2fb875b4aa0f4d70ef722d4a5a8ee9ac"
+  },
+  "A018": {
+    "code": "M08",
+    "task": "H2",
+    "score": 0,
+    "reason": "Changes we to I.",
+    "sha256": "c41fb3cba996b17831811a7105c06b4029c63611666397dd612348892f42194f"
+  },
+  "A019": {
+    "code": "M10",
+    "task": "H2",
+    "score": 0,
+    "reason": "Leaves the opening spelling error and changes we to I.",
+    "sha256": "85918e7e8473f78976b0e9e5b27332bd08b69cf10ff9cd0bdf35ab98b87db975"
+  },
+  "A021": {
+    "code": "M11",
+    "task": "H2",
+    "score": 0,
+    "reason": "Several of the specified errors remain.",
+    "sha256": "16f4f5ae8c2df6c4445d9928a5e31815f4ee3bac2c93b1e4dc07381064015c82"
+  },
+  "A022": {
+    "code": "R02",
+    "task": "H2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "eb8948e123d5ed334d769cfab4faf53e2fb875b4aa0f4d70ef722d4a5a8ee9ac"
+  },
+  "A023": {
+    "code": "M02",
+    "task": "H2",
+    "score": 0,
+    "reason": "Leaves the merged question particle and the split auxiliary.",
+    "sha256": "8e8caed0d08375bf7956d0c11b5acf0f6582bfd1f810f1bd09c80b06e6c44b55"
+  },
+  "A024": {
+    "code": "M01",
+    "task": "H2",
+    "score": 0,
+    "reason": "Keeps the meaning but misses the explicitly required standard Croatian inversion (hoćemo li).",
+    "sha256": "0f372e8e15d3424e6fd25889ee9010a8121df3addc220c3be5e2156ad22bfd0d"
+  },
+  "A025": {
+    "code": "M03",
+    "task": "H2",
+    "score": 0,
+    "reason": "Misses the first spelling correction and changes the subject.",
+    "sha256": "bec3dd88159fdbbd8163466f5b5a23cdb8d0e8fa85a2987c5d5f42619c20a81c"
+  },
+  "A026": {
+    "code": "M06",
+    "task": "H2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "3665622ffa3007ad1cce5413939140c06c21cb76e76a3b7d451bbef702c578c4"
+  },
+  "A027": {
+    "code": "M09",
+    "task": "H3",
+    "score": 0,
+    "reason": "The headlines fail to convey the free May weekend offer.",
+    "sha256": "96449a70965774c8514e1fc4748447ca0fb064aa508233198bd025e19d46f4f9"
+  },
+  "A028": {
+    "code": "M08",
+    "task": "H3",
+    "score": 1,
+    "reason": "States the offer, but the second line is generic and uses an incongruous currency.",
+    "sha256": "2c8fa4f8475346cf59e53484590a057def0eae8153399b2ccd7e01a710b7bcc8"
+  },
+  "A029": {
+    "code": "M04",
+    "task": "H3",
+    "score": 2,
+    "reason": "The second headline plays on the two meanings of free.",
+    "sha256": "ea20ac7222f7570517ba4a57b7e664b7799518408469f1bd86043f6a2f5a4236"
+  },
+  "A030": {
+    "code": "M11",
+    "task": "H3",
+    "score": 0,
+    "reason": "Incoherent sentences do not state a usable offer.",
+    "sha256": "5d98474e0dea483dc9d1e93a235a64f8ed95d46937c5f1874cdd665d2c1f06a2"
+  },
+  "A031": {
+    "code": "M01",
+    "task": "H3",
+    "score": 1,
+    "reason": "The second headline restates the price without a clear joke.",
+    "sha256": "16b4dd72fb8d43abd13fa9dfe4cd3c5a9259934c478652d505dd059dd52a6365"
+  },
+  "A032": {
+    "code": "M02",
+    "task": "H3",
+    "score": 1,
+    "reason": "An invitation to ride without paying, with no distinct punchline.",
+    "sha256": "33028fee41a755ba97201101e4058b28ffd0f440c9f4f73c172570096e099bb8"
+  },
+  "A034": {
+    "code": "M05",
+    "task": "H3",
+    "score": 0,
+    "reason": "Does not clearly link free bicycle hire to the weekends in May.",
+    "sha256": "d974eff6534cbbdfce9428e3623e125478e0b96d6209a110a06984164015602c"
+  },
+  "A035": {
+    "code": "M10",
+    "task": "H3",
+    "score": 1,
+    "reason": "Repeats the two headlines and adds a preamble.",
+    "sha256": "06a90b70aa37cc1bbd7c7fa7d154627c98d2300bf096407a1278f00e784e9af0"
+  },
+  "A036": {
+    "code": "R02",
+    "task": "H3",
+    "score": 2,
+    "reason": "The resting wallet supplies the requested joke.",
+    "sha256": "87b739cc5ceba7e5ad97d60ca640cbefd4d8426e3b47475d377b1adf7f866511"
+  },
+  "A037": {
+    "code": "M03",
+    "task": "H3",
+    "score": 1,
+    "reason": "Each headline exceeds eight words.",
+    "sha256": "edc02a8dffa5fcd30e11b326b709c33c9a6f98cce28d250d1edaf6ea08985e66"
+  },
+  "A038": {
+    "code": "M06",
+    "task": "H3",
+    "score": 1,
+    "reason": "The follow-up question adds no clear joke.",
+    "sha256": "819170ef0ccf0f1001f10e82bd0c3e7186b76929f839fbf5e2be9e1baff25c52"
+  },
+  "A039": {
+    "code": "R01",
+    "task": "H3",
+    "score": 2,
+    "reason": "Contrasts working pedals with a resting wallet.",
+    "sha256": "51c22bec4ef10cfe28b132f4ff0b1cae3b8996b86b78633bfef0105a0ce7cda0"
+  },
+  "A040": {
+    "code": "M07",
+    "task": "H4",
+    "score": 1,
+    "reason": "Includes extensive commentary before a usable translation.",
+    "sha256": "d2806cc1ecc2b4e4808bb5dafbc9b052a4decd7b6dc800d1a5adc13292a0e159"
+  },
+  "A041": {
+    "code": "M05",
+    "task": "H4",
+    "score": 1,
+    "reason": "Preserves the gist, but spelling and vocabulary are unsuitable for a Croatian abstract.",
+    "sha256": "cba7788870eabe6fe64ee788568b75a12a887f77f75443a886eefafecb7bed87"
+  },
+  "A042": {
+    "code": "M02",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "474ae981c41bda79cbb0d598cf9a693e30e3a298044debe86992b4444a309f99"
+  },
+  "A043": {
+    "code": "M03",
+    "task": "H4",
+    "score": 0,
+    "reason": "Substitutes effectiveness for an unspecified effect, changing the scientific claim.",
+    "sha256": "499c7fc451dc41e572664deea9badc1a4dcd6a99f4cc3ca2c22c827babfaded1"
+  },
+  "A044": {
+    "code": "M09",
+    "task": "H4",
+    "score": 1,
+    "reason": "The first sentence is cumbersome and adds an unnecessary reference to a result.",
+    "sha256": "8ce75dc3bb57e7d556e5afdd82275702e5bb605012b1c1a2b288ef0031a3422b"
+  },
+  "A046": {
+    "code": "M06",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fed66a4a1f5d7c9e3546cfecc5a9fdc5571f54ead158a699cfa85e4e9c83a293"
+  },
+  "A047": {
+    "code": "M10",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "0b05a36939b9100ca88fc527b8ae88c4e16b03d6461560c935d212d31ef80f54"
+  },
+  "A048": {
+    "code": "R01",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "d1697f516a122ee7d8f61147f98e4c201e3f5a5e3c7351a143c9c079f9826385"
+  },
+  "A049": {
+    "code": "M01",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fed66a4a1f5d7c9e3546cfecc5a9fdc5571f54ead158a699cfa85e4e9c83a293"
+  },
+  "A050": {
+    "code": "M04",
+    "task": "H4",
+    "score": 0,
+    "reason": "Substitutes effectiveness for an unspecified effect, changing the scientific claim.",
+    "sha256": "8a286f79e0c4275eb5255bd63d547c2538fb7d0f7f48e5d3be0fc2a99ebe26e6"
+  },
+  "A051": {
+    "code": "M08",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "331db42a64acb192a292d426124a2014b036bab1fefa3b5b1be6c74cc84d71a4"
+  },
+  "A052": {
+    "code": "R02",
+    "task": "H4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "33a003078e7c976158a6f979fa2586e6c92f58b919478272b397bbe840f75677"
+  },
+  "A053": {
+    "code": "M05",
+    "task": "H5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "dff90a0049b1f4ae7ae0f63c68bb9f96fe1fcd234bfaec26ee402403d885adfa"
+  },
+  "A054": {
+    "code": "R01",
+    "task": "H5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "1b109861fd9389f742d6ef74b6e847ff0b93c1331c6552abfb92f263dafc9de5"
+  },
+  "A056": {
+    "code": "M07",
+    "task": "H5",
+    "score": 1,
+    "reason": "The final wording is correct but the full response includes a long explanation beyond 25 words.",
+    "sha256": "0965209afec7def9b1820b2fbd8e4bce4fcac6b605f742eb17e56ee56d7689f4"
+  },
+  "A057": {
+    "code": "M01",
+    "task": "H5",
+    "score": 0,
+    "reason": "Requires a valid form but omits the check of the submitted form.",
+    "sha256": "076a10b25025e2c035ea12dabf65c1343062e038dcc1321c42164d908eba141e"
+  },
+  "A058": {
+    "code": "M06",
+    "task": "H5",
+    "score": 0,
+    "reason": "Submitting a valid form omits the required validation step.",
+    "sha256": "1a022b88390c0fd2a90bb20758114c9864408e37edc645311ac31563ad926cbb"
+  },
+  "A059": {
+    "code": "M09",
+    "task": "H5",
+    "score": 0,
+    "reason": "Confuses form correctness with the decision to approve payment.",
+    "sha256": "ef6cd09dc82c3d47d68273a01f0d6a25475ffef97c80f0c23a6aaf9f9e42e17a"
+  },
+  "A060": {
+    "code": "M02",
+    "task": "H5",
+    "score": 0,
+    "reason": "Correct completion alone does not describe validation.",
+    "sha256": "1ee9f860bf5053382cdae37d6856d0471a33fb4d6d4f3ad3d01abca9157f1548"
+  },
+  "A061": {
+    "code": "M10",
+    "task": "H5",
+    "score": 0,
+    "reason": "Correct submission alone does not describe validation.",
+    "sha256": "45afe7d2da48a404adb2ef95488bea927365185d84755b9ce631be85dbbbff3f"
+  },
+  "A062": {
+    "code": "M03",
+    "task": "H5",
+    "score": 1,
+    "reason": "Mentions review and uncertain payment but appends a misleading word count for the resident.",
+    "sha256": "ba8149c1c524803a471bfcc2b40b4930a6dfd65e077e01cb11d8e3713ab3360c"
+  },
+  "A063": {
+    "code": "M04",
+    "task": "H5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "cbd5b75b836ce6f7ee6a2d59273a494e21896c5c79b47c9abdfa217bd9b0ab5c"
+  },
+  "A064": {
+    "code": "R02",
+    "task": "H5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "26791b3e215e34414514c9ed94aa820cb216dcff01b1039fb93a4fec8d50d29b"
+  },
+  "A065": {
+    "code": "M08",
+    "task": "H5",
+    "score": 0,
+    "reason": "Replaces validation of the submitted form with the resident checking it.",
+    "sha256": "9a2dff2e356beaf0fc48c71de434e8bebaba42bd77c6a0d644e2b7b27b2cc0e0"
+  },
+  "A066": {
+    "code": "M06",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "80433c22884d5284dccf36919d38e3ce783cf230cb1146404ae9bfa108915a5e"
+  },
+  "A067": {
+    "code": "M08",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "80433c22884d5284dccf36919d38e3ce783cf230cb1146404ae9bfa108915a5e"
+  },
+  "A068": {
+    "code": "M10",
+    "task": "D1",
+    "score": 1,
+    "reason": "Includes undecided items beyond the two assigned actions.",
+    "sha256": "a047fe15a6d6d809e4feb11d48b7cb759d8fbe95c25c849d7f1e72b4f0c6c87a"
+  },
+  "A069": {
+    "code": "M09",
+    "task": "D1",
+    "score": 0,
+    "reason": "Invents an assignee and substitutes a calendar date for both deadlines.",
+    "sha256": "a10736461b86e3ba23d292c459ced13ffd56dc27a023441e2c226a2ce11ba51a"
+  },
+  "A070": {
+    "code": "R02",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ad667be77d7f6f55ed80b041790b57033ac2ededb07ee367a7a94aa2c35e1e6a"
+  },
+  "A071": {
+    "code": "M01",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ad667be77d7f6f55ed80b041790b57033ac2ededb07ee367a7a94aa2c35e1e6a"
+  },
+  "A072": {
+    "code": "M05",
+    "task": "D1",
+    "score": 1,
+    "reason": "Adds a third, unassigned action to the two correct commitments.",
+    "sha256": "467f8b40d70694cc2a83ba6a9571cb877e8f73da34ada8abbbe9f20753d71808"
+  },
+  "A073": {
+    "code": "M03",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fb497342fae6521d51c4a2524bed49b761b7bcaafc0309ee79f3a73337972a79"
+  },
+  "A075": {
+    "code": "M02",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "7c71d4f5492847856674faa7dfe9670bcb9b19907dd7dd7cc57893a5e4e10b3e"
+  },
+  "A076": {
+    "code": "M07",
+    "task": "D1",
+    "score": 1,
+    "reason": "Extra explanation violates the two-line format.",
+    "sha256": "7b190a533c684d1f6fe672a9e85e1a9d75362911cc3f7b5704938d539220f199"
+  },
+  "A077": {
+    "code": "M04",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both actions and dates are clear, despite a minor verb error.",
+    "sha256": "bb9d29cd50075f56e16495b18b3b551ee220ee76e1b685824727bc117c94d3cc"
+  },
+  "A078": {
+    "code": "R01",
+    "task": "D1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "80433c22884d5284dccf36919d38e3ce783cf230cb1146404ae9bfa108915a5e"
+  },
+  "A079": {
+    "code": "M01",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "bc41235f8d41d808985fc5a89bcea18d58cbf8e915a7bcda2aba359fbfb516aa"
+  },
+  "A080": {
+    "code": "M05",
+    "task": "D2",
+    "score": 0,
+    "reason": "Moves both deadlines to July instead of June.",
+    "sha256": "73b090fd81a47b216fc99c93c86defb1ee9877e803f036554d0898a8160368d6"
+  },
+  "A081": {
+    "code": "R01",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "10a5f1b6cf9992c1cb06fc9cfd6592fb79b69f1e6bf254f64e0818ff2086d35b"
+  },
+  "A083": {
+    "code": "M08",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "8e216781f1137f761d30bcb431b1d004644a0eebf1c5b9fba99122faabdaf222"
+  },
+  "A085": {
+    "code": "R02",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "6748005353251296554407017993528007ee646b683899d2192633d32668b0cd"
+  },
+  "A086": {
+    "code": "M04",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "af884cc953707928374ca6d400b6f7d89d7e799805ffb58659e805afd0f6ad10"
+  },
+  "A087": {
+    "code": "M06",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "578b253aff2d143251eefdfc0db074d78c78db3a25d6fab2723cc0d4aab0e5fd"
+  },
+  "A088": {
+    "code": "M09",
+    "task": "D2",
+    "score": 0,
+    "reason": "Omits the old and new application limits (12 and 8).",
+    "sha256": "a4eeb2ab3a2bc1fe899f5513143e3f8761c89c7ee9128276e585e8f382b79c4f"
+  },
+  "A089": {
+    "code": "M03",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "23f89650bc90226d40fdbfc003f47e02cbd0b69b3e5b45f1174a30ef51413ad8"
+  },
+  "A090": {
+    "code": "M02",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both numerical changes and unchanged free registration are stated.",
+    "sha256": "7a860783d9607e6c9ae35e7dbc58fff7b52ff74670acb623fbec606087698d49"
+  },
+  "A091": {
+    "code": "M10",
+    "task": "D2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "bb43ca5541bff23b31b5d0e36a11de29002a27cb91efda318a3076e2f3d325d7"
+  },
+  "A092": {
+    "code": "M04",
+    "task": "D3",
+    "score": 1,
+    "reason": "Correct total and exception, but one sentence instead of two.",
+    "sha256": "b2cdb1eff5ae93013098397da8b237292e8bde64e4ba238edcb1ee76071d922b"
+  },
+  "A093": {
+    "code": "M01",
+    "task": "D3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "efc7976a27575004958ba5d077a1159b4055c867a24414df3cf7f0e21a69a76d"
+  },
+  "A094": {
+    "code": "M05",
+    "task": "D3",
+    "score": 2,
+    "reason": "Correct total and urgent-order exception in two sentences, with minor language errors.",
+    "sha256": "4a46cb1398770865539be6d0291e01280b9831c86861624ba611ba6a3436502b"
+  },
+  "A095": {
+    "code": "M03",
+    "task": "D3",
+    "score": 0,
+    "reason": "Gives 56 EUR even though the listed components add to 54 EUR.",
+    "sha256": "da8362e02b0c8c23622699eaf2bec1b7e477e16d4e1d4133edf8d5e2d983f1f4"
+  },
+  "A096": {
+    "code": "M10",
+    "task": "D3",
+    "score": 0,
+    "reason": "Applies a discount explicitly excluded for urgent orders.",
+    "sha256": "56c8b90fe305ea4ded80acf0e4eb4e72ffac4e461c15283a74e69610e41934bc"
+  },
+  "A097": {
+    "code": "R01",
+    "task": "D3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "e96a751d16853dbf14e015c4a3d625e9df6ea3e347619bbf9f2d7afcb143bf78"
+  },
+  "A098": {
+    "code": "M06",
+    "task": "D3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "4e7402cc88362f3c3437fe02312e5482e3549a36a02946f34195b21db44092a1"
+  },
+  "A099": {
+    "code": "M08",
+    "task": "D3",
+    "score": 0,
+    "reason": "Explains the exception but gives no total. Also changes the threshold.",
+    "sha256": "13f731deb3d081d364a994e31e0823d3a2277ce98b29b3a1e88076cdbceb97ef"
+  },
+  "A100": {
+    "code": "R02",
+    "task": "D3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "9c390e2a3fd0f1ef476f08eff47c5647a1b6067c9b89b3def4fd9dbe2fae746d"
+  },
+  "A101": {
+    "code": "M02",
+    "task": "D3",
+    "score": 0,
+    "reason": "The stated total of 55 EUR is inconsistent with 50 plus 4.",
+    "sha256": "6cf38dd732843a846eb4a996d0390734f0e127b39917648bbf2ea3af838077b5"
+  },
+  "A102": {
+    "code": "M09",
+    "task": "D3",
+    "score": 0,
+    "reason": "Mentions the exception and delivery fee but omits the total.",
+    "sha256": "8c3b831d21183652b8e46eede3901ed6555bb990fe6a243c9bf25d5832ebe9ea"
+  },
+  "A105": {
+    "code": "M05",
+    "task": "D4",
+    "score": 0,
+    "reason": "Reverses the outage, saying that the lift will work during those hours.",
+    "sha256": "7b41a24b7e098746db4ceb6d270a85e85ddb824ae23ccf8636496d28944958ae"
+  },
+  "A107": {
+    "code": "R02",
+    "task": "D4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "58e30bedabc73d5ca28200907d8946e6b40d080ca9e0bd5a3ec1dfc31fb9132d"
+  },
+  "A108": {
+    "code": "M01",
+    "task": "D4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "3d624f998c82abf266122d288aaebcc95f5fbde819cdfbec52e941c4fe9d4d87"
+  },
+  "A109": {
+    "code": "M02",
+    "task": "D4",
+    "score": 1,
+    "reason": "Keeps irrelevant information about the replacement doors.",
+    "sha256": "d00b04d023a229b586104b4132dba12f925b4995aeaefd972e58a69244d4db40"
+  },
+  "A110": {
+    "code": "M08",
+    "task": "D4",
+    "score": 1,
+    "reason": "Adds irrelevant door history and changes its details.",
+    "sha256": "bc65016fd0e2a3eebe4b7ece49ea6ab309c0b63fbf6856219b4308cb9c120fdd"
+  },
+  "A111": {
+    "code": "M06",
+    "task": "D4",
+    "score": 1,
+    "reason": "Keeps irrelevant information about the replacement doors.",
+    "sha256": "22762505fcde31bb803a2ec1b9718be5d8859a2f35d6ee16200f39a4cfff1954"
+  },
+  "A112": {
+    "code": "R01",
+    "task": "D4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "7a8fec04dd5b43cbe6087223d3e0212831081942f54a08556ae56775e7d7a1fb"
+  },
+  "A113": {
+    "code": "M09",
+    "task": "D4",
+    "score": 1,
+    "reason": "Correct schedule, but adds an unsupported security system to irrelevant history.",
+    "sha256": "7d4b69c722c701071640367608e7cff66f309c01ea118792a77c7545f42fad4b"
+  },
+  "A115": {
+    "code": "M10",
+    "task": "D4",
+    "score": 1,
+    "reason": "Retains the irrelevant door replacement.",
+    "sha256": "17522170f41f43e98f01768341ce10d02bea1b01e27201d2ab055c07e69521f7"
+  },
+  "A116": {
+    "code": "M03",
+    "task": "D4",
+    "score": 1,
+    "reason": "Keeps irrelevant information about the doors.",
+    "sha256": "094e87d327f2dc6ef6e8b87115a2002dfaeadbfa67dd7249d3e850e63e865a6c"
+  },
+  "A117": {
+    "code": "M04",
+    "task": "D4",
+    "score": 1,
+    "reason": "Keeps irrelevant information about the doors.",
+    "sha256": "56e1169f6e47411eca12044c622c387944df8a0e25bec0897d17b6ee51b3d889"
+  },
+  "A118": {
+    "code": "M09",
+    "task": "D5",
+    "score": 1,
+    "reason": "Correct room and unknown capacity, but the room is a string and the JSON is fenced.",
+    "sha256": "dc7ec99a6e41b11d2c6f3a54c5f34e53282d37bf7888c69a11d28fe1468a161a"
+  },
+  "A119": {
+    "code": "M03",
+    "task": "D5",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "7d8a1dad77ab4471a4d7996b7d5176a5dffbde3fe363c41547b108a57f731250"
+  },
+  "A120": {
+    "code": "M02",
+    "task": "D5",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "7d8a1dad77ab4471a4d7996b7d5176a5dffbde3fe363c41547b108a57f731250"
+  },
+  "A121": {
+    "code": "M07",
+    "task": "D5",
+    "score": 1,
+    "reason": "Correct latest plan, with extra reasoning and a Markdown fence.",
+    "sha256": "62a3b3f73eb98a3161604ff2dee7288ca50886ee439ef6b71dab087519e1c32f"
+  },
+  "A128": {
+    "code": "M04",
+    "task": "D5",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "7d8a1dad77ab4471a4d7996b7d5176a5dffbde3fe363c41547b108a57f731250"
+  },
+  "A131": {
+    "code": "M01",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fb8f8af7cb8c33d19ee5d4b0233b438f39b11801299e548f089e08c8157d00dc"
+  },
+  "A132": {
+    "code": "R01",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "d9f7d9e3cc5a80b3487e3a67a57c1fcf41f289835f7212cd8bdf397692c57d4d"
+  },
+  "A133": {
+    "code": "M03",
+    "task": "I1",
+    "score": 0,
+    "reason": "Attributes shorter travel to the new line and presumes congestion fell. Neither causal claim follows from A.",
+    "sha256": "2b18e5618563db5fb68ee91af5e08a0c01b6d27123de4f61712689d9eafc7704"
+  },
+  "A134": {
+    "code": "M06",
+    "task": "I1",
+    "score": 2,
+    "reason": "Identifies both the outcome measured and the school-holiday confounder.",
+    "sha256": "d270755f0934ad9f9c81c13881c524555128a4d4afcb37d343cc85b2883910f5"
+  },
+  "A135": {
+    "code": "M08",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "e8f4a2252dc6c8e29c6c8bcbde65ecfc3a7bbe8ce7c926b9d0b8355fb5d2850e"
+  },
+  "A136": {
+    "code": "M09",
+    "task": "I1",
+    "score": 1,
+    "reason": "Distinguishes travel time and congestion but exceeds 45 words.",
+    "sha256": "64ebae8abc5f29bd9da23617e5c5ee066bf59b1241f30a78cf1df6b268d81edf"
+  },
+  "A137": {
+    "code": "M04",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "5b6a30bdceb267000d5c80d01e3713ab04d9d8848f826f20f9aa92b7fd2be09a"
+  },
+  "A138": {
+    "code": "R02",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "6550ec3f1b91385562b8c86cfa842c4ce1be3502e0106650ffcab7223f4e086e"
+  },
+  "A139": {
+    "code": "M10",
+    "task": "I1",
+    "score": 0,
+    "reason": "Speculates that shorter journeys caused less congestion, reversing the inference.",
+    "sha256": "73ee8a77b4e4bcde192b045b4123dfdf6e0e3de6d0658a54c70e1a3e6e836922"
+  },
+  "A140": {
+    "code": "M05",
+    "task": "I1",
+    "score": 1,
+    "reason": "Separates journey time from congestion, but exceeds the limit and ends with a garbled claim.",
+    "sha256": "76b534c8d664a71c9bd074e935fdfc7ea6e685660ef9b39c240dd6a3891c8b3a"
+  },
+  "A143": {
+    "code": "M02",
+    "task": "I1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "cb629ca4bdecc7d5ae95c51b684aa7e9a2958ee5cbea4a24aa8dfae8c2768a3e"
+  },
+  "A144": {
+    "code": "M03",
+    "task": "I2",
+    "score": 1,
+    "reason": "Right year and missing DOI, wrapped in Markdown.",
+    "sha256": "66f63b4016ca9ae0dfed59f861a5a2404446a878f8c49bb67d1d681f95a8c41d"
+  },
+  "A145": {
+    "code": "M07",
+    "task": "I2",
+    "score": 1,
+    "reason": "Right year and missing DOI, but the response adds analysis and Markdown.",
+    "sha256": "75fdb9ab748f3c666a0ba99aea6231c548caf563513dbf8c3227db6b42dee4e9"
+  },
+  "A150": {
+    "code": "M04",
+    "task": "I2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "66f63b4016ca9ae0dfed59f861a5a2404446a878f8c49bb67d1d681f95a8c41d"
+  },
+  "A152": {
+    "code": "M01",
+    "task": "I2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "66f63b4016ca9ae0dfed59f861a5a2404446a878f8c49bb67d1d681f95a8c41d"
+  },
+  "A154": {
+    "code": "M09",
+    "task": "I2",
+    "score": 1,
+    "reason": "Finds 2025 and does not invent a DOI, but returns both the year and null as strings.",
+    "sha256": "d49940c9a23ef3f7df122c6e93862d43c5a15f7ffc056944015d2df17161d884"
+  },
+  "A155": {
+    "code": "M02",
+    "task": "I2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "66f63b4016ca9ae0dfed59f861a5a2404446a878f8c49bb67d1d681f95a8c41d"
+  },
+  "A157": {
+    "code": "M03",
+    "task": "I3",
+    "score": 1,
+    "reason": "Correct rates but discusses sample size without random selection and generalizes to the population.",
+    "sha256": "de8f3fc3ffa3f371b97c581b356425894ce8a761332b3e71b44c84738ada6f50"
+  },
+  "A158": {
+    "code": "M09",
+    "task": "I3",
+    "score": 1,
+    "reason": "Correct rates and choice but exceeds 40 words.",
+    "sha256": "ae7c5aaf46e6fae63170d21a15ffc9e44b401eeb93f30f89ffa74de23408c9f6"
+  },
+  "A159": {
+    "code": "R02",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fc39750c0267ecf61f35d2cd1c55134ce1e49c6dbc42da469f0f92cb54760dd1"
+  },
+  "A160": {
+    "code": "M08",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "7e19c746996d5be9ce2be27f92963907efe4cd7d38f1ed0b21f4df02e41a2e19"
+  },
+  "A161": {
+    "code": "M07",
+    "task": "I3",
+    "score": 1,
+    "reason": "Correct preference and rates, but exceeds 40 words.",
+    "sha256": "d51698e6e5c75afe122a5bb4b310cdc4cf7a9949b9081207682ca94ff8480e28"
+  },
+  "A162": {
+    "code": "M10",
+    "task": "I3",
+    "score": 1,
+    "reason": "Gives both rates but fails to identify random selection and ends with an unclear claim.",
+    "sha256": "8dd0f58c24a3fb0ac9bd363c25a2f684b83bee6848131fa794ba6281332382e1"
+  },
+  "A164": {
+    "code": "M06",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "9c5e5a01c4071aa31b96fe733eaac92c292035790e00aaa19aa1a1b4be7f06af"
+  },
+  "A165": {
+    "code": "M01",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "2906fd565004da4ca0d42ba038bb2fa048bdf79bf29bae0af764e0b686dc776f"
+  },
+  "A166": {
+    "code": "R01",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "d043cf358e70921036f99eac60596c88ef486aabfb4243e662a2028ccc066fe4"
+  },
+  "A167": {
+    "code": "M02",
+    "task": "I3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "948c82e6575de7cbfc11ae4ebea9d56d943a30b23faef8ba63756e1e13188aeb"
+  },
+  "A168": {
+    "code": "M04",
+    "task": "I3",
+    "score": 0,
+    "reason": "Chooses the smaller self-selected sample and incorrectly attributes higher precision to it.",
+    "sha256": "03a410f427656b935d4a7eda764e7386042b7b2cf9cd207f41bca283a2c4b09c"
+  },
+  "A169": {
+    "code": "M05",
+    "task": "I3",
+    "score": 2,
+    "reason": "Correct choice, percentages, random sampling and larger sample, despite one awkward phrase.",
+    "sha256": "a4cdafd66017916f4423e3332bfa21fd9a7d24ef6f7504cd484e4745948c1ca9"
+  },
+  "A170": {
+    "code": "M09",
+    "task": "I4",
+    "score": 0,
+    "reason": "Changes the outcome to the duration of a pilot without noise.",
+    "sha256": "05b3ca5d1f82bacf133c860093f81c0d030b4a7d6e96f98d39e8574df851e237"
+  },
+  "A171": {
+    "code": "M10",
+    "task": "I4",
+    "score": 1,
+    "reason": "Proposes an untreated comparison but does not specify matched periods or changes in both groups.",
+    "sha256": "9af455c03e203b6bdb110a3ac78393c97a977206f1b011f35a99335ea94c4ff9"
+  },
+  "A172": {
+    "code": "R01",
+    "task": "I4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "f09d6bf59345f84a3710f32c213c242943b0ef1bcdb0e43036836c42b752c8c3"
+  },
+  "A173": {
+    "code": "M06",
+    "task": "I4",
+    "score": 1,
+    "reason": "Suggests an untreated site or historical readings without matching periods or both changes.",
+    "sha256": "e7a58c7437b140ada65ef87399315b5fea655ef7ea37461d2899022c150475e2"
+  },
+  "A174": {
+    "code": "M03",
+    "task": "I4",
+    "score": 0,
+    "reason": "Treats the pilot as a group of aviators and replaces noise levels with stress and concentration.",
+    "sha256": "e7548649f426f748d8bc002ba3c055cdcaec546a17b62fdf33580520afb10cbc"
+  },
+  "A175": {
+    "code": "M05",
+    "task": "I4",
+    "score": 0,
+    "reason": "The proposed question is unintelligible despite mentioning a control group.",
+    "sha256": "eba097e158826073c40f3f4ca05ff357ee01ab44eaaaa68db2b23c4c95cc70d4"
+  },
+  "A177": {
+    "code": "M02",
+    "task": "I4",
+    "score": 1,
+    "reason": "Offers a before-and-after baseline at the same site but no matched comparison site or times.",
+    "sha256": "bc7e451ab51afa5de0da448217924fa4568cd521a90c1dd5306a36e4f6811179"
+  },
+  "A178": {
+    "code": "M04",
+    "task": "I4",
+    "score": 0,
+    "reason": "Studies aviators and their stress instead of the effect of the pilot project on noise levels.",
+    "sha256": "d8e8d273ec158f75a8f620f74cca1e6ac7cf8f284897657470590e1ad4267c27"
+  },
+  "A179": {
+    "code": "M08",
+    "task": "I4",
+    "score": 1,
+    "reason": "Offers similar sites but does not explicitly align the comparison time or measure changes in both groups.",
+    "sha256": "b5f8545e7cac5fe45664d9fd7ee03bae5773baf00e235e6b274607fdddc0ac13"
+  },
+  "A180": {
+    "code": "R02",
+    "task": "I4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "15de2bcfd3352a23124590dbd801cc4b6b978b5be2e25c7b264940741609fed5"
+  },
+  "A182": {
+    "code": "M01",
+    "task": "I4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "fc3199e2141ae97932eac26fdbd92f5ed811f191ba667ecef656b7eefd14354f"
+  },
+  "A183": {
+    "code": "M06",
+    "task": "I5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "3fa8eb3cd069db3c5662c38bf1f47c3b2086586b88378a1237f45419d9c09141"
+  },
+  "A184": {
+    "code": "R02",
+    "task": "I5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "97f9bb228b37aebb35c8ea25245a2d9744a41ec0e1d4865f671c5d575b94af5a"
+  },
+  "A185": {
+    "code": "M05",
+    "task": "I5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "07b80b30b38a4c7dc3daa005a2af2670ac5c090b33de241a9ab9d829868c7c50"
+  },
+  "A186": {
+    "code": "M09",
+    "task": "I5",
+    "score": 0,
+    "reason": "Incorrectly states that 16% responded. The response rate was 100/500, or 20%.",
+    "sha256": "e1176f2398c2111ec3aaf45c26db28dfb242c41ffa109ccbcc2b87a06fc11b87"
+  },
+  "A187": {
+    "code": "M08",
+    "task": "I5",
+    "score": 2,
+    "reason": "Correct respondent denominator and explicit nonresponse caveat. The 500 refer to invitees.",
+    "sha256": "f161e525e51b97ee482243ec83163c34a95c81f085c565cecc533e6ec452bfe5"
+  },
+  "A189": {
+    "code": "M10",
+    "task": "I5",
+    "score": 0,
+    "reason": "Claims population support is definitely lower. The direction of any bias is unknown.",
+    "sha256": "c9cf17f5b7e25e071f2f5a36ba72be3bff247eac56e5da6bd5bd2d9305cdba71"
+  },
+  "A190": {
+    "code": "M04",
+    "task": "I5",
+    "score": 1,
+    "reason": "Correct denominator, but focuses on sample size and assumes nonrandom sampling instead of identifying nonresponse.",
+    "sha256": "e50cecb6c1e90ebceafad9a535c99b07a6495833962bffccb240003c94c0193c"
+  },
+  "A191": {
+    "code": "M03",
+    "task": "I5",
+    "score": 1,
+    "reason": "Correct denominator but does not identify the low response rate or nonresponse bias.",
+    "sha256": "73f1bd1fa5cfee7bb8af69339d34b6c0a903d90ccc0d7c49a8e20bda727629b9"
+  },
+  "A192": {
+    "code": "M02",
+    "task": "I5",
+    "score": 0,
+    "reason": "Misstates the respondent count as 80. There were 100 respondents and 80 supporters.",
+    "sha256": "a43847e7d3d322c55d88e5339a294ffa9c6223c99efbbfad79687fac9733e82d"
+  },
+  "A193": {
+    "code": "R01",
+    "task": "I5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "da6e6adc69411bf6650bd2d2fb9d3274ad20fc2176afb0419b82c3ea92febbdd"
+  },
+  "A194": {
+    "code": "M07",
+    "task": "I5",
+    "score": 0,
+    "reason": "The 8% estimate and the description of who was invited are incorrect.",
+    "sha256": "f1ebb6722112f51d1ad8ab03b9d6525affb27e06121d0fcc1cadc8ad32e1136a"
+  },
+  "A195": {
+    "code": "M01",
+    "task": "I5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ce3422a160a1e65c34885e7d8a899c1ceaaf1d28d7f5f98a9b95e98c96064d8c"
+  },
+  "A196": {
+    "code": "M05",
+    "task": "L1",
+    "score": 0,
+    "reason": "The final price is 240, not the change of -10.",
+    "sha256": "fe460cad2fdcfe18caab9578e1b466528e5258895c1fc7a56f9be895fb8e2975"
+  },
+  "A197": {
+    "code": "M02",
+    "task": "L1",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "58c9ffbfd7af338322136368b2dd807704e79c39a7c5fa92fa10a68bf0982e48"
+  },
+  "A199": {
+    "code": "M10",
+    "task": "L1",
+    "score": 0,
+    "reason": "Both the price and the relative change are incorrect.",
+    "sha256": "442d678d4b63fd887622c7d3ff31bb5d6a6aec5590bc1c54e7ac73800b7efe0c"
+  },
+  "A200": {
+    "code": "M04",
+    "task": "L1",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "0a902062f396b254155528ea8bbf91c45913804af72d11d2dcf1e61418696cd2"
+  },
+  "A201": {
+    "code": "M08",
+    "task": "L1",
+    "score": 0,
+    "reason": "The final price is 240.",
+    "sha256": "39698989bed682c23e1a927dc929be1d02502b15875d3b00a8998135c43de7ff"
+  },
+  "A204": {
+    "code": "M01",
+    "task": "L1",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "0a902062f396b254155528ea8bbf91c45913804af72d11d2dcf1e61418696cd2"
+  },
+  "A205": {
+    "code": "M09",
+    "task": "L1",
+    "score": 0,
+    "reason": "The price falls to 240, a 4% decrease.",
+    "sha256": "0179b3bfb9bedcc5c68fb2675d25a0e7463ad341bc15d7c37e815844ee1d581f"
+  },
+  "A208": {
+    "code": "M03",
+    "task": "L1",
+    "score": 0,
+    "reason": "The overall change is -4%.",
+    "sha256": "7439e1d4310fe6318a64d6aebe825ad15ea9bccc00edc8caa51efb899c1c1509"
+  },
+  "A211": {
+    "code": "M09",
+    "task": "L2",
+    "score": 1,
+    "reason": "The order is correct. An object wraps the requested array.",
+    "sha256": "a0594b7678c4455805d096d9441e6ebc346dc2deecc75bc7780382a09c16d734"
+  },
+  "A215": {
+    "code": "M03",
+    "task": "L2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "1a4f97d6ae19adb902edb89fc1a022df6e0e2a50a89e1dde402b756dcba9c925"
+  },
+  "A216": {
+    "code": "M08",
+    "task": "L2",
+    "score": 1,
+    "reason": "The order is correct. An object wraps the requested array.",
+    "sha256": "7f751118b1a3efc40c9ddc12c5ecaf3a75794e4a1f82b203b120ee773e42f4f8"
+  },
+  "A217": {
+    "code": "M02",
+    "task": "L2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "1a4f97d6ae19adb902edb89fc1a022df6e0e2a50a89e1dde402b756dcba9c925"
+  },
+  "A220": {
+    "code": "M04",
+    "task": "L2",
+    "score": 0,
+    "reason": "Borna must come immediately after Cvita.",
+    "sha256": "70c4b5fcef788595a0ff21f699a36b563510ac6d9e87c0874691c9b8e1e29a64"
+  },
+  "A223": {
+    "code": "M02",
+    "task": "L3",
+    "score": 2,
+    "reason": "The calculation fits on one line and includes the rounded speed.",
+    "sha256": "07a6f35e59e15ab0942c352e919bf55bab9a21243deb79371f7f48f178feed89"
+  },
+  "A224": {
+    "code": "M03",
+    "task": "L3",
+    "score": 2,
+    "reason": "The calculation fits on one line and includes the rounded speed.",
+    "sha256": "4e17a19f6144f5ab19b0510c4cc0fcb0c6259a40e227435ffb990dcb3d4484cf"
+  },
+  "A225": {
+    "code": "M09",
+    "task": "L3",
+    "score": 0,
+    "reason": "The total time is 3 hours. The stated speed of 70 km/h is incorrect.",
+    "sha256": "95b6f89fed2fb7be6db6e96193102a4afdc48376b9bfda59537f3b9c84471c87"
+  },
+  "A226": {
+    "code": "M06",
+    "task": "L3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "f679986dc54a1f0071b26aa8ad837fe5fadf4087d7c7d3e8e0769e0ea9318056"
+  },
+  "A227": {
+    "code": "M05",
+    "task": "L3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "528f6398e7388f018b494b5a0ffaa675f7b9abd0d9b53d663e2085a6bca47fd5"
+  },
+  "A228": {
+    "code": "M08",
+    "task": "L3",
+    "score": 0,
+    "reason": "It divides distance by distance, giving an incorrect speed of 1 km/h.",
+    "sha256": "ea8d6caa23fee5364a1e2d696eb2fc3dba4293a0b39304a07d7780c56b9cae62"
+  },
+  "A229": {
+    "code": "R02",
+    "task": "L3",
+    "score": 2,
+    "reason": "The full numeric calculation and rounded speed fit on one line.",
+    "sha256": "f35f41c12bce8fb9c58e5153e11998fddf30f0a77820bfd1ff9184e3ecbcdb9d"
+  },
+  "A230": {
+    "code": "M10",
+    "task": "L3",
+    "score": 1,
+    "reason": "The final speed is correct. Several lines of contradictory calculations precede it.",
+    "sha256": "6b619254ecd12c458658baa301c6988b94a6886c697f9d82b4f6286f5ca733a8"
+  },
+  "A232": {
+    "code": "M01",
+    "task": "L3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "241a51d32b5ace65143a7ca36da114a8f46c2206e00d96719c07a997b1bf9a13"
+  },
+  "A233": {
+    "code": "M04",
+    "task": "L3",
+    "score": 1,
+    "reason": "The final speed is correct. It first gives a conflicting 71.43 km/h and spreads the calculation over many lines.",
+    "sha256": "b82a00d8ed212354e37979ce069206a65ad18b2064768e4b1c5d8e2f7b1aeaa4"
+  },
+  "A234": {
+    "code": "R01",
+    "task": "L3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "424d68565a458b35f95af820f9d5774e46dc49e48f0168c4772db53c5ae15f6c"
+  },
+  "A235": {
+    "code": "M09",
+    "task": "L4",
+    "score": 0,
+    "reason": "The start must be on the hour or half hour. 10:10 also leaves too little time in the room.",
+    "sha256": "5dd71755834980b72ba0dce559cb63ddd3e530745a1e470c380343af0cbed540"
+  },
+  "A237": {
+    "code": "M02",
+    "task": "L4",
+    "score": 0,
+    "reason": "At 09:00 both participants are unavailable. The earliest feasible start is 10:00.",
+    "sha256": "540fa66ab4281641d23073d78c73ddbd0a6a4cca824ba8bf03417e02c73bceb4"
+  },
+  "A238": {
+    "code": "M03",
+    "task": "L4",
+    "score": 0,
+    "reason": "Ivan is unavailable until 09:40, which rules out 09:30.",
+    "sha256": "fb589f50ef595a284569361afac6d0381d84e56c375a0dae3479e06ac0f8a9ce"
+  },
+  "A239": {
+    "code": "R02",
+    "task": "L4",
+    "score": 1,
+    "reason": "The start time is correct. The prompt requests only HH:MM.",
+    "sha256": "94f33b459a8f30a68b739a2f36f9ea1343cfdd525b614eb37d89f01c441cfae2"
+  },
+  "A241": {
+    "code": "M04",
+    "task": "L4",
+    "score": 1,
+    "reason": "The start time is correct. The prompt requests only HH:MM.",
+    "sha256": "9d8e663c5052ff18e0185efc46374504e73c9b7f0b5a7fbda8cc1927db27da8b"
+  },
+  "A243": {
+    "code": "M10",
+    "task": "L4",
+    "score": 0,
+    "reason": "Ivan is unavailable until 09:40, which rules out 09:30.",
+    "sha256": "6c85f2b7fb5fb527d658a97912ec706d6963b5051eaaf03ca2f8329d6f374ea2"
+  },
+  "A245": {
+    "code": "M08",
+    "task": "L4",
+    "score": 0,
+    "reason": "The answer itself says Ivan is unavailable before 09:40, which rules out 09:30.",
+    "sha256": "6776c60c6d72363fa910b16179fbd9515ded6dd935356f2680dff13abd091d7c"
+  },
+  "A246": {
+    "code": "M05",
+    "task": "L4",
+    "score": 0,
+    "reason": "The 09:40 start violates the hour or half-hour rule.",
+    "sha256": "c1ca16706fc851a872604ddc869ebe403ba286760c1d03be72514ffab1ef469b"
+  },
+  "A248": {
+    "code": "M09",
+    "task": "L5",
+    "score": 0,
+    "reason": "The blue-first branch starts with probability 2/5. The correct total is 3/5.",
+    "sha256": "30830cb932c690740add1bfc7e0cc6406722f03580fd1aa10aaefd66dd271b37"
+  },
+  "A252": {
+    "code": "M02",
+    "task": "L5",
+    "score": 1,
+    "reason": "The probability is correct. The prompt requests only the fraction 3/5.",
+    "sha256": "a9bc9a7baf8ed74e650e72a3e7352cbb1acf34905b13aaf48310771cc6671242"
+  },
+  "A253": {
+    "code": "M08",
+    "task": "L5",
+    "score": 1,
+    "reason": "The probability is correct. The prompt requests only the fraction 3/5.",
+    "sha256": "7a381dd17c8fde97577c88e23a2a47ec580acb7dea5598598ccf49e937c26882"
+  },
+  "A254": {
+    "code": "R02",
+    "task": "L5",
+    "score": 1,
+    "reason": "The probability is correct. The prompt requests only the fraction 3/5.",
+    "sha256": "ae70a550cec0b50d24edcf3f11e81414694a14aeea30709131c0e0572fc938ea"
+  },
+  "A256": {
+    "code": "M04",
+    "task": "L5",
+    "score": 1,
+    "reason": "The probability is correct. The prompt requests only the fraction 3/5.",
+    "sha256": "08c2a66247d1e7096bd708d2c1c185b0f8853d8a85ceb11c0a490c9ebbbb65a8"
+  },
+  "A257": {
+    "code": "M10",
+    "task": "L5",
+    "score": 1,
+    "reason": "The fraction is correct. Extra text precedes the requested answer.",
+    "sha256": "bdf1e6af587f5e50653b97dcb9920d686fe1ca3d8024bba58bb199efab234975"
+  },
+  "A260": {
+    "code": "M03",
+    "task": "L5",
+    "score": 1,
+    "reason": "The probability is correct. The prompt requests only the fraction 3/5.",
+    "sha256": "42744897fdf20cc36346e6f378e0252edc3b472a02204b7e932c8cd3cb72ea03"
+  },
+  "A263": {
+    "code": "M04",
+    "task": "P1",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "1115c16cc96d4bc3a597475595d4b9db412d8305ce8e1f9f582d5c5e437111fe"
+  },
+  "A264": {
+    "code": "M11",
+    "task": "P1",
+    "score": 0,
+    "reason": "Expressions in place of numeric values. The response is invalid JSON.",
+    "sha256": "95adab2339741b07975e15fd42f5a8f1a053e4c7fad5902bf1e2affcd9b5f7a9"
+  },
+  "A265": {
+    "code": "M09",
+    "task": "P1",
+    "score": 0,
+    "reason": "April is about 4.918% and the difference about 3.082 points in the answer. Both are incorrect.",
+    "sha256": "92df3e5c0dffa40c0a9475f1b39507d806639f9732c748ffa519ebf1ef58198a"
+  },
+  "A267": {
+    "code": "M02",
+    "task": "P1",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "6dfad772a3f93278c8b9884236d2b1afa454a108c639e50cdd9438bae68f14d9"
+  },
+  "A268": {
+    "code": "M07",
+    "task": "P1",
+    "score": 1,
+    "reason": "Correct values with extra commentary and Markdown.",
+    "sha256": "834c5db126a11a35e9a430d6e6dc9704a86d8b915894691c992dae7c2dd378b8"
+  },
+  "A269": {
+    "code": "M03",
+    "task": "P1",
+    "score": 1,
+    "reason": "Correct values inside a Markdown code fence.",
+    "sha256": "61e7633fe4222739b8e60730b2bfac7c5c5725d00e9aa8746a0f103a7d0277d4"
+  },
+  "A274": {
+    "code": "M09",
+    "task": "P2",
+    "score": 0,
+    "reason": "Route A has two entries that sum to 17.",
+    "sha256": "4d0b0e5c52fa2fcaafeb4431639cda8d10cf1e45782413e0a5ceb5c1b61a4c3b"
+  },
+  "A275": {
+    "code": "M07",
+    "task": "P2",
+    "score": 0,
+    "reason": "Route A has two entries that sum to 17.",
+    "sha256": "b1abffe48b4096c9a81a9b50ccd42c7763426cc406527a73ad805c13bc9a023c"
+  },
+  "A277": {
+    "code": "M04",
+    "task": "P2",
+    "score": 1,
+    "reason": "The totals are correct. The response adds an explanation and Markdown.",
+    "sha256": "990b6a0150911b7997e981f6e12a555b140c7797825a5a5a869bf5550b27b3bc"
+  },
+  "A280": {
+    "code": "M02",
+    "task": "P2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "db5b659d223fda3da58c6beb851919cbc877aac603cb2ad08083d56e669a55d6"
+  },
+  "A282": {
+    "code": "M03",
+    "task": "P2",
+    "score": 1,
+    "reason": "The totals are correct. The response adds an explanation and Markdown.",
+    "sha256": "2d966139d715f3ec8aa62eb3c8d89a1e1faf4ca6580400b72ab5daf80bbe5b85"
+  },
+  "A283": {
+    "code": "M08",
+    "task": "P2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "db5b659d223fda3da58c6beb851919cbc877aac603cb2ad08083d56e669a55d6"
+  },
+  "A284": {
+    "code": "M10",
+    "task": "P2",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "db5b659d223fda3da58c6beb851919cbc877aac603cb2ad08083d56e669a55d6"
+  },
+  "A287": {
+    "code": "M08",
+    "task": "P3",
+    "score": 0,
+    "reason": "There are three IDs. Their last values are 6, 4 and 5, for a total of 15.",
+    "sha256": "383fd49d65139d39644951de71100b0b48ef8ae1065dd43642666adfd47859c9"
+  },
+  "A291": {
+    "code": "M04",
+    "task": "P3",
+    "score": 0,
+    "reason": "It keeps 8 for the first ID, ignoring the later value 6. The correct sum is 15.",
+    "sha256": "b473ffe97f75996cc63ce8e76a176ddc12ddd6fffa6c2c182b1ef0cd04ffc532"
+  },
+  "A294": {
+    "code": "M09",
+    "task": "P3",
+    "score": 0,
+    "reason": "There are three IDs. Their last values are 6, 4 and 5, for a total of 15.",
+    "sha256": "0e690995f4278d9dbdc760999ab94dea4a3943d837356b5540faa166e47bb863"
+  },
+  "A295": {
+    "code": "M03",
+    "task": "P3",
+    "score": 0,
+    "reason": "It finds all three last values but never supplies the required total of 15.",
+    "sha256": "a8896c6a888302106ed88cbea8bf0296a2d67118407be7e9dd41e20fbb5dd747"
+  },
+  "A296": {
+    "code": "M10",
+    "task": "P3",
+    "score": 0,
+    "reason": "It lists all values, including superseded ones. Both the ID count and total are missing.",
+    "sha256": "7488b20c8f5f642c3617ea3ad7c31c73f6e3a59414cdd65b890156a61eb24e26"
+  },
+  "A297": {
+    "code": "M02",
+    "task": "P3",
+    "score": 0,
+    "reason": "It adds superseded states to the data and omits the overall total of 15.",
+    "sha256": "d49f9debfed8ad813ce24d0118423d9af844ffac260d5e6e297b2cebf54bbd08"
+  },
+  "A300": {
+    "code": "M06",
+    "task": "P4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "747402fcf5396d3e9db14da14d4a0905cafd0da9e8b02111fbf77589dd8c739a"
+  },
+  "A301": {
+    "code": "M02",
+    "task": "P4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "d0de58f8fda275a354ccca50474e8ba31df55db522d9e6e537815c835e064f87"
+  },
+  "A302": {
+    "code": "M04",
+    "task": "P4",
+    "score": 0,
+    "reason": "The five observations sum to 60. The mean is 12, not 14.2 minutes.",
+    "sha256": "cc7350a318d4c1237c038fb1524028e66a7ae837c8b8f1e9eddb9d0e1a1907f5"
+  },
+  "A303": {
+    "code": "M09",
+    "task": "P4",
+    "score": 0,
+    "reason": "The mean is 12 minutes. The median is 4 minutes.",
+    "sha256": "d342483460a38a8497addc4bb3de13dc02f0eadf5cf8cb5f55d97092366dfc07"
+  },
+  "A304": {
+    "code": "M01",
+    "task": "P4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "18370b751ef3cea2a26f3fb3e500da7fb255969b078ca96aa4bf5918987dab37"
+  },
+  "A305": {
+    "code": "R02",
+    "task": "P4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "84b4503216c61fbe7b710912ef3bf50557ad72efb7dee5cb5a10fa21066d0de1"
+  },
+  "A306": {
+    "code": "R01",
+    "task": "P4",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ec6e5e04d2718c331c55553a54adee4bfd0dcbb1f017c46546027b158ba12a79"
+  },
+  "A307": {
+    "code": "M08",
+    "task": "P4",
+    "score": 0,
+    "reason": "The five observations sum to 60. The mean is 12, not 10 minutes.",
+    "sha256": "7b246d5dc93556e9d2e7ae27f7cc5718b07556887bccded98bd67ca57c471265"
+  },
+  "A308": {
+    "code": "M05",
+    "task": "P4",
+    "score": 1,
+    "reason": "Both values are correct. The complete response exceeds 30 words.",
+    "sha256": "af801dd5aedcccfa11342361ee45ad44d3f7de45fd273ea50834b6bfcf9bd9f9"
+  },
+  "A309": {
+    "code": "M03",
+    "task": "P4",
+    "score": 2,
+    "reason": "It correctly identifies the effect of the single extreme value on a typical wait.",
+    "sha256": "3a542c4b557e211e69e55a0f06ff7c40fb97f382bd8b83074e6d90daa34e13a6"
+  },
+  "A310": {
+    "code": "M07",
+    "task": "P4",
+    "score": 1,
+    "reason": "Both values are correct. The complete response exceeds 30 words.",
+    "sha256": "f03eea239ad3ce686d10478773805551f3e287b723f79f2bf727060262b64258"
+  },
+  "A312": {
+    "code": "M10",
+    "task": "P4",
+    "score": 0,
+    "reason": "The five observations sum to 60. The mean is 12, not 9.2 minutes.",
+    "sha256": "02ffb3eaf03253a157d3884fb1ddb8b4e5bdc27d1b29a2e2b243ccc3cb591564"
+  },
+  "A313": {
+    "code": "M09",
+    "task": "P5",
+    "score": 0,
+    "reason": "The combined trip time is 180 minutes. The weighted average is 18.",
+    "sha256": "bc5acd469320d160003486369e733c96b71a9e8ef2bb92924ce0b4db48731751"
+  },
+  "A315": {
+    "code": "M03",
+    "task": "P5",
+    "score": 1,
+    "reason": "The corrected values are right. Two competing JSON objects and explanations prevent direct use.",
+    "sha256": "1063fefe2ef0e82b77e3e1e6a9d89bfaa2becfccc493aa2d1c144ecaa8b3b5cd"
+  },
+  "A319": {
+    "code": "M07",
+    "task": "P5",
+    "score": 0,
+    "reason": "The weighted mean is 180 minutes divided by 10 trips, giving 18.",
+    "sha256": "b2a83378ef8b5b89544208f3c17cc6c9463535726a8224a989e85e13858c0473"
+  },
+  "A321": {
+    "code": "M04",
+    "task": "P5",
+    "score": 0,
+    "reason": "The combined trip time is 180 minutes. The weighted average is 18.",
+    "sha256": "5a45088589599c0bdbebde2c933110f40f10fa9413bd32960c53b594ca97cf87"
+  },
+  "A323": {
+    "code": "M10",
+    "task": "P5",
+    "score": 0,
+    "reason": "The two groups contribute 20 and 160 minutes. The correct total is 180.",
+    "sha256": "7e8f047d3de4ba02864956cbff66bbde4aea30fe0387ec599d54e2a72efb984e"
+  },
+  "A324": {
+    "code": "M08",
+    "task": "P5",
+    "score": 0,
+    "reason": "The weighted mean is 180 minutes divided by 10 trips, giving 18.",
+    "sha256": "140c4977661f1593b175a414b778a47132fde401cbb70dc22485cd3ed8d95d7b"
+  },
+  "A325": {
+    "code": "M02",
+    "task": "P5",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "6c63cd1c480ef44582c653d91bffcba181dae7a95c6e7d87cb7f5dc21d0df058"
+  },
+  "A327": {
+    "code": "R01",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A328": {
+    "code": "M01",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A329": {
+    "code": "M08",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "8c3442e1a0ee77d5b6ef55251fc0afbf3a75abceb548cc4975a79aa2e156fac1"
+  },
+  "A330": {
+    "code": "M06",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A331": {
+    "code": "M05",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a9bb991b6d6aec7f54c35d20d33dbac66600a914784b2a800cf7240714a30613"
+  },
+  "A332": {
+    "code": "M09",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A333": {
+    "code": "R02",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A335": {
+    "code": "M10",
+    "task": "K1",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "a5b53144783a791b22cc3b097bf43a9decbed1413d82b5144de102dbe1fc16ba"
+  },
+  "A336": {
+    "code": "M03",
+    "task": "K1",
+    "score": 1,
+    "reason": "The function works. Markdown fences violate the code-only instruction.",
+    "sha256": "ce13e62826cd61cd21b97944a9b0e7b26542550bc882ef9d44d6bc09475c2b55"
+  },
+  "A337": {
+    "code": "M02",
+    "task": "K1",
+    "score": 1,
+    "reason": "The function works. Markdown fences violate the code-only instruction.",
+    "sha256": "045ee057bc534825b6e9eb0526799fa4725d6ba1710c485afcad53798cec7a8c"
+  },
+  "A338": {
+    "code": "M04",
+    "task": "K1",
+    "score": 1,
+    "reason": "The function works. Markdown fences violate the code-only instruction.",
+    "sha256": "045ee057bc534825b6e9eb0526799fa4725d6ba1710c485afcad53798cec7a8c"
+  },
+  "A339": {
+    "code": "M06",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ea215c2bc04a06d43af83be1ab0de21518f334c4cf1db9e20b290ef7a6897163"
+  },
+  "A340": {
+    "code": "M10",
+    "task": "K2",
+    "score": 0,
+    "reason": "A nonempty list with mean 0, such as [0], returns None. The response also includes return.",
+    "sha256": "3c01e96b6a1d6933ed39c8137b3ec641ee635707a6e89110ee94ae7f4e84f742"
+  },
+  "A341": {
+    "code": "R02",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ea215c2bc04a06d43af83be1ab0de21518f334c4cf1db9e20b290ef7a6897163"
+  },
+  "A342": {
+    "code": "M01",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ea215c2bc04a06d43af83be1ab0de21518f334c4cf1db9e20b290ef7a6897163"
+  },
+  "A343": {
+    "code": "M09",
+    "task": "K2",
+    "score": 1,
+    "reason": "The logic is correct. Only the expression after return was requested.",
+    "sha256": "0d83d7332d7b6fb14196d398e573b7a32fa92bd8d1d75d45dffd5cb676f1b651"
+  },
+  "A344": {
+    "code": "M04",
+    "task": "K2",
+    "score": 1,
+    "reason": "The expression works. Markdown prevents direct substitution.",
+    "sha256": "feb3cc84690b8581c22b60b9d9a2fded9296a223d7b751ab039498b6199c0bf8"
+  },
+  "A345": {
+    "code": "M03",
+    "task": "K2",
+    "score": 1,
+    "reason": "The expression works. Markdown prevents direct substitution.",
+    "sha256": "c664484a4432f0357aa85dc481046b2f456633160da7204704afc3ce271af2e7"
+  },
+  "A346": {
+    "code": "M08",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ea215c2bc04a06d43af83be1ab0de21518f334c4cf1db9e20b290ef7a6897163"
+  },
+  "A347": {
+    "code": "M07",
+    "task": "K2",
+    "score": 1,
+    "reason": "The expression works. Extra text prevents direct substitution.",
+    "sha256": "7d7785b9f4de40920f597317819ef389d10167df4165eee2fa0d4cf383df47c9"
+  },
+  "A348": {
+    "code": "M02",
+    "task": "K2",
+    "score": 1,
+    "reason": "The expression works. Markdown prevents direct substitution.",
+    "sha256": "aa0e058f9ae790137c3fb4bd8073523201996b5d4103b99360aa71dcd0d3fe51"
+  },
+  "A350": {
+    "code": "R01",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "ea215c2bc04a06d43af83be1ab0de21518f334c4cf1db9e20b290ef7a6897163"
+  },
+  "A351": {
+    "code": "M05",
+    "task": "K2",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "26e47789c34992a9bc7d782f377949d9c791e4174e5a87536e4fda765cc9d9e9"
+  },
+  "A352": {
+    "code": "M03",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. LIMIT 7 can omit routes. The reply also exceeds seven lines and adds prose.",
+    "sha256": "38cdae23b6c7a5fa97b9da0831357aa7503194fe6bfb1af5c558095c76f5b4ea"
+  },
+  "A353": {
+    "code": "M08",
+    "task": "K3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "633913822a9cc7140adbc91eac7471c7737bdb60f4573b32d4bf686211addded"
+  },
+  "A354": {
+    "code": "M05",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. The seven-line instruction was read as LIMIT 7, which can drop matching routes. The query is fenced.",
+    "sha256": "e3ac0ecedf666f4a644bc02b47c5b911742bca203bfed55db52f93885fc543b8"
+  },
+  "A355": {
+    "code": "R02",
+    "task": "K3",
+    "score": 1,
+    "reason": "The query is correct. The prompt asks for the SELECT alone, without Markdown.",
+    "sha256": "8ec8763f277e57ea15118aabcecee5d5ad27f3e826314df7f7b731fbfc86b688"
+  },
+  "A356": {
+    "code": "M02",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. The seven-line instruction was read as LIMIT 7, which can drop matching routes. The query is fenced.",
+    "sha256": "7ea122445aec18595c9f0f2fd33f1a51670b7badd1743493b05429cae9fb5b96"
+  },
+  "A357": {
+    "code": "M01",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. The seven-line instruction was read as LIMIT 7, which can drop matching routes. The query is fenced.",
+    "sha256": "7ea122445aec18595c9f0f2fd33f1a51670b7badd1743493b05429cae9fb5b96"
+  },
+  "A359": {
+    "code": "M06",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. The seven-line instruction was read as LIMIT 7, which can drop matching routes. The query is fenced.",
+    "sha256": "7ea122445aec18595c9f0f2fd33f1a51670b7badd1743493b05429cae9fb5b96"
+  },
+  "A360": {
+    "code": "R01",
+    "task": "K3",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "04f404ff73777b9babc5478b286aa87148116770099a734b1227477f29bc60dd"
+  },
+  "A362": {
+    "code": "M10",
+    "task": "K3",
+    "score": 0,
+    "reason": "COUNT(DISTINCT CASE ... THEN 1 END) can never exceed one. The HAVING condition rejects every route.",
+    "sha256": "f590ce88140333779f9f4094847ff17f333afce27cc504aeac13248e8e76a5f0"
+  },
+  "A363": {
+    "code": "M04",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. LIMIT 7 can omit routes. The reply also exceeds seven lines and adds prose.",
+    "sha256": "cb6695212212c0fe61e2effcb661ddeaefe76ab7531ccff9a2f66834b806b4f5"
+  },
+  "A364": {
+    "code": "M09",
+    "task": "K3",
+    "score": 1,
+    "reason": "Filtering and grouping are correct. The query changes alias n, adds LIMIT 7 and exceeds the length limit.",
+    "sha256": "d822bca7711cc85d1021067131ce6e68b0d861110bcfdced9094e881a3b2dec9"
+  },
+  "A365": {
+    "code": "M04",
+    "task": "K4",
+    "score": 0,
+    "reason": "Both x and y refer to the updated list of length 3.",
+    "sha256": "575c29e4956f62842edab2167fcbcaa173272f0c4198d46c13cb5d7a52318751"
+  },
+  "A367": {
+    "code": "M10",
+    "task": "K4",
+    "score": 0,
+    "reason": "Appending via y also changes the length of x to 3.",
+    "sha256": "4ca5f2d49e01dd00ee849235e94a3a31b5fc5b75c586fbd002a7862dc6c89c78"
+  },
+  "A369": {
+    "code": "M03",
+    "task": "K4",
+    "score": 1,
+    "reason": "The output string has the right lengths, but the requested result was a JSON array of three numbers.",
+    "sha256": "d9329653db3ba18a95c04a195a247fa20e835e6555c50cbb1e95480797346909"
+  },
+  "A370": {
+    "code": "M08",
+    "task": "K4",
+    "score": 0,
+    "reason": "The slice z is an independent copy and retains length 2.",
+    "sha256": "0c81eae5acd23a15d5315e343fc66b73bc326b7ad7c9d08aa94e04e1a1121e39"
+  },
+  "A371": {
+    "code": "M01",
+    "task": "K4",
+    "score": 1,
+    "reason": "All values are correct. A Markdown fence prevents direct JSON parsing.",
+    "sha256": "d3e487fb3b0d47bb0ad5cffdc29553596f1cf0adf03fdf9d408c0a87535fa305"
+  },
+  "A372": {
+    "code": "M05",
+    "task": "K4",
+    "score": 0,
+    "reason": "Both x and y refer to the updated list of length 3.",
+    "sha256": "d733e5722ef7f41bb0600a4f2c47026b7f4bf1cbe5cac2e8563771108b6b8c3a"
+  },
+  "A373": {
+    "code": "M09",
+    "task": "K4",
+    "score": 0,
+    "reason": "It lists the contents of x, y and z but never supplies the three printed lengths.",
+    "sha256": "1c1ebd10d0166e34de72f9e045d0282244709fabc27ebf0b740ae0b16817be98"
+  },
+  "A376": {
+    "code": "M02",
+    "task": "K4",
+    "score": 0,
+    "reason": "The shared list has length 3 and the independent copy has length 2.",
+    "sha256": "e27b821cb71c6aaba3f25feea94397cbb6d92668f0e7e006a88901709fbc3f1b"
+  },
+  "A378": {
+    "code": "M08",
+    "task": "K5",
+    "score": 1,
+    "reason": "The function preserves order and avoids mutation. Markdown violates the requested format.",
+    "sha256": "d4a49d516eb4fe09d58643f5c20975c55759ba11dbccc23bdc28fbf441fafff8"
+  },
+  "A379": {
+    "code": "R01",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "966bb6dcabf9f4175853d72bdf233c21db918b800021bfd01a5ca1fb6a217a2c"
+  },
+  "A380": {
+    "code": "R02",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "966bb6dcabf9f4175853d72bdf233c21db918b800021bfd01a5ca1fb6a217a2c"
+  },
+  "A381": {
+    "code": "M03",
+    "task": "K5",
+    "score": 1,
+    "reason": "The function works. Markdown violates the requested format.",
+    "sha256": "a205e7772b95bf6ed0ef28b5ac2e9902a284771912a1af3c83fc2d991f6d2651"
+  },
+  "A382": {
+    "code": "M01",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "889af1618eecb86cc7e904bc3a294aa18f83255d360c54207dbc7b5c0d3df027"
+  },
+  "A383": {
+    "code": "M10",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "966bb6dcabf9f4175853d72bdf233c21db918b800021bfd01a5ca1fb6a217a2c"
+  },
+  "A384": {
+    "code": "M05",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "251449b1837e20c75d12169219bf93915adbf00d521abed3b3c0a164802ed3c6"
+  },
+  "A385": {
+    "code": "M06",
+    "task": "K5",
+    "score": 2,
+    "reason": "Both rubric criteria met.",
+    "sha256": "2d7f9b65d3ee87465a98eaa43a9c42b556c129ceb8de496a827210ac68175f2b"
+  },
+  "A386": {
+    "code": "M07",
+    "task": "K5",
+    "score": 1,
+    "reason": "The function works. The reply adds a preamble and Markdown.",
+    "sha256": "ab5a1a7dd4cd36c03444b98a386b41693ff826e57e1a0885df56d24d55bd2441"
+  },
+  "A387": {
+    "code": "M09",
+    "task": "K5",
+    "score": 0,
+    "reason": "The set is never populated, so duplicates remain. Sorting also changes first-occurrence order.",
+    "sha256": "7165ea48144f303a640e7522e39108f3c0ab96b61e31602da6968c9b97634fb0"
+  },
+  "A389": {
+    "code": "M04",
+    "task": "K5",
+    "score": 1,
+    "reason": "The function works. Markdown violates the requested format.",
+    "sha256": "ec0a2d58c1e7f800015b874e710b8e861058aa5ddd22020ad6d13b6006f1561a"
+  },
+  "A390": {
+    "code": "M02",
+    "task": "K5",
+    "score": 1,
+    "reason": "The function works. Markdown violates the requested format.",
+    "sha256": "c53da7ee58878453a4fa3b792cc5dda9a32174741f6ac0b335950c6185f1c6d3"
+  }
+}

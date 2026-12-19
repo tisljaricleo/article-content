@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B054",
+  "task": "I4",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:51:29.510766+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4601,
+  "answer": "**Dodjela:** jedinica je vozač. Njih 120 nasumično se dijeli 60:60, stratificirano prema početnoj stopi kašnjenja i pretežnoj smjeni.\n\n**Okvir:** svima isti kalendar: četiri tjedna početnog mjerenja, tjedan obuke intervencijske skupine, osam tjedana praćenja. Kontrolna skupina obuku dobiva tek nakon toga.\n\n**Ishod:** polazak je zakašnjeli ako je stvarno vrijeme više od pet minuta nakon planiranoga (binarno, po polasku).\n\n**Analiza:** mješovita logistička regresija na polascima iz praćenja, sa slučajnim učinkom vozača i fiksnim učincima skupine, linije, dana, doba dana te vozačeve početne stope kašnjenja.\n\n**Nedolazak:** analiza prema dodijeljenoj skupini (ITT). Sekundarno se učinak stvarne obuke procjenjuje s dodjelom kao instrumentom, bez isključivanja ili premještanja vozača.",
+  "finish": "stop",
+  "inp": 316,
+  "out": 379,
+  "usd": 0.017688
+}

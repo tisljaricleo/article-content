@@ -1,0 +1,19 @@
+{
+  "label": "D010",
+  "code": "R01",
+  "task": "H5",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B019",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "e9ae5e084264dc30a9ea7cda7bafe73182a790260767019e42b45172a17ac063",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:22.693024+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3497,
+  "answer": "Your cancellation qualifies for a €38 refund (€41 paid minus the €3 non-refundable service fee). The operator moved your trip by 95 minutes, so the promotional ticket restriction doesn’t apply. You requested cancellation on Wednesday at 14:50, with 10 minutes left in the 24-hour window after notification.",
+  "finish": "stop",
+  "inp": 149,
+  "out": 68,
+  "usd": 0.003912
+}

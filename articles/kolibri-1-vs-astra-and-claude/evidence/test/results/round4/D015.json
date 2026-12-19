@@ -1,0 +1,19 @@
+{
+  "label": "D015",
+  "code": "R01",
+  "task": "D3",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B029",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "7a18c9b2e8df4c6732571fa06410076607607106a7343f1553d7afed5af70f66",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:33.750867+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1605,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 255,
+  "out": 26,
+  "usd": 0.00308
+}

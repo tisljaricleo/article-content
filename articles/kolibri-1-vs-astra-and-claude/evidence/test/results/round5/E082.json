@@ -1,0 +1,22 @@
+{
+  "label": "E082",
+  "code": "R02",
+  "task": "I4",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "fc9da37d4e2f2b596cd8f83f4598df4f932fc818f41caa0ddd915ea36fa7c30d",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:43.879719+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 7701,
+  "answer": "**Recenzija (prema [A]; [C] isključuje [B])**\n\n- **X:** 18/20 = 90 % → 68/80 = 85 %, promjena −5 p. b.\n- **Y:** 32/80 = 40 % → 7/20 = 35 %, promjena −5 p. b.\n- **Zajedno:** 50/100 = 50 % → 75/100 = 75 %, promjena +25 p. b.\n\n**Rastav:**\n- Nove stope uz stare pondere: 0,2·85 + 0,8·35 = 45 %, pa je učinak stopa −5 p. b.\n- Učinak pondera: 0,6·85 − 0,6·35 = +30 p. b.\n- Zbroj: −5 + 30 = +25 p. b.\n\n**Ocjena:**\n- „Svaka je radionica poboljšana” – netočno: obje su pale.\n- „Dokazano učinkovit” – nedokazano: rast potječe samo od promjene sastava, mjerene su različite osobe, bez kontrolne skupine.\n\n**Status [B]:** nepotpisan, pa se prema [C] ne smije koristiti.",
+  "finish": "stop",
+  "inp": 373,
+  "out": 776,
+  "usd": 0.034024,
+  "completed_utc": "2026-12-14T18:12:51.583394+00:00",
+  "response_sha256": "f57892d34c7e87ed5f5d4236220a188d632cba739a05ca0421219d616410aeb0",
+  "response_id_sha256": "1186cd875cca5635fbfde3fd691ef5d00fd6130cd315c9ab4c122d0a0efb217d",
+  "answer_sha256": "d167cf64c3acc8368e32a9721e2047b7d0e693bb9b39fa2bf792c337246dd61b"
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E002",
+  "code": "M06",
+  "task": "H1",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "e847efe7bd542d5777cedffb181cf6d75a85711bd98340df7a4a4d7ccee3bb4d",
+  "limit": 8192,
+  "utc": "2026-12-14T17:46:03.077805+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 18950,
+  "answer": "Ispravak — jutarnja obavijest o ponovnoj prijavi do petka nije valjana.\n- Povlačimo uputu o novoj prijavi; postojeće prijave čuvaju se, a potvrda primitka nije potvrda upisa.\n- Bez potvrde primitka pošaljite samo šifru prijave na provjera@primjer.test do četvrtka 12. lipnja u 16 sati.\n- Iznimka su predaje na šalteru 10. lipnja nakon 15 sati; ured ih provjerava i bez potvrde, ali šalter točno u 15 sati nije iznimka. Ne traži se nova prijava ni priloge.",
+  "finish": "stop",
+  "inp": 296,
+  "out": 1330,
+  "usd": 0.0007921600000000001,
+  "completed_utc": "2026-12-14T17:46:22.029259+00:00",
+  "response_sha256": "4de6503bf90bc2e1ae000fa000626f5c7a1472111a1bf6fc69ecf450f942a587",
+  "response_id_sha256": "e90e71b1bad469b15574fcaf5d583a030ab4c1be54259c2dd3df6d5fa19777c1",
+  "answer_sha256": "c8269b2a6030636f11af93afcff4fe594a4d4ddfd4c5b364e1be7f8732407f4f"
+}

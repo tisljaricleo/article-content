@@ -1,0 +1,19 @@
+{
+  "label": "D005",
+  "code": "R01",
+  "task": "H3",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B009",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "71a8a380f10e388a2fd634175e2a5ec4492d57b7173fd94495b4b25922904cda",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:05.468319+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2563,
+  "answer": "Kraće vrijeme čekanja bilo je poželjnije. Prilagođena razlika aritmetičkih sredina (nova metoda minus standardna metoda) iznosila je −0,8 minuta (95 %-tni interval pouzdanosti od −2,1 do +0,5 minuta). Gornja granica intervala bila je niža od unaprijed određene granice neinferiornosti od jedne minute. Taj nalaz podupire neinferiornost, ali ne dokazuje superiornost.",
+  "finish": "stop",
+  "inp": 136,
+  "out": 115,
+  "usd": 0.005688
+}

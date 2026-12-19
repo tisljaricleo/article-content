@@ -1,0 +1,16 @@
+{
+  "label": "A164",
+  "code": "M06",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:10:47.813903+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2433,
+  "answer": "Studija A: 8/10 = 80%. Studija B: 130/200 = 65%. Korisnija je B jer je slučajni, veći uzorak reprezentativan; A je samoodabran i malen, pa pristran.",
+  "finish": "stop",
+  "inp": 140,
+  "out": 289,
+  "usd": 0.00018424
+}

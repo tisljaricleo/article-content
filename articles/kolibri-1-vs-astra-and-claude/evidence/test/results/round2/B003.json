@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B003",
+  "task": "H1",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:46:16.966975+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 6491,
+  "answer": "Predmet: Ispravak jutrošnje obavijesti o prijavama\nJutrošnja obavijest bila je pogrešna i ispričavamo se: prijave nisu odbijene, zaprimljene su, a odluka o prihvaćanju još nije donesena. Nitko ne treba ponovno slati obrazac. Samo oni koji nisu dobili potvrdu trebaju do 18. lipnja u 14 sati poslati broj prijave na prijave@primjer.test, bez priloga.",
+  "finish": "stop",
+  "inp": 250,
+  "out": 716,
+  "usd": 0.03064
+}

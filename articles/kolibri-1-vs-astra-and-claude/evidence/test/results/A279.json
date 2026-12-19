@@ -1,0 +1,16 @@
+{
+  "label": "A279",
+  "code": "R02",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:19:38.455869+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1067,
+  "answer": "{\"A\": 17, \"B\": 8, \"C\": 0}",
+  "finish": "stop",
+  "inp": 119,
+  "out": 21,
+  "usd": 0.001792
+}

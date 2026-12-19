@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>European LLMs · Evidence archive</title>
+<style>
+:root {--ink:#172f39;--muted:#526771;--line:#d5e1df;--ok:#046052;--red:#984419;--accent:#e1f3ed}
+*{box-sizing:border-box}
+body{color:var(--ink);background:#f6f8f7;font:15px/1.5 system-ui,sans-serif;margin:0;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1250px;margin:auto;padding:0 28px}
+header{background:#102f3a;border-bottom:5px solid #36b29b;color:#fff;padding:26px 0}
+header small{letter-spacing:2px;color:#98e3d4;font-size:11px;font-weight:650;text-transform:uppercase}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(31px,4.3vw,50px)/1.1 Georgia,serif;letter-spacing:-1px;margin:14px 0 9px}
+header p{max-width:865px;color:#d8e9e7}
+h2{font-size:21px}
+h3{font-size:15px}
+a{color:var(--ok);text-underline-offset:3px}
+header a{color:#acf3df}
+header nav{margin-top:14px;display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+#reports{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:24px 0;gap:10px}
+#reports div{background:white;border:1px solid var(--line);border-radius:9px;padding:13px 15px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+#reports b{font-size:15px}
+#reports span{color:var(--muted);font-size:13px;flex:1}
+#reports a{font-size:13px;margin-right:11px}
+.help{border-left:3px solid var(--ok);background:#e2efeb;padding:13px 16px;margin:16px 0;font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-top:12px}
+label{font-size:12px;color:var(--muted);font-weight:650;display:grid;gap:4px}
+input,select,button{font:400 14px system-ui,sans-serif;padding:9px 11px;border:1px solid #b9cac9;border-radius:6px;color:var(--ink);background:white;cursor:pointer;max-width:100%;min-width:0}
+input{cursor:text}
+button:hover,select:hover{border-color:var(--ok)}
+:focus-visible{outline:3px solid #b9551b;outline-offset:2px}
+.search{flex:1;min-width:155px}
+#count{padding:12px 0;font-size:14px;color:var(--muted)}
+.reader{display:grid;grid-template-columns:minmax(275px,31%) minmax(0,1fr);gap:16px;align-items:start}
+#list,article,details{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#list{max-height:665px;overflow-y:auto}
+#list button{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;text-align:left;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 12px;font-size:13px}
+#list button:hover,#list button[aria-pressed=true]{background:#e4f3ee;box-shadow:inset 4px 0 var(--ok)}
+#list small{display:block;color:var(--muted);font-size:11px}
+#list button:focus-visible{outline-offset:-3px}
+.ok{color:var(--ok)}.miss{color:var(--red)}
+article{padding:20px 22px;overflow-wrap:anywhere}
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+#info{font-size:13px;color:var(--muted);margin:6px 0 10px}
+#checks{background:var(--accent);padding:12px 15px;border-radius:6px;margin:14px 0;font-size:14px}
+#checks p{margin-top:4px}
+#detail h3{border-top:1px solid var(--line);padding-top:12px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 system-ui,sans-serif;margin:8px 0 15px}
+pre.mono,code{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+#trail{display:flex;gap:7px 17px;flex-wrap:wrap;font-size:13px;margin:14px 0}
+#sha{font-size:11px}
+details{padding:16px 19px;margin:20px 0}
+summary{font-weight:650;cursor:pointer}
+details p{margin:10px 0 0;font-size:14px;max-width:990px}
+details code{background:#edf3f1;padding:2px 5px}
+footer{font-size:13px;color:var(--muted);padding-bottom:35px}
+@media(max-width:900px){#reports{grid-template-columns:repeat(3,minmax(0,1fr))}.filters label{flex:1 1 140px;min-width:0}}
+@media(max-width:710px){main,header>div{padding:0 14px}.reader{grid-template-columns:minmax(0,1fr)}#reports{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#reports div{padding:10px}#list{max-height:198px}article{padding:14px}header nav{gap:7px 14px}.top h2{font-size:18px}}
+</style></head><body>
+<header><div><small>European language models &nbsp; / &nbsp; December 2026</small>
+<h1>Five rounds of API tests</h1>
+<p>Inspect 720 metered attempts and four separate FLUNG demonstrations. Each response has a unique identifier, even if it appears in more than one report.</p>
+<nav><a href="#browse">Browse responses</a><a href="#how">Verification guide</a><a href="summary.csv">Summary CSV</a><a href="observations.jsonl">All records</a><a href="SHA256SUMS.txt">Checksums</a></nav>
+</div></header>
+<main><div id="reports"></div>
+<p class="help">Round 3 retested the two European models. Round 4 added Astra and Claude and reused those 60 European answers for its four-way comparison. The filters below count original calls. Round 5 used entirely new questions.</p>
+<section id="browse">
+<h2>Browse the evidence</h2>
+<div class="filters">
+<label>Call round<select id="round"><option value="">All five rounds</option></select></label>
+<label>Model<select id="model"><option value="">All models</option></select></label>
+<label>Area<select id="area"><option value="">All areas</option></select></label>
+<label>Review<select id="grading"><option value="">All decisions</option><option value="key">Matched key</option><option value="review">Rubric review</option><option value="fenced">JSON in Markdown</option><option value="unfinished">Unfinished</option></select></label>
+<label class="search">Search ID, task or text<input id="query" placeholder="Try E001, L3 or a phrase" type="search"></label>
+<button id="clear">Reset</button></div>
+<p id="count" aria-live="polite"></p>
+<div class="reader"><div id="list" role="group" aria-label="Matching response IDs"></div>
+<article id="detail"><div class="top"><h2 id="headline"></h2><a id="anchor" href="#">Local permalink</a></div>
+<div id="info"></div><div id="checks"><b id="grade"></b><p id="note"></p></div>
+<h3>Prompt sent</h3><pre id="prompt"></pre>
+<h3>Response</h3><pre id="answer"></pre>
+<h3>Scoring criteria</h3><pre id="criteria"></pre>
+<div id="trail"></div><code id="sha"></code></article></div>
+</section>
+<details id="how" open><summary>Reproduce the checks offline</summary>
+<p>Extract the full archive and run <code>python3 -B verify.py</code> in its top folder. On Windows use <code>py -3 -B verify.py</code>. The verifier needs Python 3.9 or newer and the standard library. It makes no API calls, reads no credentials and never executes candidate code.</p>
+<p>Compare the ZIP digest to a separately published copy, if available. The manifest detects changes since packaging. Request and response records are local observations. The archive provides no provider signature or proof of payment. Subjective grades are open to review.</p>
+<p>Round 1 combined content and format in one mark. Later rounds assigned two content points and a separate format check. All attempts count toward cost. Only completed attempts count toward the median. Each model received each prompt once within its round.</p></details>
+<footer>See <a href="README.md">README.md</a> for model routes, scoring, provenance and limitations. Open files locally after extracting the ZIP.</footer>
+</main><script type="application/json" id="facts">ARCHIVE_FACTS</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const {rows,rules}=JSON.parse($("facts").textContent);
+const esc=x=>String(x).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const label=x=>x.code==="M06"?"Kolibri-1":x.model;
+const note=["","Original suite · 360 calls and 4 demos","Harder questions · 120 calls","Higher cap · 60 calls","Matched comparison · 60 new calls","New challenge · 120 calls"];
+const reportFiles=["","Comparison","Round-2","Round-3","Round-4","Round-5"];
+for(let r=1;r<=5;r++){
+ const file=reportFiles[r];
+ $("reports").innerHTML+='<div><b>Round '+r+'</b><span>'+note[r]+'</span><p><a href="reports/'+file+'.html">Report</a><a href="reports/'+(r===1?'Usporedba-LLM':file)+'.xlsx">Excel</a></p></div>';
+ $("round").add(new Option("Round "+r,r));
+}
+for(let m of [...new Set(rows.map(label))].sort())$("model").add(new Option(m,m));
+for(let area of [...new Set(rows.map(r=>r.area))])$("area").add(new Option(area,area));
+function details(row){
+ $("detail").hidden=!row;
+ if(!row)return;
+ for(let btn of $("list").querySelectorAll("button"))btn.setAttribute("aria-pressed",String(btn.dataset.id===row.id));
+ $("headline").textContent=row.id+" · "+label(row);
+ $("anchor").href="#"+row.id;
+ const flag=row.checks;
+ $("info").textContent="Round "+row.round+" · "+row.task+" · "+row.area+" · "+row.language+" · "+row.status+" · "+row.gateway+" · "+row.route+" · "+row.utc+" · "+row.ms+" ms · "+(row.input_tokens??"unreported")+" in / "+row.output_tokens+" out · "+row.cap.toLocaleString("en-US")+" limit · $"+row.usd;
+ $("grade").textContent=flag?"Content "+row.points+"/2 · Check 1 "+flag[0]+" · Check 2 "+flag[1]+" · Format "+flag[2]:"Combined grade "+row.points+"/2";
+ $("note").textContent=row.note;
+ const task=rules[row.round][row.task];
+ $("prompt").textContent=task.prompt;
+ $("answer").textContent=row.answer||"No answer text was returned.";
+ $("answer").className=row.task.startsWith("K")||task.expected?"mono":"";
+ const criteria=task.checks?task.checks.map((s,i)=>(i+1)+". "+s).join("\n")+"\nFormat · "+task.format:[task.core,task.extra].join("\n");
+ const target=task.expected??task.exact;
+ $("criteria").textContent=criteria+(target?"\nTarget · "+JSON.stringify(target):"");
+ const review=row.round===1?"test/results/reviewed.json":"test/results/round"+row.round+"/reviews.json";
+ $("trail").innerHTML=[["Response file",row.raw_file],["Task file",row.task_file],...(row.grading==="review"?[["Rubric decision",review]]:[])].map(([title,path])=>'<a href="'+esc(path)+'">'+title+'</a>').join("");
+ $("sha").textContent="Answer SHA-256  "+row.answer_sha256;
+}
+function filter(selected){
+ const term=$("query").value.trim().toLowerCase(),r=$("round").value,m=$("model").value,a=$("area").value,g=$("grading").value;
+ const xs=rows.filter(x=>(!r||r===String(x.round))&&(!m||m===label(x))&&(!a||a===x.area)&&(!g||g===x.grading)&&(!term||[x.id,x.task,x.note,x.answer,x.route,rules[x.round][x.task].prompt].join(" ").toLowerCase().includes(term)));
+ const spent=xs.reduce((s,x)=>s+Number(x.usd),0);
+ $("count").textContent=xs.length+" records · "+xs.filter(x=>x.status==="OK").length+" finished · $"+spent.toFixed(6)+" estimated";
+ $("list").innerHTML=xs.map(x=>'<button data-id="'+x.id+'" aria-pressed="false"><b>'+x.id+'</b><span>'+esc(label(x))+'<small>'+x.task+' · '+x.language+' · '+x.ms+' ms</small></span><strong class="'+(x.points===2?'ok':'miss')+'">'+x.points+'/2</strong></button>').join("");
+ $("list").scrollTop=0;
+ const row=xs.find(x=>x.id===selected)||xs[0];
+ details(row);
+ if(selected&&row)$("list").querySelector('[aria-pressed="true"]').scrollIntoView({block:"nearest"});
+}
+const controls=["round","model","area","grading","query"];
+for(const k of controls)$(k).addEventListener(k==="query"?"input":"change",()=>filter());
+function reset(id){for(const k of controls)$(k).value="";filter(id)}
+$("clear").onclick=()=>reset();
+$("list").onclick=e=>{const el=e.target.closest("button");if(el)details(rows.find(x=>x.id===el.dataset.id))};
+function locate(){
+ if(/^#[ABCDE]\d{3}$/.test(location.hash))reset(location.hash.slice(1));
+}
+window.addEventListener("hashchange",locate);
+filter();locate();
+</script></body></html>

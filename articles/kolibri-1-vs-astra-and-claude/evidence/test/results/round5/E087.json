@@ -1,0 +1,22 @@
+{
+  "label": "E087",
+  "code": "M01",
+  "task": "L4",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "39b68ce1a0bc719fdd2b613b035e46a53d72f5bd5ea649e266d3992f9e161899",
+  "limit": 8192,
+  "utc": "2026-12-14T18:13:41.264134+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 25691,
+  "answer": "{\"red\":\"ADEFBGC\",\"kraj\":[6,24,31,8,15,18,26],\"cekanje\":46,\"najduze\":\"C\"}",
+  "finish": "stop",
+  "inp": 318,
+  "out": 2652,
+  "usd": 0.006370979999999999,
+  "completed_utc": "2026-12-14T18:14:06.985172+00:00",
+  "response_sha256": "7126964f8d4b8c8ebf045059bb3125fcf8c1f9293a77d72ccdf2fb263961c3c3",
+  "response_id_sha256": "3d31b6997f7fcc645dd791e73832463cd769b440eecd485edc82e41084bb116f",
+  "answer_sha256": "7c91b9c4127f930c0c0217e9a347ace10cedac291c6b39187699e91a5c6e5aa9"
+}

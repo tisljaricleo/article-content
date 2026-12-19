@@ -1,0 +1,16 @@
+{
+  "label": "A120",
+  "code": "M02",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:06:22.348410+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1216,
+  "answer": "```json\n{\n  \"room\": 7,\n  \"seats\": null\n}\n```",
+  "finish": "stop",
+  "inp": 91,
+  "out": 21,
+  "usd": 2.8875e-05
+}

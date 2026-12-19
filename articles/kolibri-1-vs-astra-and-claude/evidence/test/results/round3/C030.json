@@ -1,0 +1,19 @@
+{
+  "label": "C030",
+  "code": "M01",
+  "task": "I5",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B059",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "a6a44fb22fc17c5d7348a57216d81d5bb7f2e5c9ef633da8ca058c94582bcce1",
+  "limit": 8192,
+  "utc": "2026-12-14T17:13:24.131941+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 18174,
+  "answer": "Sorted ascending: B=0.009, D=0.016, A=0.030, C=0.041. Holm thresholds: 0.0125, 0.0167, 0.0250, 0.0500. B (0.009<0.0125) and D (0.016<0.0167) are rejected; A fails (0.030>0.0250), halting further tests. Surviving primaries: B and D. The unplanned subgroup p=0.002 is exploratory only, with high false-positive risk. Differential dropout (25% vs 5%) signals attrition bias threatening validity.",
+  "finish": "stop",
+  "inp": 184,
+  "out": 2672,
+  "usd": 0.006314
+}

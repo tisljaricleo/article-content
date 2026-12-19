@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B120",
+  "task": "K5",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:59:06.128226+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3289,
+  "answer": "function peak(events,width){\n  if(events.length===0)return[0,null];\n  const counts=new Map();let left=0,distinct=0,max=0,best=null;\n  for(let right=0;right<events.length;){\n    const t=events[right][0];\n    while(right<events.length&&events[right][0]===t){\n      const u=events[right][1],c=counts.get(u)||0;\n      if(c===0)distinct++;\n      counts.set(u,c+1);right++;\n    }\n    while(left<right&&events[left][0]<=t-width){\n      const u=events[left][1],c=counts.get(u);\n      if(c===1){counts.delete(u);distinct--;}else counts.set(u,c-1);\n      left++;\n    }\n    if(distinct>max){max=distinct;best=t;}\n  }\n  return [max,best];\n}",
+  "finish": "stop",
+  "inp": 181,
+  "out": 974,
+  "usd": 0.0005744000000000001
+}

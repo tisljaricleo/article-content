@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B061",
+  "task": "L1",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:52:15.476535+00:00",
+  "status": "LIMIT",
+  "served": "munito/bienenelfe-1",
+  "ms": 8218,
+  "answer": "[\"EDABCF\",\"EDABFC\",\"EADBCF\",\"EADBFC\",\"AEDBFC\",\"EAFBDC\",\"EAFBCD\",\"EAFDCB\",\"EAFDBC\",\"EAFCDB\",\"EAF C B D\"?]\n\nWait I need actually compute fully. Let's properly enumerate. I prematurely final? Need continue carefully.\n\nCase d=4 -> B=6. Positions D4, B6. Free {1,2,3,5} for A,E,C,F. E before D (pos<4) so E in {1,2,3}. E before C too. A before B always since A free <6 (all free <=5) except yes A any remaining. C,F consecutive as positions among 1-6 excluding D4 B6. Need C,F occupy adjacent positions. Possible adjacent pairs not including 4 or6: (1,2),(2,3). (3,4 no D), (4,5 no D), (5,6 no B). So C,F are either positions1&2 or 2&3, in either order. Remaining two free positions among {1,2,3,5} for A,E. E must be before",
+  "finish": "length",
+  "inp": 215,
+  "out": 1024,
+  "usd": 0.00060784
+}

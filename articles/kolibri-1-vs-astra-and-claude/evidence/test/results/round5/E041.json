@@ -1,0 +1,22 @@
+{
+  "label": "E041",
+  "code": "R02",
+  "task": "P2",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "1a0874c3c7847ff81c56b1190e660e44541cb6a0463f0680919921523c6d51b0",
+  "limit": 8192,
+  "utc": "2026-12-14T18:02:04.986764+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4958,
+  "answer": "Nakon deduplikacije (najveća verzija):\nA: 0→5, 4→null, 9→3, 12→6\nB: 1→4, 6→7, 11→0, 17→2\n\nUpiti:\n- 0: A=5 (starost 0), B nema → null\n- 1: A=5 (1), B=4 (0) → 1\n- 4: A=null → null\n- 5: A null → null\n- 8: A null; → null\n- 9: A=3 (0), B=7 (starost 3) → -4\n- 11: A=3 (2), B=0 (0) → 3\n- 12: A=6, B=0 (1) → 6\n- 15: A=6 (3), B=0 (4) → 6\n- 16: A=6 (4), B=0 (5, nevaljano) → null\n- 17: A=6 (5, nevaljano) → null\n- 18: A nevaljano → null\n\nValjane razlike: 1, -4, 3, 6, 6 → n=5, zbroj=12, sortirano -4,1,3,6,6 → medijan 3. Najdulji niz null: minute 4,5,8 = 3 i minute 16,17,18 = 3 → 3.\n\n{\"razlike\":[null,1,null,null,null,-4,3,6,6,null,null,null],\"n\":5,\"zbroj\":12,\"medijan\":3,\"niz_null\":3}",
+  "finish": "stop",
+  "inp": 401,
+  "out": 448,
+  "usd": 0.021128,
+  "completed_utc": "2026-12-14T18:02:09.947012+00:00",
+  "response_sha256": "3af0b7e44bcac436eb87d0112cabd00351814e0d50895ea2aa598b920b317689",
+  "response_id_sha256": "541929adcc033f4d84eeae5e7998e2fe09497c42c18846a5a2a34aa7bdd2d555",
+  "answer_sha256": "575ece8a4db9397358698887bf334f7c0c3c00b25ecbfd5e7efec55227d77dc3"
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B083",
+  "task": "P1",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:54:36.454327+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2933,
+  "answer": "Obrada po ID-u:\n- a: najveća revizija 2 → P, B, 900\n- b: P, A, 1200\n- c: najveća revizija 2 → X, odbacuje se\n- d: duplikat, broji se jednom → R, A, 250\n- e: P, C, 350\n- f: R, C, 350\n- g: X, odbacuje se\n- h: P, A, 0\n\nNeto: A = 1200 − 250 + 0 = 950; B = 900; C = 350 − 350 = 0. Ukupno 1850. Uključeni događaji: a, b, d, e, f, h = 6.\n\n```json\n{\"neto\": {\"A\": 950, \"B\": 900, \"C\": 0}, \"ukupno\": 1850, \"broj\": 6}\n```",
+  "finish": "stop",
+  "inp": 385,
+  "out": 251,
+  "usd": 0.01312
+}

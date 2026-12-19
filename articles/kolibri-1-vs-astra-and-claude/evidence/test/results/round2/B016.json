@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B016",
+  "task": "H4",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:48:03.546759+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2840,
+  "answer": "- Ispravak: broj pritužbi nije pao, nego je porastao sa 120 na 144 (+20 %). Pao je udio pritužbi po vožnji: s 5 % (120/2.400) na 4 % (144/3.600), što je smanjenje od 1 postotnog boda, odnosno 20 % relativno.\n- Pad udjela ne može se pouzdano pripisati novim pravilima: uspoređena su samo dva razdoblja, bez kontrolne skupine, pa su mogući i drugi uzroci.",
+  "finish": "stop",
+  "inp": 225,
+  "out": 183,
+  "usd": 0.00912
+}

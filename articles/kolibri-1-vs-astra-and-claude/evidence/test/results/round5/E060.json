@@ -1,0 +1,22 @@
+{
+  "label": "E060",
+  "code": "M01",
+  "task": "I3",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "91d487b03f578f02541483ded8d4c35b3fb48ff5584e1c026085dd06b8ac8774",
+  "limit": 8192,
+  "utc": "2026-12-14T18:07:15.257653+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 21817,
+  "answer": "Izračun (DiD, jednaki ponderi):\n• A, razdoblje 1 (interval 0–1): −12 − (−4) = **−8**; kontrole B i C.\n• A, razdoblje 2 (interval 0–2): −14 − (−6) = **−8**; kontrola C.\n• B, razdoblje 2 (interval 1–2): −11 − (−2) = **−9**; kontrola C.\n\nProsjek = (−8 − 8 − 9)/3 = **−8,33 minute**.\n\nB nije kontrola za A u razdoblju 2 jer B prima mjeru na početku razdoblja 2, dakle do kraja intervala 0–2 više nije neizložena.\n\nPretpostavke: paralelni trendovi (bez mjere jednaka promjena) i SUTVA (nema prelijevanja ni anticipacije).\n\nZa A nije moguće provjeriti trend prije mjere jer ima samo jedno razdoblje prije uvođenja (razdoblje 0), pa nema ranijeg razdoblja za usporedbu.",
+  "finish": "stop",
+  "inp": 276,
+  "out": 2886,
+  "usd": 0.00687918,
+  "completed_utc": "2026-12-14T18:07:37.076719+00:00",
+  "response_sha256": "23aca3f9254f1dbfdbae73a592b250b5de1a2d497727e9aa41f008052dfc44df",
+  "response_id_sha256": "7a59b94b5965af79f4084ee5addfddbeb050e522d9975df459848e4ddd1e2e5e",
+  "answer_sha256": "fffcb093e363bb7fcaf8f491e60b08e8eec91569e74f3a5881a983f2e4f236ed"
+}

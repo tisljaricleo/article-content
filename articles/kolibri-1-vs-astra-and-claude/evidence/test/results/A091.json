@@ -1,0 +1,16 @@
+{
+  "label": "A091",
+  "code": "M10",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:04:04.387294+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3878,
+  "answer": "Verzija B dopušta dulji rok do 8. lipnja (umjesto 1. lipnja) i manji maksimum od 8 prijava po timu (umjesto 12), dok cijena ostaje besplatna u obje verzije.",
+  "finish": "stop",
+  "inp": 1159,
+  "out": 71,
+  "usd": 0.000492
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A353",
+  "code": "M08",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:24:28.146340+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3235,
+  "answer": "SELECT route, COUNT(*) as n\nFROM trips\nWHERE delay_min > 5\nGROUP BY route\nHAVING COUNT(*) >= 2\nORDER BY n DESC, route ASC;",
+  "finish": "stop",
+  "inp": 141,
+  "out": 40,
+  "usd": 0.00023242
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B108",
+  "task": "K2",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:57:42.036133+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1565,
+  "answer": "[[1,1,1],[2,1,4],[3,2,4],[5,2,4]]",
+  "finish": "stop",
+  "inp": 142,
+  "out": 29,
+  "usd": 0.002296
+}

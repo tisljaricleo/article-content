@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B058",
+  "task": "I5",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:52:00.420349+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3201,
+  "answer": "Holm ordered: B p=0.009 vs 0.0125 reject; D p=0.016 vs 0.0167 reject; A p=0.030 vs 0.0250 fail, stop; C p=0.041 nonrejected (0.0500 threshold not reached). Only B and D survive. The unplanned subgroup p=0.002 is exploratory, not confirmatory. Differential dropout (25% vs 5%) risks bias and weakens evidence.",
+  "finish": "stop",
+  "inp": 195,
+  "out": 578,
+  "usd": 0.00035488
+}

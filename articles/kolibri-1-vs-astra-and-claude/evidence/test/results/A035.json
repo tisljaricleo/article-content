@@ -1,0 +1,16 @@
+{
+  "label": "A035",
+  "code": "M10",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T15:59:33.543953+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4831,
+  "answer": "Evo dva različita naslova:\n\n1. **Vikendom bicikl grada besplatno – svibanj (8 riječi)**\n2. **Bicikliraj po gradu – besplatno, vikendom, pa ajde!(8 riječi)**\n\nAnswer: \n\n1. Vikendom bicikl grada besplatno – svibanj  \n2. Bicikliraj po gradu – besplatno, vikendom, pa ajde!",
+  "finish": "stop",
+  "inp": 1129,
+  "out": 130,
+  "usd": 0.0005036
+}

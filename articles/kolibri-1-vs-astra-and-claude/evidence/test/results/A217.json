@@ -1,0 +1,16 @@
+{
+  "label": "A217",
+  "code": "M02",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:15:22.111010+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1220,
+  "answer": "```json\n[\"Ana\", \"Cvita\", \"Borna\", \"Dino\"]\n```",
+  "finish": "stop",
+  "inp": 71,
+  "out": 21,
+  "usd": 2.5575e-05
+}

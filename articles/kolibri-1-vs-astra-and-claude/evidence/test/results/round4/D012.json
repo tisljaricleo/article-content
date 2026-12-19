@@ -1,0 +1,19 @@
+{
+  "label": "D012",
+  "code": "R01",
+  "task": "D1",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B023",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "f561d4047eaf936ecafba0c528b16713a1ba860562a8f96398fe34f647dbfaff",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:27.658659+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1678,
+  "answer": "{\"Iva\":36,\"Leo\":25,\"Ena\":50,\"Tin\":60}",
+  "finish": "stop",
+  "inp": 280,
+  "out": 23,
+  "usd": 0.00316
+}

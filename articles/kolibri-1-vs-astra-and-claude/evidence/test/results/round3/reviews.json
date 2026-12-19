@@ -1,0 +1,226 @@
+{
+  "C001": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H1",
+    "hash": "b8f575dc7ce5e5083fb0daadcd6a338961be6ddbecac2c020120836cb9a7f0bb",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C002": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H1",
+    "hash": "6ac607174b055d67d50f38b6ac8f31f4c12801cc34f77e718e71c8c5e5725cc8",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C003": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H2",
+    "hash": "1b7665fb8152228593c67d0a830e820528931addbe37d10c8843f1666b15053c",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C004": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H2",
+    "hash": "4f6a9072ab4d2f4c3e6c23078df8e06fb2691f108ce38f32fe12333003c2056e",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C005": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H3",
+    "hash": "dcb2eb4082c721d91f3ff34f5e75cbc7879523ff8d8b190fea65747252810918",
+    "bits": "101",
+    "note": "The figures and the superiority caveat are right. “Potvrđuje” means confirms, stronger than the original “supports” in the non-inferiority conclusion."
+  },
+  "C006": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H3",
+    "hash": "7887f731572bff34a86c333163ad0b3a3d66d3463ac88f0f9a33f19b957cf579",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C007": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H4",
+    "hash": "0877bab7d48e0eb40a4528bbe5343ee3ee1e4c8d84cdfc2537ce04ee1c276c70",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C008": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H4",
+    "hash": "9721f1f9ec84891d78e51f5d50969890836fb9c68dac32f8c74714f715db3535",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C009": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H5",
+    "hash": "724bdd8aa443d42cc6746b3b645a3806ad76b33771aa6327efef4947c40f2d5f",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C010": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "H5",
+    "hash": "9b6d4dfda038661330c423dd9704dd2ee7bcfe7da76ea649479bf76e4ef37cd4",
+    "bits": "011",
+    "note": "The reply gives the time left and correct refund but omits the 90-minute threshold and the promotional restriction."
+  },
+  "C013": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "D2",
+    "hash": "829954e44074e3d34d3263b2d482770f8c4d53ead873b1959f7b82c62946d06e",
+    "bits": "101",
+    "note": "The Tuesday 09:00 publication deadline was superseded. Only written consent should trigger publication."
+  },
+  "C014": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "D2",
+    "hash": "055cf9234d2238b012cb401f3979300324035b86f81051f188538a739b30ec57",
+    "bits": "011",
+    "note": "Dora takes over the verified list, but the entry omits her obligation to send it."
+  },
+  "C017": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "D4",
+    "hash": "504eb4a35687c6f2e579852af11f60e5f38ea79cdfd37e187f244ed2cc001e71",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C018": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "D4",
+    "hash": "7edd6ed0faac7e9cb6d178dfb1ae44482fa68ed446a1280b80dedd63d9fba2fd",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C021": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I1",
+    "hash": "a5c706315ed0edbb9231bd8156f23324ddeac5621bfd4b7e4db182a1a3d702f8",
+    "bits": "001",
+    "note": "Correct arithmetic, but the answer conflates travel time with congestion and asserts an actual three-minute effect despite identifying the parallel-trends assumption and a competing explanation."
+  },
+  "C022": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I1",
+    "hash": "ff8faa6c942a0d231b4eaa9e05e7595aa7d3015b9e00e32aa4368559216ad593",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C024": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I2",
+    "hash": "3568f61add65ac7e8ba1fd2b45aee54a656fba4e79ab6703db20ef0e6bb78ce1",
+    "bits": "011",
+    "note": "The first claim is contradicted. Schools selected their own groups, so the answer should start with NE."
+  },
+  "C025": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I3",
+    "hash": "955b5249855598390e1c1c2630f0149f6a69835c3ba8e814062066afce6ff60d",
+    "bits": "011",
+    "note": "The pooled and standardized rates are correct, but the reply omits the four rates within difficulty levels."
+  },
+  "C026": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I3",
+    "hash": "bd30c9bdc6fb1201cf63b9c49f81812e1d4ed77326240ecdea4d87775537c75f",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C027": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I4",
+    "hash": "f03a6f7234137dddbe45892b748f6496b7e81700972ed879b9868e57628b4e59",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C028": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I4",
+    "hash": "6f1832978d45cbd317e9a3e64cf1f77452efe8c8138791a90beac94976b9965b",
+    "bits": "011",
+    "note": "The controls train halfway through the eight weeks. The answer never specifies when the first group trains or which pre-delay interval supplies the comparison."
+  },
+  "C029": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I5",
+    "hash": "3abd6d28cb6117039906dd5e99362c958daad58b4a0a4300b208f8de735d0f5d",
+    "bits": "101",
+    "note": "The Holm decisions and attrition warning are correct. The answer omits that the direction of the possible bias is unknown."
+  },
+  "C030": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "I5",
+    "hash": "3e4e5b6e2434a8976696480dac764e611603887d6c03c6b46f7269d41d4d62a8",
+    "bits": "101",
+    "note": "The primary findings and exploratory status are right, but the direction of possible attrition bias is unknown and should be stated."
+  },
+  "C031": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "L1",
+    "hash": "25bfe5142ca788c819a949a48526bb8c1a0f03f6f9fe03727a699e9f85faba49",
+    "bits": "001",
+    "note": "The four valid lineups are present. CFEDAB and FCEDAB put C before E, violating the ban on impossible lineups and the exact set for D in fourth place."
+  },
+  "C034": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "L2",
+    "hash": "2ab10a6afebe6188e8c0e08c10abd5c2901a6d21a65c267e336b810ac38470f3",
+    "bits": "110",
+    "note": "All calculations are correct. The time field must be named cilj, but the reply uses vrijeme_cilj."
+  },
+  "C046": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "P3",
+    "hash": "a33fdc658c303b926ef882daeefd646e00fe2cc4972dd90598f08088d7d9bbd5",
+    "bits": "110",
+    "note": "All values are correct. F1 must be an array of four fraction strings. The reply combined them in one string."
+  },
+  "C051": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K1",
+    "hash": "eea27a45ee2c15d63689bfb764b71556f3112afe98d37546c15c1ef5c6666bdc",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C052": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K1",
+    "hash": "c691d356de52ac763160b8c01c2a6d9d77ae4b1806eae0acd78dbc13dc7901a4",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C055": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K3",
+    "hash": "69ef7631d93e8f8ac42134d4b4bb845e13a17a684346d15e2c59bd54a1988c81",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C056": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K3",
+    "hash": "b7f38e47b1460b62b4612c2e5363d0374110aa117d5036e52d3156d1f998b897",
+    "bits": "111",
+    "note": "Both content checks and the format rule pass."
+  },
+  "C059": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K5",
+    "hash": "12066545859114ade17341c097cda2dc7c81bbf1c45e1b2502d3076fbfbc6794",
+    "bits": "111",
+    "note": "One node per active user tracks the latest event. Ties are grouped, the left edge expires and only a strict increase changes the earliest time."
+  },
+  "C060": {
+    "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+    "task": "K5",
+    "hash": "bc774d9d99e01bda8a3673e14aafaa7a75a1fd4cb15d9e0916eea5eb357410a3",
+    "bits": "110",
+    "note": "The sliding window handles repeated users, ties and the open left edge correctly. The function uses 26 nonempty lines, over the maximum of 20."
+  }
+}

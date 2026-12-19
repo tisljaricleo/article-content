@@ -1,0 +1,22 @@
+{
+  "label": "E088",
+  "code": "R02",
+  "task": "L4",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "50dc6daadce61ab8c67f63b519faa4979993514887189dc3e181589f49163ffe",
+  "limit": 8192,
+  "utc": "2026-12-14T18:14:07.240784+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5270,
+  "answer": "Simulacija:\n\n- t=0: A počinje (jedini pristigao), radi 0–6. Kraj A=6.\n- t=6: pristigli B(2), C(2), D(3, dolazak 6). Najveći prioritet D. D radi 6–8, završava u 8 (točno na početku prekida, vrijedi). Kraj D=8.\n- t=8: prekid do 11. U 11: pristigli B, C, E(3). E počinje u 11, radi 11–15. Kraj E=15.\n- t=15: pristigli B, C, F(3). F radi 15–18. Kraj F=18.\n- t=18: B, C (prioritet 2, dolazak 2) → abecedno B. B počinje u 18, radi 18–19 (1 min), prekid 19–22, nastavlja 22–24. Kraj B=24. (G stiže u 22, ali započeti posao B se nastavlja.)\n- t=24: C(2), G(4) → G radi 24–26. Kraj G=26.\n- t=26: C radi 26–31. Kraj C=31.\n\nČekanja: A=0, B=18−2=16, C=26−2=24, D=0, E=11−9=2, F=15−13=2, G=24−22=2. Zbroj = 46. Najdulje: C.\n\n```json\n{\"red\":\"ADEFBGC\",\"kraj\":[6,24,31,8,15,18,26],\"cekanje\":46,\"najduze\":\"C\"}\n```",
+  "finish": "stop",
+  "inp": 414,
+  "out": 487,
+  "usd": 0.022792,
+  "completed_utc": "2026-12-14T18:14:12.514854+00:00",
+  "response_sha256": "88bc00ca85a3d1bf388759e1aca3bfa68c824b7fb9971182ecd9932309e6b462",
+  "response_id_sha256": "1903a2ae67847a8e1f495bd3b1bb79f6ada5fc7f7a76b01b1271f7a9b7de953d",
+  "answer_sha256": "082e2d661791b18cab6cfb48be87afdff172cf968f7629df7aa6f8455127eda5"
+}

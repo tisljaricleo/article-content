@@ -1,0 +1,16 @@
+{
+  "label": "A226",
+  "code": "M06",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:15:38.733610+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 1456,
+  "answer": "Prosječna brzina = (100+100)/(100/50+100/100) = 200/3 = 66,67 km/h.",
+  "finish": "stop",
+  "inp": 94,
+  "out": 163,
+  "usd": 0.00010632000000000003
+}

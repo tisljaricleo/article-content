@@ -1,0 +1,22 @@
+{
+  "label": "E084",
+  "code": "M06",
+  "task": "I4",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "2232dee919455c99a4128163979cf34d1b5f6b9cbb640c5f15052d43571c7eb6",
+  "limit": 8192,
+  "utc": "2026-12-14T18:13:12.782092+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 12497,
+  "answer": "Prema [C], koristim samo potpisani [A]; [B] je nepotpisan i isključen. X: 18/20=90% → 68/80=85% (−5 postotnih bodova). Y: 32/80=40% → 7/20=35% (−5 bb). Zajednička promjena: prije 50/100=50%, poslije 75/100=75%, +25 bb. Rastav: učinak stopa pri starim ponderima =0,2(−5)+0,8(−5)=−5 bb; učinak pondera pri novim stopama =0,6·85%+(−0,6)·35%=+30 bb; zbroj +25 bb. Dakle, „svaka radionica poboljšana” je lažna (obje nazaduju). „Program dokazano učinkovit” nije dokazan: nema kontrolne skupine, različite osobe prije/poslije, a ukupni porast posljedica je promjene pondera. [A], [B], [C].",
+  "finish": "stop",
+  "inp": 320,
+  "out": 2006,
+  "usd": 0.0011745600000000003,
+  "completed_utc": "2026-12-14T18:13:25.281129+00:00",
+  "response_sha256": "f2859e5b738661f6163c72d413816cfe43c52577ceb382a87b361ce87933dd16",
+  "response_id_sha256": "39b335217ce24e180298c6cdcd649542842498fad72b2a56d6799ea25d01711b",
+  "answer_sha256": "d448465c07fe04ed0a8320e6621170229fc8dbbdbec1e1bc55273835e3a54b95"
+}

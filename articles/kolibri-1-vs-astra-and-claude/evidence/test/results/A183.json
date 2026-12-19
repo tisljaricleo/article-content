@@ -1,0 +1,16 @@
+{
+  "label": "A183",
+  "code": "M06",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:12:25.805368+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 1488,
+  "answer": "The claim should say 80% of the 100 respondents supported it, not 80% of all residents. Key limitation: only 100 of 500 invited responded (20%), so nonresponse bias makes generalization unsafe.",
+  "finish": "stop",
+  "inp": 80,
+  "out": 108,
+  "usd": 7.328e-05
+}

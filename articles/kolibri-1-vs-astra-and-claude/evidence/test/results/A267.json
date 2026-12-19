@@ -1,0 +1,16 @@
+{
+  "label": "A267",
+  "code": "M02",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T08:56:14.677469+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 945,
+  "answer": "```json\n{\"travanj_pct\": 5.0, \"svibanj_pct\": 8.0, \"razlika_pb\": 3.0}\n```",
+  "finish": "stop",
+  "inp": 106,
+  "out": 41,
+  "usd": 4.4550000000000005e-05
+}

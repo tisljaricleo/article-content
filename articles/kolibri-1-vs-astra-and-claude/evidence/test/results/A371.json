@@ -1,0 +1,16 @@
+{
+  "label": "A371",
+  "code": "M01",
+  "task": "K4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:25:51.635974+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 3306,
+  "answer": "```json\n[3, 3, 2]\n```",
+  "finish": "stop",
+  "inp": 75,
+  "out": 259,
+  "usd": 0.00065604
+}

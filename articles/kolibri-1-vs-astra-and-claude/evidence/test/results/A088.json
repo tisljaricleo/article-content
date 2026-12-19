@@ -1,0 +1,16 @@
+{
+  "label": "A088",
+  "code": "M09",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:03:58.061648+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 2635,
+  "answer": "Ostaje da je prijava besplatna, smanjen je broj prijava po timu i produljen je rok sa 1. na 8. lipnja.",
+  "finish": "stop",
+  "inp": 153,
+  "out": 38,
+  "usd": 2.29e-05
+}

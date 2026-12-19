@@ -1,0 +1,16 @@
+{
+  "label": "A202",
+  "code": "R02",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:13:43.784672+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1533,
+  "answer": "{\"iznos\": 240, \"promjena_pct\": -4}",
+  "finish": "stop",
+  "inp": 95,
+  "out": 22,
+  "usd": 0.00164
+}

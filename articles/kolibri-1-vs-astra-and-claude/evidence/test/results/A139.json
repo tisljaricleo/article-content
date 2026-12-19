@@ -1,0 +1,16 @@
+{
+  "label": "A139",
+  "code": "M10",
+  "task": "I1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:07:25.646965+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3931,
+  "answer": "Znamo da je prosječno vrijeme putovanja skratilo 15 % nakon otvaranja linije (izvor [A]). Školski praznici započeli su u istom razdoblju (izvor [B]). Iako je gužva vjerojatno smanjena zbog kraćeg vremena putovanja, točna veza (pad od 15 %) nije potvrđena u izvorima.\n\n[A] [B]",
+  "finish": "stop",
+  "inp": 1169,
+  "out": 125,
+  "usd": 0.0005176
+}

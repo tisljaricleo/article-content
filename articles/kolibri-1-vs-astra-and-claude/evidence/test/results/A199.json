@@ -1,0 +1,16 @@
+{
+  "label": "A199",
+  "code": "M10",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:13:34.343932+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3913,
+  "answer": "{\n  \"iznos\": 200,\n  \"promjena_pct\": -20\n}",
+  "finish": "stop",
+  "inp": 1128,
+  "out": 28,
+  "usd": 0.0004624
+}

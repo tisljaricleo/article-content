@@ -1,0 +1,19 @@
+{
+  "label": "C001",
+  "code": "M01",
+  "task": "H1",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B001",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "b1842702d42926a591f3f0e9c7886ef19a72e063b508a9cffc2801db8cfb75c7",
+  "limit": 8192,
+  "utc": "2026-12-14T17:07:51.849406+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 5314,
+  "answer": "Predmet: Ispravak obavijesti o prijavama\nUred mjesnog odbora jutros je pogrešno obavijestio da su prijave odbijene. Prijave su zaprimljene, odluka još nije donesena. Samo oni koji nisu dobili potvrdu neka do 18. lipnja do 14 sati pošalju broj prijave na prijave@primjer.test, bez priloga. Nitko ne treba ponovno slati obrazac.",
+  "finish": "stop",
+  "inp": 185,
+  "out": 606,
+  "usd": 0.00154231
+}

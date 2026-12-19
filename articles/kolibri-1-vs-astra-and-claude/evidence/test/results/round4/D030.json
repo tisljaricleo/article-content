@@ -1,0 +1,19 @@
+{
+  "label": "D030",
+  "code": "R02",
+  "task": "I5",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B060",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "2259b8acbb24a53ba42b4fa5466c9f2dff6fc48be10e4bce37ac5a0afeffef1c",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:47.373348+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3301,
+  "answer": "**Holm ordered decisions**\n\n| Rank | Endpoint | p | Threshold | Decision |\n|---|---|---|---|---|\n| 1 | B | 0.009 | 0.0125 | Reject |\n| 2 | D | 0.016 | 0.0167 | Reject |\n| 3 | A | 0.030 | 0.0250 | Fail; stop |\n| 4 | C | 0.041 | 0.0500 | Not rejected (despite p<0.05) |\n\n**Survivors:** B and D only.\n\n**Subgroup:** p=0.002 is unplanned and outside the preregistered family; treat it as exploratory, hypothesis-generating, and requiring replication.\n\n**Dropout:** Differential attrition (25% vs 5%) risks serious bias; missingness is likely informative. Even B and D need sensitivity analyses before being trusted.",
+  "finish": "stop",
+  "inp": 250,
+  "out": 289,
+  "usd": 0.01356
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A156",
+  "code": "M06",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:09:52.206709+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 7778,
+  "answer": "{\"godina\": 2025, \"doi\": null}",
+  "finish": "stop",
+  "inp": 119,
+  "out": 323,
+  "usd": 0.00019992000000000002
+}

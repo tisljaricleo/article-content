@@ -1,0 +1,19 @@
+{
+  "label": "C038",
+  "code": "M06",
+  "task": "L4",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B074",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "162f5adb911f35c508b9adb8e48aa8eb0a70436ad916d27e065bcaab1343e9da",
+  "limit": 8192,
+  "utc": "2026-12-14T17:14:49.617093+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 31018,
+  "answer": "{\"put\":[\"B\",\"F\"],\"eur\":8,\"dolazak\":\"09:10\"}",
+  "finish": "stop",
+  "inp": 398,
+  "out": 2150,
+  "usd": 0.0012676800000000002
+}

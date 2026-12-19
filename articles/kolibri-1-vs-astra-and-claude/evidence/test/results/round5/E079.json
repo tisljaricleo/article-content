@@ -1,0 +1,22 @@
+{
+  "label": "E079",
+  "code": "R01",
+  "task": "D4",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "52c81f272c3b7e2273cf1ee8b3c8a76282db5c02defc373af91d764a7615c10e",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:10.898727+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3005,
+  "answer": "X: 5.100 € + 3.900 € = 9.000 €; dvije ponude zbog potvrđene hitnosti [B], pisano odobrenje uprave [A] i obvezna usporedna tablica [A]. Budući da je hitna procjena dosegnula 9.000 €, [D] isključuje [C], ali zadržava [B].\nY: 4.700 € + 4.000 € = 8.700 €; tri ponude i obvezna usporedna tablica [A]. Budući da je procjena najmanje 8.000 €, ali strogo manja od 10.000 €, [C] zamjenjuje pisano odobrenje uprave iz [A] potpisom voditelja projekta.",
+  "finish": "stop",
+  "inp": 378,
+  "out": 178,
+  "usd": 0.010144,
+  "completed_utc": "2026-12-14T18:12:13.904256+00:00",
+  "response_sha256": "7281b01f7e817398cfa186a57ed66c85abaf82003b885483dcf6a86e513f719d",
+  "response_id_sha256": "56466cfc02f0b9b48f3634bf7f0214bc4e5eb55094aa1ffe4a6efd49a9bd554f",
+  "answer_sha256": "f265ddf39f2a314e8ed8722b3da115122027f2979b23d3f0d1f251fd34a33be4"
+}

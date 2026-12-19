@@ -1,0 +1,16 @@
+{
+  "label": "A177",
+  "code": "M02",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:11:30.434230+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 2177,
+  "answer": "**Istraživačko pitanje:** *Utječe li pilot-program trajanja tri tjedna na smanjenje razine buke u usporedbi s početnim stanjem?*\n\n**Usporedba:** *Mjerenje razine buke prije i nakon provedbe pilot-programa na istoj lokaciji, uz istu metodologiju i instrumente za procjenu.*",
+  "finish": "stop",
+  "inp": 86,
+  "out": 84,
+  "usd": 6.963000000000001e-05
+}

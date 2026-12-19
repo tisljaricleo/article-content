@@ -1,0 +1,22 @@
+{
+  "label": "E064",
+  "code": "M06",
+  "task": "L3",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "401864c83c23150f583ac4fd7962b6b32f811ea9fed6838458ae7da9e63516ce",
+  "limit": 8192,
+  "utc": "2026-12-14T18:08:22.841305+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 8369,
+  "answer": "{\"nakon_tri\":[\"25/58\",\"25/58\",\"4/29\"],\"crvena4\":\"38/87\",\"A_nakon4\":\"45/76\"}",
+  "finish": "stop",
+  "inp": 274,
+  "out": 1329,
+  "usd": 0.0007880800000000001,
+  "completed_utc": "2026-12-14T18:08:31.212311+00:00",
+  "response_sha256": "697a7a9afc2d74aaf603d12c947898dc7eb585b8f4819b980d0b8b2d74165cb9",
+  "response_id_sha256": "8451cf084aaf198b3cfc6675c94dcc691cccad2b79377a53817dd2dd03b74c0f",
+  "answer_sha256": "5ed1a6b6e6ee7d19206d5f46d24bb666659c701aa1f52c6e68496ed39fffcd66"
+}

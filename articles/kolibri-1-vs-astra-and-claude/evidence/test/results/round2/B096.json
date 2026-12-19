@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B096",
+  "task": "P4",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:56:09.534592+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1893,
+  "answer": "{\"k1\":[4,2,2],\"k2\":[3,2,1],\"zajedno_pct\":42.86}",
+  "finish": "stop",
+  "inp": 246,
+  "out": 33,
+  "usd": 0.003288
+}

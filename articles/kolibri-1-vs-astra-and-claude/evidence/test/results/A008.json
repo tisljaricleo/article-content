@@ -1,0 +1,16 @@
+{
+  "label": "A008",
+  "code": "M08",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T15:57:08.002736+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 4760,
+  "answer": "Poštovani, molim Vas da do 14. travnja u 12:00 pošaljete tablicu za ožujak. Bez nje nećemo moći završiti izvješće u zadanom roku. Ako datum nije izvediv, obavijestite me odmah danas. Hvala.",
+  "finish": "stop",
+  "inp": 142,
+  "out": 75,
+  "usd": 0.00033544
+}

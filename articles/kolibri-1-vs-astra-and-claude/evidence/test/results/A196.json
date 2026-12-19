@@ -1,0 +1,16 @@
+{
+  "label": "A196",
+  "code": "M05",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:13:25.720422+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 4856,
+  "answer": "\n\n{\"iznos\":-10,\"promjena_pct\":-4}",
+  "finish": "stop",
+  "inp": 118,
+  "out": 481,
+  "usd": 0.00042323512
+}

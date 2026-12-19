@@ -1,0 +1,19 @@
+{
+  "label": "C009",
+  "code": "M06",
+  "task": "H5",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B018",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "b463505a48088abbeed1a0d229113b0b77d1e5c3bd641bb69e4ef355be227416",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:07.429386+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 7349,
+  "answer": "Approved: €38 refund. The trip moved 95 minutes, over 90, so the operator-change rule overrides the promotional no-refund condition. Notice was Tuesday 15:00; you applied Wednesday 14:50, with 10 minutes left in the 24-hour window. Refund is fare only: €38; the €3 fee is not refunded.",
+  "finish": "stop",
+  "inp": 176,
+  "out": 663,
+  "usd": 0.00039944000000000004
+}

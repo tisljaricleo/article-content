@@ -1,0 +1,16 @@
+{
+  "label": "A277",
+  "code": "M04",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:19:34.972978+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1522,
+  "answer": "Na osnovu zadatih podataka, nakon preskakanja vrijednosti `NA` i zadržavanja `0`, ukupni broj putnika po liniji je:\n\n- **A**: 12 + 5 = **17**\n- **B**: 8 (jer je `NA` preskočen)\n- **C**: 0\n\nJSON objekt koji odgovara ovom rezultatima je:\n\n```json\n{\n  \"A\": 17,\n  \"B\": 8,\n  \"C\": 0\n}\n```",
+  "finish": "stop",
+  "inp": 91,
+  "out": 115,
+  "usd": 3.3990000000000005e-05
+}

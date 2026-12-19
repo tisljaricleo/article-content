@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B032",
+  "task": "D3",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:49:17.790823+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1001,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 380,
+  "out": 29,
+  "usd": 0.0042
+}

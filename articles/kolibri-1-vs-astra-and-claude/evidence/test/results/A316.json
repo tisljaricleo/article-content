@@ -1,0 +1,16 @@
+{
+  "label": "A316",
+  "code": "M05",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:22:18.272139+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2202,
+  "answer": "\n\n{\"total_minutes\":180,\"minutes_per_trip\":18}",
+  "finish": "stop",
+  "inp": 100,
+  "out": 173,
+  "usd": 0.00017588992000000002
+}

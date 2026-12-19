@@ -1,0 +1,16 @@
+{
+  "label": "A057",
+  "code": "M01",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:01:11.204357+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 3966,
+  "answer": "We need a valid form before paying you back. Approval isn't guaranteed.",
+  "finish": "stop",
+  "inp": 49,
+  "out": 387,
+  "usd": 0.0009317
+}

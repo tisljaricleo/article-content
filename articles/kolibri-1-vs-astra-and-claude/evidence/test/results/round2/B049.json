@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B049",
+  "task": "I3",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:50:56.210389+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 9981,
+  "answer": "Tim A: laki 90%, teški 30%, ukupno 42%. Tim B: laki 80%, teški 20%, ukupno 68%. Po sirovim podacima vodi B. Pri zajedničkoj strukturi 50/50 očekivano: A 60%, B 50%, pa standardizirano vodi A. Razlog je različita struktura predmeta: A je imao više teških, B više lakih (Simpsonov paradoks). To ne dokazuje da je tim uzrok razlike; razlika može biti posljedica težine zadataka, tj. zbunjujući čimbenik.",
+  "finish": "stop",
+  "inp": 180,
+  "out": 743,
+  "usd": 0.0018549299999999999
+}

@@ -1,0 +1,19 @@
+{
+  "label": "D038",
+  "code": "R01",
+  "task": "L4",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B076",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "5547b1b753d46a07426e12188e2da44cb262dbc08d5884a5e1c11cc5e9dfe34e",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:14.317650+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1891,
+  "answer": "{\"put\":[\"B\",\"F\"],\"eur\":8,\"dolazak\":\"09:10\"}",
+  "finish": "stop",
+  "inp": 342,
+  "out": 40,
+  "usd": 0.004336
+}

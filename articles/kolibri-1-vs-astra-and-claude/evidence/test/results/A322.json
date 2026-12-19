@@ -1,0 +1,16 @@
+{
+  "label": "A322",
+  "code": "M01",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:22:44.534314+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 2419,
+  "answer": "{\n  \"total_minutes\": 180,\n  \"minutes_per_trip\": 18\n}",
+  "finish": "stop",
+  "inp": 68,
+  "out": 237,
+  "usd": 0.0005998300000000001
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E097",
+  "code": "R02",
+  "task": "H5",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "1e532fe983d9e57ae5dd30c8768247a897d6d574a56ba75392e22022caa8515c",
+  "limit": 8192,
+  "utc": "2026-12-14T18:15:57.803972+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 10212,
+  "answer": "Your two cancelled sale fares qualify for a refund: the carrier's delay was exactly 75 minutes, which overrides the non-refundable rule. The binding deadline was Wednesday 10:15 (12 hours after notification), earlier than the 10:25 departure; your 10:09 request arrived 6 minutes before it.\n\nPer cancelled traveller: €42 fare − €10 coupon share = €32 net; 80% = €25.60, capped at €25; plus €6 seat reservation = €31.\n\nTotal refund: €62. The €9 booking fee remains non-refundable, and the third traveller's booking is unchanged.",
+  "finish": "stop",
+  "inp": 312,
+  "out": 1191,
+  "usd": 0.050136,
+  "completed_utc": "2026-12-14T18:16:08.018051+00:00",
+  "response_sha256": "426f0785d7dc267e339dac8a5ab17ee1aa5f6001e4ba61af0d27ec358fdf0cf7",
+  "response_id_sha256": "84f64296e424b2d3ee107dd033af9b2e1dcb0cdc8a401ce1a2047b85cbbdbd8d",
+  "answer_sha256": "f30cac368657fab9d34e3bf7932a4855fef63276cc057ace95f3b28c3d359854"
+}

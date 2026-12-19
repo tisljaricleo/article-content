@@ -1,0 +1,16 @@
+{
+  "label": "A348",
+  "code": "M02",
+  "task": "K2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:24:20.072784+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 804,
+  "answer": "```sum(xs) / len(xs) if xs else None```",
+  "finish": "stop",
+  "inp": 84,
+  "out": 16,
+  "usd": 2.4420000000000003e-05
+}

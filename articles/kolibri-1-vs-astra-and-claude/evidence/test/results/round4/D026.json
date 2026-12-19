@@ -1,0 +1,19 @@
+{
+  "label": "D026",
+  "code": "R01",
+  "task": "I3",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B052",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "36e3dc47aa0d4361f2c9c81eba6579de6483c2b35112a38a9116c34e409cc829",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:31.619113+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3455,
+  "answer": "| Stopa uspjeha | Tim A | Tim B |\n|---|---:|---:|\n| Ukupna (sirova) | 42 % | 68 % |\n| Laki predmeti | 90 % | 80 % |\n| Teški predmeti | 30 % | 20 % |\n| Standardizirana (50 : 50) | 60 % | 50 % |\n\n**Po sirovim podacima vodi tim B, a nakon standardizacije tim A.**\n\nTim B ima veći udio lakih predmeta (80 % naspram 20 %), iako je tim A uspješniji u obje kategorije. To je Simpsonov paradoks.\n\nStandardizacija uklanja utjecaj različite strukture težine, ali ne dokazuje uzročnost jer mogu postojati drugi čimbenici koji utječu na uspjeh.",
+  "finish": "stop",
+  "inp": 163,
+  "out": 194,
+  "usd": 0.009064
+}

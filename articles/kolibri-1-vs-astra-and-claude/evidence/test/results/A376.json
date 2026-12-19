@@ -1,0 +1,16 @@
+{
+  "label": "A376",
+  "code": "M02",
+  "task": "K4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:26:02.859299+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 968,
+  "answer": "```json\n[3, 4, 3]\n```",
+  "finish": "stop",
+  "inp": 72,
+  "out": 14,
+  "usd": 2.112e-05
+}

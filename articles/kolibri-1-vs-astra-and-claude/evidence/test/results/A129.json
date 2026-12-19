@@ -1,0 +1,16 @@
+{
+  "label": "A129",
+  "code": "M01",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:06:52.303741+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 1981,
+  "answer": "{\"room\": 7, \"seats\": null}",
+  "finish": "stop",
+  "inp": 86,
+  "out": 113,
+  "usd": 0.00032725
+}

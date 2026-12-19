@@ -1,0 +1,16 @@
+{
+  "label": "A168",
+  "code": "M04",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:11:03.169046+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1178,
+  "answer": "**Studija A:** 80% (8/10) zadovoljnih.\n**Studija B:** 65% (130/200) zadovoljnih.\n\n**Korisnija je Studija A** – veća preciznost (manja uzorak, većina zadovoljna), dok B ima veću reprezentativnost ali nižu stopu. Razlog: **manja varijabilnost** u malom uzorku.",
+  "finish": "stop",
+  "inp": 106,
+  "out": 106,
+  "usd": 3.498000000000001e-05
+}

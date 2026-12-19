@@ -1,0 +1,16 @@
+{
+  "label": "A190",
+  "code": "M04",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:12:43.632556+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1170,
+  "answer": "The claim is misleading. Only **80% of respondents** supported the proposal, not all residents. The key limitation is the **small, non-random sample size (100/500)**—results may not reflect the broader population.",
+  "finish": "stop",
+  "inp": 60,
+  "out": 52,
+  "usd": 1.848e-05
+}

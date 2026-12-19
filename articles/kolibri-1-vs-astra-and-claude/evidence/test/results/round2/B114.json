@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B114",
+  "task": "K4",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:58:13.632538+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 17873,
+  "answer": "[[2,12,5,3],[3,10,null,1],[4,12,5,2],[5,3,null,3],[7,5,7,2]]",
+  "finish": "stop",
+  "inp": 235,
+  "out": 809,
+  "usd": 0.0004906400000000001
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A159",
+  "code": "R02",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:10:06.950746+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1728,
+  "answer": "Korisnija je studija B.\n\n- Studija A: 8/10 = 80 %\n- Studija B: 130/200 = 65 %\n\nRazlog: B ima nasumičan i znatno veći uzorak, pa je reprezentativnija. A je mala i pristrana zbog samoodabira sudionika.",
+  "finish": "stop",
+  "inp": 146,
+  "out": 104,
+  "usd": 0.005328
+}

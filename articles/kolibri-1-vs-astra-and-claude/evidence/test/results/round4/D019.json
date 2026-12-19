@@ -1,0 +1,19 @@
+{
+  "label": "D019",
+  "code": "R01",
+  "task": "D5",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B038",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "3f680fd5a80aa04825110808d5a6ddfaf36051dd752e26c388fc062694717a0f",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:43.378944+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1723,
+  "answer": "{\"region\":\"EU\",\"retries\":3,\"logging\":true,\"timeout_s\":null}",
+  "finish": "stop",
+  "inp": 193,
+  "out": 23,
+  "usd": 0.002464
+}

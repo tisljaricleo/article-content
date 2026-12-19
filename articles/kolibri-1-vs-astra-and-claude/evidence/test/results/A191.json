@@ -1,0 +1,16 @@
+{
+  "label": "A191",
+  "code": "M03",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:12:45.165976+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1224,
+  "answer": "The press release is **misleading**. Only **80% of respondents** (100 surveyed) supported the proposal—not all 500 residents. **Key limitation**: **small, non-random sample** may not represent the full population.",
+  "finish": "stop",
+  "inp": 60,
+  "out": 52,
+  "usd": 2.464e-05
+}

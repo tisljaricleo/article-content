@@ -1,0 +1,16 @@
+{
+  "label": "A211",
+  "code": "M09",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:14:32.317664+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3079,
+  "answer": "{\n  \"imeni\": [\"Ana\", \"Cvita\", \"Borna\", \"Dino\"]\n}",
+  "finish": "stop",
+  "inp": 117,
+  "out": 24,
+  "usd": 1.65e-05
+}

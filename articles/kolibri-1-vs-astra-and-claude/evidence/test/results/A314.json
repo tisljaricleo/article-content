@@ -1,0 +1,16 @@
+{
+  "label": "A314",
+  "code": "M06",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:22:14.421732+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 934,
+  "answer": "{\"total_minutes\":180,\"minutes_per_trip\":18}",
+  "finish": "stop",
+  "inp": 84,
+  "out": 143,
+  "usd": 9.352000000000001e-05
+}

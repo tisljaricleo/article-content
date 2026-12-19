@@ -1,0 +1,16 @@
+{
+  "label": "A220",
+  "code": "M04",
+  "task": "L2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:15:26.092647+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 925,
+  "answer": "```json\n[\"Ana\", \"Borna\", \"Cvita\", \"Dino\"]\n```",
+  "finish": "stop",
+  "inp": 59,
+  "out": 21,
+  "usd": 1.32e-05
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C010",
+  "code": "M01",
+  "task": "H5",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B020",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "18e292fd1807ea6dc045e6bfb59c86fb658cf552c14fdbf9bfdb141c054d80b5",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:15.037490+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6105,
+  "answer": "Approved. The 95-minute operator change triggers the 24-hour override. You applied 23 hours 50 minutes after the Tuesday 15:00 notice, leaving 10 minutes. Refund is €38 (fare only, excluding the €3 service fee).",
+  "finish": "stop",
+  "inp": 161,
+  "out": 679,
+  "usd": 0.00169246
+}

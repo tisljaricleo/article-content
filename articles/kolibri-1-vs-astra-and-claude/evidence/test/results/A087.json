@@ -1,0 +1,16 @@
+{
+  "label": "A087",
+  "code": "M06",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:03:28.601956+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 29099,
+  "answer": "Verzija B smanjuje najviše prijava po timu s 12 na 8 i pomiče rok s 1. na 8. lipnja, dok prijava ostaje besplatna.",
+  "finish": "stop",
+  "inp": 126,
+  "out": 309,
+  "usd": 0.0001932
+}

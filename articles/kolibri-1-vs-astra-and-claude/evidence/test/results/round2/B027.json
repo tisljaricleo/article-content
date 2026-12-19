@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B027",
+  "task": "D2",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:49:03.021245+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1678,
+  "answer": "Dora | šalje provjeren popis | ponedjeljak do 12 sati\nLuka | traži pisanu suglasnost za objavu karte | ponedjeljak do 16 sati\nLuka | objavljuje kartu | tek nakon dobivene pisane suglasnosti (prvotni termin utorak u 9 sati odgođen)",
+  "finish": "stop",
+  "inp": 361,
+  "out": 118,
+  "usd": 0.007608
+}

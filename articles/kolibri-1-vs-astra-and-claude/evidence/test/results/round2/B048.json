@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B048",
+  "task": "I2",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:50:53.875079+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2073,
+  "answer": "[\"NE\",\"DA\",\"?\",\"DA\",\"NE\",\"?\"]",
+  "finish": "stop",
+  "inp": 298,
+  "out": 17,
+  "usd": 0.003064
+}

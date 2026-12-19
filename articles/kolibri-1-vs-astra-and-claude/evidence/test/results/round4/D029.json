@@ -1,0 +1,19 @@
+{
+  "label": "D029",
+  "code": "R01",
+  "task": "I5",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B057",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "40a7706094ecd2f58a9d4f3962cbb3822cecdc366809b5bea1f80164ae187b66",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:43.427114+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3686,
+  "answer": "**Holm-adjusted primary findings:** Only B and D survive.\n\n| Order | Endpoint | p-value | Threshold | Decision |\n|---|---|---:|---:|---|\n| 1 | B | 0.009 | 0.0125 | Reject |\n| 2 | D | 0.016 | 0.01667 | Reject |\n| 3 | A | 0.030 | 0.0250 | Fail; stop |\n| 4 | C | 0.041 | 0.0500 | Not rejected |\n\nThe unplanned subgroup (p=0.002) is exploratory, not confirmatory, owing to potential multiplicity and selective analysis.\n\nDifferential dropout (25% versus 5%) raises substantial attrition-bias concerns, potentially undermining treatment estimates. Sensitivity analyses are warranted.",
+  "finish": "stop",
+  "inp": 174,
+  "out": 179,
+  "usd": 0.008552
+}

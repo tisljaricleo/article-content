@@ -1,0 +1,19 @@
+{
+  "label": "D027",
+  "code": "R01",
+  "task": "I4",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B053",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "b5a0c636b261f896c5b5f9255a6945de9d4925d0af51be4e030559a14d6be98b",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:35.334083+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3500,
+  "answer": "Jedinica randomizacije je vozač. Nasumično podijeliti 120 vozača u dvije skupine po 60. Prva skupina prolazi obuku odmah, a kontrolna nakon završetka zajedničkog četverotjednog razdoblja praćenja. Raspored linija ostaje nepromijenjen. Ishod je udio polazaka kod kojih stvarno vrijeme polaska premašuje planirano za više od pet minuta. Primijeniti logistički mješoviti model sa slučajnim učinkom vozača zbog ponovljenih mjerenja te fiksnim učincima skupine, linije, datuma i početka smjene. Analizirati prema načelu namjere liječenja (ITT): vozači koji izostanu s obuke ostaju u izvorno dodijeljenoj skupini.",
+  "finish": "stop",
+  "inp": 220,
+  "out": 192,
+  "usd": 0.00944
+}

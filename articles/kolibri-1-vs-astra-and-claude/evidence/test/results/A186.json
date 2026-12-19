@@ -1,0 +1,16 @@
+{
+  "label": "A186",
+  "code": "M09",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:12:31.831032+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3669,
+  "answer": "The claim that \"80% of all residents support it\" is misleading. Only 16% of invitees responded (80/500), and within that subset, only 80% (or 80/100) supported the proposal. However, the original figure is based on invitees, not all residents, creating a significant sampling bias. The key limitation is assuming the response rate among all residents would be comparable to those invited.",
+  "finish": "stop",
+  "inp": 118,
+  "out": 97,
+  "usd": 3.1200000000000006e-05
+}

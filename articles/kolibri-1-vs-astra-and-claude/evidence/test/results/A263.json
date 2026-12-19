@@ -1,0 +1,16 @@
+{
+  "label": "A263",
+  "code": "M04",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T08:56:09.095380+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 723,
+  "answer": "```json\n{\n  \"travanj_pct\": 5,\n  \"svibanj_pct\": 8,\n  \"razlika_pb\": 3\n}\n```",
+  "finish": "stop",
+  "inp": 94,
+  "out": 40,
+  "usd": 2.2110000000000003e-05
+}

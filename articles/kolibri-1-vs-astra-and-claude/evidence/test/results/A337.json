@@ -1,0 +1,16 @@
+{
+  "label": "A337",
+  "code": "M02",
+  "task": "K1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:23:49.472457+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1360,
+  "answer": "```python\ndef pozitivni(xs):\n    return sum(x for x in xs if x is not None and x > 0)\n```",
+  "finish": "stop",
+  "inp": 84,
+  "out": 30,
+  "usd": 3.3660000000000006e-05
+}

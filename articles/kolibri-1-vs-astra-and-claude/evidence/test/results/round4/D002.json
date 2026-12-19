@@ -1,0 +1,19 @@
+{
+  "label": "D002",
+  "code": "R01",
+  "task": "H1",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B004",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "bbc187a98fe32f72247bfd036f0534ce5fb93580c4bc053e96906425a08eabe8",
+  "limit": 8192,
+  "utc": "2026-12-14T17:29:55.122415+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2179,
+  "answer": "Predmet: Ispravak jutrošnje obavijesti o prijavama\nIspričavamo se zbog pogrešne obavijesti. Prijave su zaprimljene, a odluke o prihvaćanju još nisu donesene. Nitko ne treba ponovno slati obrazac. Samo oni koji nisu dobili potvrdu trebaju do 18. lipnja u 14 sati poslati broj prijave na prijave@primjer.test, bez priloga.",
+  "finish": "stop",
+  "inp": 160,
+  "out": 106,
+  "usd": 0.00552
+}

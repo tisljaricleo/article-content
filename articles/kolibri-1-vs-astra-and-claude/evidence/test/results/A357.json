@@ -1,0 +1,16 @@
+{
+  "label": "A357",
+  "code": "M01",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:24:38.193358+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 2135,
+  "answer": "```sql\nSELECT route, COUNT(*) AS n\nFROM trips\nWHERE delay_min > 5\nGROUP BY route\nHAVING COUNT(*) >= 2\nORDER BY n DESC, route ASC\nLIMIT 7;\n```",
+  "finish": "stop",
+  "inp": 93,
+  "out": 152,
+  "usd": 0.00042273
+}

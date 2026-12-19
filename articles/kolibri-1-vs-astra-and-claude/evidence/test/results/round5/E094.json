@@ -1,0 +1,22 @@
+{
+  "label": "E094",
+  "code": "M06",
+  "task": "K4",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "e11e1c5abea47bf89b5832a83dedfc017545cc9fa8aca86d0aa4b26e2a75058d",
+  "limit": 8192,
+  "utc": "2026-12-14T18:15:00.087721+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 33847,
+  "answer": "[[1,6,-9,2,2],[3,10,6,2,1],[4,-2,null,2,4],[5,3,3,2,3],[6,null,-9,1,3],[8,9,2,1,1],[9,2,null,2,2]]",
+  "finish": "stop",
+  "inp": 322,
+  "out": 4236,
+  "usd": 0.00242368,
+  "completed_utc": "2026-12-14T18:15:33.937231+00:00",
+  "response_sha256": "caa3a8317928f2512f158ccc1b6347208c20be50f76311236efdff262e43db8d",
+  "response_id_sha256": "d0a31048d3c203227e895dac7fd6f779dcb6fea155a1c6764acfb60d86a42bf4",
+  "answer_sha256": "76bf5f55098d21b54a01f314ae6a115ad48c543b66ab7e71118a31fbc378ed8c"
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E020",
+  "code": "M01",
+  "task": "P1",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "cb88e7a506e0f2a81d3ec315f43683c996bd7e47f38f5d7c61160a5917b586ee",
+  "limit": 8192,
+  "utc": "2026-12-14T17:53:13.335541+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 14393,
+  "answer": "{\"bruto\":{\"X\":1501,\"Y\":900,\"Z\":1100},\"popust\":{\"a\":33,\"b\":34,\"c\":34,\"e\":0,\"f\":92,\"g\":9,\"h\":0},\"neto\":{\"A\":1166,\"B\":557,\"C\":1576},\"ukupno\":3299}",
+  "finish": "stop",
+  "inp": 364,
+  "out": 1786,
+  "usd": 0.00440594,
+  "completed_utc": "2026-12-14T17:53:27.729397+00:00",
+  "response_sha256": "1de84be3970ee42143bffc184951ecded2ce1b45d9ced887ae920337dd8f70a8",
+  "response_id_sha256": "73f7e2064589788c6c44b48f345aa76115131fe1e8a65ced4729573e26c3e837",
+  "answer_sha256": "f98557fd0070b878ecfcae30f93041bcf5e272d7a7b16ec939edb909359d31bf"
+}

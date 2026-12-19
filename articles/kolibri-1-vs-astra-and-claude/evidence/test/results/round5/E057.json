@@ -1,0 +1,22 @@
+{
+  "label": "E057",
+  "code": "M06",
+  "task": "I3",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "d6f0b30d6a52ccaeb550623f96af49dd7e217fa1e299b9798c9d452c123c645f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:06:41.466071+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 24770,
+  "answer": "Učinci: A1=(38−50)−[((36−40)+(26−30))/2]=−8. A2=(36−50)−(24−30)=−8. B2=(25−36)−(24−26)=−9. Prosjek=(−8−8−9)/3=−8,33.\n\nKontrole: A1: B,C (0→1); A2:C (0→2); B2:C (1→2). B nije kontrola za A u 2. jer mjera u B počinje početkom 2, pa do kraja intervala nije neizložen.\n\nPretpostavke: paralelni trendovi bez mjere i odsutnost anticipacije/spillovera. Trend prije A ne može se provjeriti jer ima samo jedno razdoblje prije mjere (0), a trend traži barem dva.",
+  "finish": "stop",
+  "inp": 326,
+  "out": 3053,
+  "usd": 0.0017618400000000002,
+  "completed_utc": "2026-12-14T18:07:06.237822+00:00",
+  "response_sha256": "386cbbcdfd538d0b8fa34da04b10ccb6e23daaaa152cb22a572d2a0e7064491e",
+  "response_id_sha256": "039061307e2f6fa4809a98414c621d583c2414d8ea2e3b354557ee820ad178e1",
+  "answer_sha256": "6eede69e2bdcd1af91c6a27bae70b9e240f288c4cac4cf9922a633cae246f201"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A257",
+  "code": "M10",
+  "task": "L5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:19:00.870880+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4865,
+  "answer": "Total balls = 3 red + 2 blue = 5 balls.\n\nTotal ways to draw two = C(5,2) = 10.\n\nNumber of ways where the colours differ: that is, one red and one blue. = C(3,1) * C(2,1) = 3 * 2 = 6.\n\nProbability = 6/10 = 3/5.\n\nAnswer: 3/5. (Which is already reduced.)\n\nSo the final answer is 3/5.</think>3/5",
+  "finish": "stop",
+  "inp": 1084,
+  "out": 127,
+  "usd": 0.0004844
+}

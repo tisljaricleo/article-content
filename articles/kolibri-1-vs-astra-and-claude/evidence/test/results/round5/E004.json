@@ -1,0 +1,22 @@
+{
+  "label": "E004",
+  "code": "M01",
+  "task": "H1",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "a80719fa234350727fb663874d6706020ac59182b936219bd17624fce979ba12",
+  "limit": 8192,
+  "utc": "2026-12-14T17:46:32.628119+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 14972,
+  "answer": "Ispravak — postojeće prijave vrijede, ponovna prijava nije potrebna\n- Potvrda primitka nije potvrda upisa; bez potvrde do četvrtka 12. lipnja u 16 sati pošaljite samo šifru prijave na provjera@primjer.test.\n- Iznimka: predaje na šalteru 10. lipnja nakon 15 sati ured će sam provjeriti i bez potvrde; točno u 15 sati ne ulazi u iznimku.\n- Ne šaljite novu prijavu ni priloge; jutarnja uputa o ponovnoj prijavi do petka se povlači.",
+  "finish": "stop",
+  "inp": 255,
+  "out": 1227,
+  "usd": 0.0030307199999999998,
+  "completed_utc": "2026-12-14T17:46:47.601806+00:00",
+  "response_sha256": "813863f4f82b9d9ef3788d5170102dfe19507478547e03f4cbd2b8842018f343",
+  "response_id_sha256": "df3d738c223b39be268050a0c415fa25b8ce0522c9665c576ac2dbd726932319",
+  "answer_sha256": "7f2c14987c945779fd3f293898e4e95a1d6786b92e420e981b9bf081e2c1ec59"
+}

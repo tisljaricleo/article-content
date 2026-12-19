@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B110",
+  "task": "K3",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:57:47.361836+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2601,
+  "answer": "WITH latest AS (\n  SELECT DISTINCT ON (trip_id) route_id, service_day, cancelled, delay_min\n  FROM events\n  ORDER BY trip_id, rev DESC, event_id DESC\n)\nSELECT r.route_id,\n       COUNT(l.route_id) AS n,\n       COUNT(*) FILTER (WHERE l.delay_min > 5) AS late_n\nFROM routes r\nLEFT JOIN latest l\n  ON l.route_id = r.route_id\n AND l.service_day >= DATE '2026-06-01'\n AND l.service_day < DATE '2026-07-01'\n AND NOT l.cancelled\nGROUP BY r.route_id\nORDER BY late_n DESC, r.route_id ASC;",
+  "finish": "stop",
+  "inp": 403,
+  "out": 266,
+  "usd": 0.013864
+}

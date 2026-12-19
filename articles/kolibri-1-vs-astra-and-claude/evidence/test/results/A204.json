@@ -1,0 +1,16 @@
+{
+  "label": "A204",
+  "code": "M01",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:13:45.682219+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 2109,
+  "answer": "```json\n{\n  \"iznos\": 240,\n  \"promjena_pct\": -4\n}\n```",
+  "finish": "stop",
+  "inp": 74,
+  "out": 184,
+  "usd": 0.00048202000000000005
+}

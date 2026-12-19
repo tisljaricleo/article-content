@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B029",
+  "task": "D3",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:49:07.651256+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1497,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 255,
+  "out": 26,
+  "usd": 0.00308
+}

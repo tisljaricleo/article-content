@@ -1,0 +1,16 @@
+{
+  "label": "A009",
+  "code": "M01",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T15:57:13.122077+00:00",
+  "status": "LIMIT",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 10822,
+  "answer": "Poštovani, molim Vas da nam tablicu",
+  "finish": "length",
+  "inp": 95,
+  "out": 1024,
+  "usd": 0.00243859
+}

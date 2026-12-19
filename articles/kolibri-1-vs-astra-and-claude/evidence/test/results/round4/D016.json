@@ -1,0 +1,19 @@
+{
+  "label": "D016",
+  "code": "R02",
+  "task": "D3",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B032",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "1283a1fa06e5a20f0b72d79dbf4708346bd5c6a53ff7e314995a742761e791c0",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:35.607707+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1080,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 380,
+  "out": 29,
+  "usd": 0.0042
+}

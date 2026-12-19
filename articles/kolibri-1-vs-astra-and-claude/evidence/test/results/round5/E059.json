@@ -1,0 +1,22 @@
+{
+  "label": "E059",
+  "code": "R02",
+  "task": "I3",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "ded68126272ed66548c773ddb128f52ccb4c32aff635fdda867a63141996e379",
+  "limit": 8192,
+  "utc": "2026-12-14T18:07:10.745162+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4254,
+  "answer": "**Izračun (DiD s još neizloženim kontrolama)**\n\n- **A, razdoblje 1** (baza 0): A = 38−50 = −12. Kontrole B (−4) i C (−4), prosjek −4. Učinak: **−8**.\n- **A, razdoblje 2** (baza 0): A = 36−50 = −14. Kontrola samo C: 24−30 = −6. Učinak: **−8**.\n- **B, razdoblje 2** (baza 1): B = 25−36 = −11. Kontrola samo C: 24−26 = −2. Učinak: **−9**.\n\n**Prosjek:** (−8 −8 −9)/3 = **−8,33 minute**.\n\n**Zašto B nije kontrola za A u 2:** B je tada već izložen, pa njegova promjena sadrži vlastiti učinak mjere i iskrivila bi procjenu.\n\n**Pretpostavke:**\n1. Paralelni trendovi bez mjere.\n2. Nema anticipacije ni prelijevanja među naseljima.\n\n**Trend prije mjere za A:** postoji samo jedno razdoblje prije uvođenja (0), pa se prethodna promjena ne može izračunati.",
+  "finish": "stop",
+  "inp": 354,
+  "out": 411,
+  "usd": 0.019272,
+  "completed_utc": "2026-12-14T18:07:15.001601+00:00",
+  "response_sha256": "01941a4b27dfc526b4696b47648f53ab411e9325025d8db5365be3e1354d4907",
+  "response_id_sha256": "d615007527ad184bb88b49b09f7db9b4a7f400f803f711591bfa0c2b9bf43371",
+  "answer_sha256": "b734ec4ed1c52239575f1e564e26f216510a27d82add0aa0970a216ca032eecd"
+}

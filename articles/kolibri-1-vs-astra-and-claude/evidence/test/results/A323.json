@@ -1,0 +1,16 @@
+{
+  "label": "A323",
+  "code": "M10",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:22:47.309405+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3616,
+  "answer": "{\n  \"total_minutes\": 260,\n  \"minutes_per_trip\": 18\n}",
+  "finish": "stop",
+  "inp": 1112,
+  "out": 31,
+  "usd": 0.0004572
+}

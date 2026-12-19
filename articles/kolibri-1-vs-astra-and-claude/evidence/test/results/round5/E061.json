@@ -1,0 +1,22 @@
+{
+  "label": "E061",
+  "code": "M01",
+  "task": "L3",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "4cd63ba5863f99da717746f5f9db7b1163dfd8142ff3c1df3cad578ddc1310c7",
+  "limit": 8192,
+  "utc": "2026-12-14T18:07:37.332726+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 37326,
+  "answer": "{\"nakon_tri\": [\"25/58\", \"25/58\", \"4/29\"], \"crvena4\": \"38/87\", \"A_nakon4\": \"45/76\"}",
+  "finish": "stop",
+  "inp": 238,
+  "out": 4376,
+  "usd": 0.01029182,
+  "completed_utc": "2026-12-14T18:08:14.660335+00:00",
+  "response_sha256": "64310125e9708e6df067e90146075985708fcc8e6c5eabd543818245dfc68cd7",
+  "response_id_sha256": "12b01bd2b94951fba3f93cd8b68cb0c93e0a8a963edd5741174bc4c5ae389c54",
+  "answer_sha256": "c9ba4838c611b7c8a093939b1616cba8d548f6bd6c8c3672bf988e5d0a02440c"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A187",
+  "code": "M08",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:12:35.863619+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3174,
+  "answer": "Claim corrected: Only 80 of the 100 respondents supported the proposal—just 80% of those surveyed. Key limitation: Non-response bias—most residents (400) didn’t participate, so findings cannot represent all 500 residents.",
+  "finish": "stop",
+  "inp": 119,
+  "out": 57,
+  "usd": 0.00026401999999999996
+}

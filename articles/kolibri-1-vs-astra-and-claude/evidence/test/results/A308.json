@@ -1,0 +1,16 @@
+{
+  "label": "A308",
+  "code": "M05",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:21:34.170898+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2125,
+  "answer": "\n\nAritmetička sredina je (3+4+4+5+44)/5=12. Medijan je 4. Mediator bolje opisuje tipično čekanje jer je odoljan na izbrisni outlier 44. Sredina je zakršena nježom 44.\n</think>\n\nMedijan je 4, aritmetička sredina 12. Bolje opisuje čekanje **medijan**, jer je odoljan na outlier 44 (vremena upravo 4 minuta i na 3, 5). Sredina zato većo i može zabaviti.",
+  "finish": "stop",
+  "inp": 135,
+  "out": 169,
+  "usd": 0.00018716436
+}

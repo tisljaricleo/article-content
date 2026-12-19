@@ -1,0 +1,19 @@
+{
+  "label": "D031",
+  "code": "R01",
+  "task": "L1",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B063",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "4efb1a65b7a7d4cfa05c228a06656deadff5e208a487b3f9d70a28ec02aa2885",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:50.934765+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3016,
+  "answer": "[\"ECFDAB\",\"EDABCF\",\"EDABFC\",\"EFCDAB\"]",
+  "finish": "stop",
+  "inp": 157,
+  "out": 68,
+  "usd": 0.003976
+}

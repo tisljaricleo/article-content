@@ -1,0 +1,16 @@
+{
+  "label": "A083",
+  "code": "M08",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:02:49.385494+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3451,
+  "answer": "Verzija A dopušta do 12 prijava po timu do 1. lipnja uz besplatnu prijavu, dok verzija B ograničava na 8 prijava po timu do 8. lipnja; obje verzije navode da je prijava besplatna.",
+  "finish": "stop",
+  "inp": 154,
+  "out": 67,
+  "usd": 0.00032191999999999995
+}

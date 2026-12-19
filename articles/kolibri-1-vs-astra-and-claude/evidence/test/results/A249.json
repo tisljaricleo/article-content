@@ -1,0 +1,16 @@
+{
+  "label": "A249",
+  "code": "M07",
+  "task": "L5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "nextbit:eu/alia-salamandra:40b",
+  "utc": "2026-12-14T16:17:58.813117+00:00",
+  "status": "LIMIT",
+  "served": "nextbit:eu/alia-salamandra:40b",
+  "ms": 31900,
+  "answer": "The problem asks for the probability that two balls drawn without replacement from a box containing 3 red and 2 blue balls have different colors.\nThe total number of balls is 3 + 2 = 5.\nWe draw 2 balls without replacement.\nThe probability that the first ball is red: 3/5\nThe probability that the second ball is blue (different color): 2/4 = 1/2\nBy the Multiplication Rule of Probability:\nP(Different colors) = (3/5) * (2/4) = 6 / 20\n\nThe fraction 6/20 can be reduced.\nThe greatest common divisor of 6 and 20 is 2.\n6 / 20 = 3 / 10\n\nLet me double check.\nTotal balls: 3R, 2B.\nWays to draw 2 balls:\n- First red, then blue: 3 * 2 / 5 * 4 / 4 = 12 / 20\n- First blue, then red: 2 * 3 / 5 * 2 / 4 = 6 / 20\nTotal ways with different colors: 12 + 6 = 18 / 20 = 3 / 4.\nProbability of different colors = 3 / 4 = 6 / 8 = 3 / 8? Wait.\n6 / 20 = 3 / 10.\nLet's check again.\n3R, 2B.\nDifferent colors:\nR, B: 3C1 * 2C1 / 5C2 = 6 / 10.\nB, R: 2C1 * 3C1 / 5C2 = 6 / 10.\nTotal different colors = 6 / 10 + 6 / 10 = 12 / 10 = 6 / 5.\nSo probability = 6/5 / 5C2 = 1 / C2 = 1 / 10? No.\nProbability = (Total ways with different colors) / (Total ways to draw 2 balls) = (12/10) / (10/2) = 12/10 * 2/10 = 24 / 100 = 6/25.\nWait, initial calculation:\nFirst red, then blue: P(R,B) = (3/5)(2/4) = 6/20.\nFirst blue, then red: P(B,R) = (2/5)(3/4) = 6/20.\nTotal P(different) = 6/20 + 6/20 = 12/20 = 3/5.\nP(B) = 4/5.\nP(Different) = (3/5) / (4/5) = 3/4 = 75/100 = 3/8? No.\nP(Different) = (3/5)(2/5) + (2/5)(3/5) = 6/25 + 6/25 = 12/25 = 4/10 = 2/5? No.\nWait:\nP(R, B) = (3/5) * (2/4) = 6/20.\nP(B, R) = (2/5) * (3/4) = 6/20.\nP(different) = 12/20 = 3/5.\nIs 3/5 reduced? No, 3/5 is reduced. 3 and 5 share no common factors.\nWait, let me re-read the question. \"Give only the probability that the colours differ, as a reduced fraction a/b.\"\nDoesn't say to reduce it, just gives as a reduced fraction. But usually we reduce \"a/b\".\nIf we don't reduce it, it's 12/20.\nWait, 3/5 is the reduced fraction.\nLet me check the wording again. \"as a reduced fraction a/b\".\nI don't need to reduce it, but 3/5 is a reduced fraction.\nLet's write down the steps just in case.\nBall 1: Red = 3/5, Blue = 2/5.\nBall 2: Red = 2/4, Blue = 3/4.\nProbability of different colors = (3/5 * 2/4",
+  "finish": "length",
+  "inp": 45,
+  "out": 1024,
+  "usd": 0.0006279
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C028",
+  "code": "M01",
+  "task": "I4",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B056",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "f71a9030d40a7f08b490cd8d99534fa9bbdf036996a6a790aa6f11c1627b1909",
+  "limit": 8192,
+  "utc": "2026-12-14T17:13:06.005414+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 14379,
+  "answer": "Jedinica dodjele je vozač: 120 vozača nasumično 1:1 u intervencijsku i kontrolnu skupinu. Zajednički okvir: 8 tjedana, kontrolna skupina obuku dobiva nakon 4. tjedna (odgođena obuka). Ishod: udio polazaka s kašnjenjem >5 min po vozaču i tjednu. Analiza: mješoviti logistički/Poissonov model s nasumičnim efektom vozača te fiksnim efektima skupine, razdoblja i interakcije; ponovljena mjerenja unutar modela. Neodazvani na obuku ostaju u ITT analizi; per-protokol analiza isključuje samo nikad-pohađao.",
+  "finish": "stop",
+  "inp": 239,
+  "out": 1540,
+  "usd": 0.0037414300000000004
+}

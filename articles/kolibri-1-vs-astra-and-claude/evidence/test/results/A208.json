@@ -1,0 +1,16 @@
+{
+  "label": "A208",
+  "code": "M03",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:14:26.541903+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 868,
+  "answer": "```json\n{\n  \"iznos\": 240,\n  \"promjena_pct\": -16\n}\n```",
+  "finish": "stop",
+  "inp": 67,
+  "out": 28,
+  "usd": 2.09e-05
+}

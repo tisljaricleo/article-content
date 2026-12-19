@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B103",
+  "task": "K1",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:57:04.867894+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1514,
+  "answer": "def totals(rows):\n    best = {}\n    for i, rev, group, value in rows:\n        if i not in best or rev >= best[i][0]:\n            best[i] = (rev, group, value)\n    out = {}\n    for rev, group, value in best.values():\n        if value is not None:\n            out[group] = out.get(group, 0) + value\n    return out",
+  "finish": "stop",
+  "inp": 343,
+  "out": 114,
+  "usd": 0.007304
+}

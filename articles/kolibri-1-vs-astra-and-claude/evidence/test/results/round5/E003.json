@@ -1,0 +1,22 @@
+{
+  "label": "E003",
+  "code": "R02",
+  "task": "H1",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "7d7fc38cc2b553d1bef7fe673b817a833a04ba02f7402faf59444ebf53069a20",
+  "limit": 8192,
+  "utc": "2026-12-14T17:46:22.284887+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 10085,
+  "answer": "Ispravak — ponovna prijava nije potrebna\n\n- Povlačimo jutarnju uputu o ponovnoj prijavi do petka: postojeće prijave ostaju sačuvane, a potvrda primitka nije potvrda upisa.\n- Ako nemate potvrdu primitka, do četvrtka 12. lipnja u 16 sati pošaljite samo šifru prijave na provjera@primjer.test, bez nove prijave i priloga.\n- Iznimka: prijave predane na šalteru 10. lipnja nakon 15 sati ured provjerava sam, i bez potvrde; predaja točno u 15 sati nije iznimka.",
+  "finish": "stop",
+  "inp": 338,
+  "out": 1197,
+  "usd": 0.050584,
+  "completed_utc": "2026-12-14T17:46:32.370478+00:00",
+  "response_sha256": "fd7bef2e10a647d5a1eb3643162e518902713e0679a0fbbdd5e986ebe532da10",
+  "response_id_sha256": "7422b97863438206b4be65642039a2ebe82d0c138fc920ad80624e4afd5f4ede",
+  "answer_sha256": "ef45ab1d30d4d5e8af87e1635ff2d2817bb9b395adc3cac1505957f07164becb"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A251",
+  "code": "R01",
+  "task": "L5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:18:32.943241+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1169,
+  "answer": "3/5",
+  "finish": "stop",
+  "inp": 37,
+  "out": 7,
+  "usd": 0.000576
+}

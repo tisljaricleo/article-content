@@ -1,0 +1,19 @@
+{
+  "label": "D047",
+  "code": "R02",
+  "task": "P4",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B094",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "04019bc69f65d0e273c2e637ceeb0f80804ef17b8cb137c4210b566c9216ccc4",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:38.830104+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2877,
+  "answer": "Tjedan 1: A, B, C, D → kohorta 1 = {A,B,C,D}, veličina 4.\nTjedan 2: B, C, E, F, G → novi: E, F, G → kohorta 2 veličina 3.\nTjedan 3: A, C, F, H, G.\nTjedan 4: B, D, E, H.\n\nKohorta 1: nakon jednog tjedna (tjedan 2): B, C → 2. Nakon dva (tjedan 3): A, C → 2.\nKohorta 2: nakon jednog (tjedan 3): F, G → 2. Nakon dva (tjedan 4): E → 1.\n\nObjedinjeno: (2+1)/(4+3) = 3/7 = 42,86 %\n\n{\"k1\":[4,2,2],\"k2\":[3,2,1],\"zajedno_pct\":42.86}",
+  "finish": "stop",
+  "inp": 378,
+  "out": 293,
+  "usd": 0.014744
+}

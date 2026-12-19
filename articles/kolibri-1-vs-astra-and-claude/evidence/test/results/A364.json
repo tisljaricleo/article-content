@@ -1,0 +1,16 @@
+{
+  "label": "A364",
+  "code": "M09",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:25:32.010102+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 4265,
+  "answer": "Ova poglavica je iznimno komplicirana za rješenje klasičnim SQL-om iz više razloga, uključujući potrebu sortiranja i ograničenja broja redova.\nKoristit ćemo agregacijsku funkciju COUNT za precizno pretraživanje i IS NULL Browser za rješavanje problema.Odazivimo se SQL-u kroz dva koraka:\n\n1. Pokreni upitu za cijeli broj kašnjenja, ali isključujući redove s nulu kašnjenja (ako želite).\n2. Ako je broj kašnjenja minimalno 2, zaista uzmemo taj broj.\n\nPrimio nesmetan funkcionalni odgovor direktnog upitnika PostgreSQL-a:\n\n```sql\nSELECT \n    route\n    , COUNT(*) AS kašnjenja\nFROM \n    trips\nWHERE \n    delay_min > 5\nGROUP BY \n    route\nHAVING \n    COUNT(*) >= 2\nORDER BY \n    COUNT(*) DESC\n    , route ASC\nLIMIT 7;\n```\n\nTrenutno IMO posjedujemo SIPP kalkulator koristeći pronalazak kombinatorike kod frakcija sa sjajnim forumima na temu.<br  >\nEMOTICON PI:CYFERNICAMI .PODSUMOVALI SMO NAJNOVIJE MODELE, A ORIGINALEMU POSTU U DODATEKU CHANGELOG POTRAŽIMO RAZVOJENIKE ZA IZMJENE.",
+  "finish": "stop",
+  "inp": 140,
+  "out": 342,
+  "usd": 8.240000000000001e-05
+}

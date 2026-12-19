@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B018",
+  "task": "H5",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:48:12.348630+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 9080,
+  "answer": "You qualify for a €38 refund. The 95-minute operator change overrides the promotional no-refund rule for 24 hours; you applied 23 hours 50 minutes after notice, with 10 minutes left. The €3 service fee is not refunded.",
+  "finish": "stop",
+  "inp": 176,
+  "out": 405,
+  "usd": 0.00025496
+}

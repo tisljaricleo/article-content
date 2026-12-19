@@ -1,0 +1,16 @@
+{
+  "label": "A162",
+  "code": "M10",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:10:41.974768+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 5479,
+  "answer": "Studija B je korisnija, jer predstavlja reprezentativan uzorak od 200 korisnika, što bolje odražava zadovoljstvo svih korisnika. Stopa zadovoljstva je 130/200 = 65%, dok je u studiji A 8/10 = 80%, no manji uzorak (10 putnika) ima veliku izlaznu stupu.",
+  "finish": "stop",
+  "inp": 1182,
+  "out": 115,
+  "usd": 0.0005187999999999999
+}

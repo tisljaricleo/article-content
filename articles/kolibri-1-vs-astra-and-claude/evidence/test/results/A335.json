@@ -1,0 +1,16 @@
+{
+  "label": "A335",
+  "code": "M10",
+  "task": "K1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:23:45.046620+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2524,
+  "answer": "def pozitivni(xs):\n    return sum(x for x in xs if x is not None and x > 0)",
+  "finish": "stop",
+  "inp": 1139,
+  "out": 31,
+  "usd": 0.000468
+}

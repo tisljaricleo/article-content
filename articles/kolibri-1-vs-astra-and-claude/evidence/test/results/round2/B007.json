@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B007",
+  "task": "H2",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:46:44.613142+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 6048,
+  "answer": "Ana je rekla Ivi da ne zna jesu li zaprimljena sva tri izvješća, koja je poslala Iva i od kojih točno dva nisu potpisana. Iva će provjeriti je li ured već primio ta dva nepotpisana primjerka. Ured još ništa nije potvrdio.",
+  "finish": "stop",
+  "inp": 290,
+  "out": 584,
+  "usd": 0.02568
+}

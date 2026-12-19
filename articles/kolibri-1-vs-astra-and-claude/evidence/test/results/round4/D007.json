@@ -1,0 +1,19 @@
+{
+  "label": "D007",
+  "code": "R01",
+  "task": "H4",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B014",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "eccdbac6007844ce26243b4cf5d635f5e1b864dc074f4ea8b146b8fee40809bc",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:11.146146+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2957,
+  "answer": "- Broj pritužbi porastao je sa 120 na 144, odnosno za 20 %. Udio pritužbi u ukupnom broju vožnji pao je s 5 % (120 od 2.400) na 4 % (144 od 3.600), odnosno za 1 postotni bod ili relativno za 20 %.\n- Na temelju podataka iz samo dva razdoblja ne može se zaključiti da su nova pravila uzrokovala pad udjela pritužbi.",
+  "finish": "stop",
+  "inp": 157,
+  "out": 116,
+  "usd": 0.005896
+}

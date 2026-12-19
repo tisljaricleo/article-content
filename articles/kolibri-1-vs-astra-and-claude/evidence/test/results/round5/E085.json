@@ -1,0 +1,22 @@
+{
+  "label": "E085",
+  "code": "M06",
+  "task": "L4",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "caca6b1df78969f1d44d8b7827fe63acb7c2b5d60e138ebf2c1fb080f3ac6803",
+  "limit": 8192,
+  "utc": "2026-12-14T18:13:25.535419+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 12958,
+  "answer": "{\"red\":\"ADEFBGC\",\"kraj\":[6,24,31,8,15,18,26],\"cekanje\":46,\"najduze\":\"C\"}",
+  "finish": "stop",
+  "inp": 375,
+  "out": 1364,
+  "usd": 0.00082384,
+  "completed_utc": "2026-12-14T18:13:38.494832+00:00",
+  "response_sha256": "5f28bef0ed1de818059297a61305d6203140393355a0f31ada7375ce5a8f3fca",
+  "response_id_sha256": "5d4a39d2f39266ee70b4e9ea0199748ce13ca9ef86d9c10b5c873c8fdf97e80f",
+  "answer_sha256": "7c91b9c4127f930c0c0217e9a347ace10cedac291c6b39187699e91a5c6e5aa9"
+}

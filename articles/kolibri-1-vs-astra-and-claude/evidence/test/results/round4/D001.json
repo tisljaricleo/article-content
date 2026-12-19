@@ -1,0 +1,19 @@
+{
+  "label": "D001",
+  "code": "R02",
+  "task": "H1",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B003",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "8403fee3dcd05649bd52798044a7b409c5f4e2ffea2cac4945b38f9ed082efa7",
+  "limit": 8192,
+  "utc": "2026-12-14T17:29:48.662547+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 6204,
+  "answer": "Predmet: Ispravak: prijave nisu odbijene\nJutrošnja obavijest bila je pogrešna i ispričavamo se. Sve su prijave zaprimljene; odluke o prihvaćanju još nisu donesene. Nitko ne treba ponovno slati obrazac. Samo oni koji nisu dobili potvrdu trebaju do 18. lipnja u 14 sati poslati broj prijave na prijave@primjer.test, bez priloga.",
+  "finish": "stop",
+  "inp": 250,
+  "out": 698,
+  "usd": 0.02992
+}

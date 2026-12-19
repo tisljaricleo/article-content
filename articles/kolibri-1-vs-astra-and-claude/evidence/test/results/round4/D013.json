@@ -1,0 +1,19 @@
+{
+  "label": "D013",
+  "code": "R02",
+  "task": "D2",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B027",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "5aed5f48067998e9782f2028dda83954ea483b657515c7eb1dc4bb1a52b2830a",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:29.588877+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2011,
+  "answer": "Dora | šalje provjeren popis | ponedjeljak do 12 sati\nLuka | traži pisanu suglasnost za objavu karte | ponedjeljak do 16 sati\nLuka | objavljuje kartu | tek nakon dobivene pisane suglasnosti (prvotni termin utorak u 9 sati odgođen)",
+  "finish": "stop",
+  "inp": 361,
+  "out": 118,
+  "usd": 0.007608
+}

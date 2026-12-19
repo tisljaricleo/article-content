@@ -1,0 +1,22 @@
+{
+  "label": "E051",
+  "code": "M01",
+  "task": "H3",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "6c0ce6ab1d814162633f1a319109a4eb60f166e7f74e637cc2fdc35de90fd50e",
+  "limit": 8192,
+  "utc": "2026-12-14T18:05:02.847207+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 14996,
+  "answer": "Samo je unaprijed specificirana analiza uključivala svih 240 mjesta. Njezina prilagođena razlika u stopama pravovremene dostave (novo minus standardno) iznosila je −1,2 postotna boda (90-postotni interval pouzdanosti, od −2,9 do +0,5). Cijeli interval ležao je iznad neinferiornosne granice od −3,0 boda. Post hoc analiza isključujući 18 mjesta dala je −0,4 boda. Nijedna procjena sama po sebi ne dokazuje superiornost, a potonja ne može zamijeniti prethodnu.",
+  "finish": "stop",
+  "inp": 193,
+  "out": 1522,
+  "usd": 0.00366443,
+  "completed_utc": "2026-12-14T18:05:17.844441+00:00",
+  "response_sha256": "6d691f9e0c1837cdfecc4afadfe9a38e627c5fb6612441748290f08b075b5838",
+  "response_id_sha256": "3056b76ae68a1969efe838bcb86260bf7d94badd2be16e0992033de088950e5a",
+  "answer_sha256": "110e16e2dd8daa156233d6330f690c8b797395c8d5d12e3f8959417cd61cf4c9"
+}

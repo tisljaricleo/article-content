@@ -1,0 +1,16 @@
+{
+  "label": "A013",
+  "code": "M05",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T15:57:34.190319+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 8467,
+  "answer": "\n\nPoštovani, još čekamo tablicu za ožujak. Molim vas da je pošaljete do 14. travnja u 12 sati. Inače nećemo uspjeti završiti izvješće. Ako to nije moguće, molim vas da mi to danas objavite. Hvala.",
+  "finish": "stop",
+  "inp": 147,
+  "out": 848,
+  "usd": 0.0007210664399999999
+}

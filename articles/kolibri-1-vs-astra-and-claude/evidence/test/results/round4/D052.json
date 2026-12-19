@@ -1,0 +1,19 @@
+{
+  "label": "D052",
+  "code": "R01",
+  "task": "K1",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B104",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "e9b6f0b9480a315bd739388e23d033f312d337c75cd8eca8b705bdbdf108a967",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:51.107326+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2408,
+  "answer": "def totals(rows):\n    latest = {}\n    for key, rev, group, value in rows:\n        if key not in latest or rev >= latest[key][0]:\n            latest[key] = (rev, group, value)\n    result = {}\n    for rev, group, value in latest.values():\n        if value is not None:\n            result[group] = result.get(group, 0) + value\n    return result",
+  "finish": "stop",
+  "inp": 217,
+  "out": 90,
+  "usd": 0.005336
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B065",
+  "task": "L2",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:52:45.266854+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7147,
+  "answer": "{\"l10\":160,\"l16\":130,\"cilj\":\"08:22:48\"}",
+  "finish": "stop",
+  "inp": 223,
+  "out": 733,
+  "usd": 0.00186494
+}

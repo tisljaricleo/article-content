@@ -1,0 +1,19 @@
+{
+  "label": "C060",
+  "code": "M06",
+  "task": "K5",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B120",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "182c7ccac9e1028ed93238304826801f92bc4f7b4ac5ee6472afbf882fd7343b",
+  "limit": 8192,
+  "utc": "2026-12-14T17:20:40.573441+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 12117,
+  "answer": "function peak(events, width) {\n  if (events.length === 0) return [0, null];\n  const counts = new Map();\n  let left = 0, i = 0, max = 0, best = null, n = events.length;\n  while (i < n) {\n    const t = events[i][0];\n    while (left < i && events[left][0] <= t - width) {\n      const u = events[left][1];\n      const c = counts.get(u) - 1;\n      if (c === 0) counts.delete(u); else counts.set(u, c);\n      left++;\n    }\n    let j = i;\n    while (j < n && events[j][0] === t) {\n      const u = events[j][1];\n      counts.set(u, (counts.get(u) || 0) + 1);\n      j++;\n    }\n    if (counts.size > max) {\n      max = counts.size;\n      best = t;\n    }\n    i = j;\n  }\n  return [max, best];\n}",
+  "finish": "stop",
+  "inp": 181,
+  "out": 3085,
+  "usd": 0.0017565600000000001
+}

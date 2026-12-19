@@ -1,0 +1,19 @@
+{
+  "label": "C059",
+  "code": "M01",
+  "task": "K5",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B118",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "4eeed28944bf8c445602e6b8dd6b7fa65a9720464d06933ad3ab5ca5f785464f",
+  "limit": 8192,
+  "utc": "2026-12-14T17:19:43.158026+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 57161,
+  "answer": "function peak(events, width) {\n  const active = new Map(); let head = null, tail = null, max = 0, earliest = null, i = 0;\n  while (i < events.length) {\n    const t = events[i][0];\n    while (i < events.length && events[i][0] === t) {\n      const u = events[i][1]; let node = active.get(u);\n      if (node) { node.ts = t; if (node !== tail) { if (node.prev) node.prev.next = node.next; else head = node.next; if (node.next) node.next.prev = node.prev; node.prev = tail; node.next = null; if (tail) tail.next = node; else head = node; tail = node; } }\n      else { node = { user: u, ts: t, prev: tail, next: null }; if (tail) tail.next = node; else head = node; tail = node; active.set(u, node); }\n      i++;\n    }\n    while (head && head.ts <= t - width) { const node = head; head = node.next; if (head) head.prev = null; else tail = null; active.delete(node.user); }\n    if (active.size > max) { max = active.size; earliest = t; }\n  }\n  return [max, earliest];\n}",
+  "finish": "stop",
+  "inp": 165,
+  "out": 6068,
+  "usd": 0.01414413
+}

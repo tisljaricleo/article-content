@@ -1,0 +1,16 @@
+{
+  "label": "A125",
+  "code": "M06",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:06:47.807753+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 1213,
+  "answer": "{\"room\":7,\"seats\":null}",
+  "finish": "stop",
+  "inp": 101,
+  "out": 85,
+  "usd": 6.376e-05
+}

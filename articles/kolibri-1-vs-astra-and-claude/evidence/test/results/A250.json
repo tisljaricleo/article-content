@@ -1,0 +1,16 @@
+{
+  "label": "A250",
+  "code": "M05",
+  "task": "L5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:18:31.068157+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1516,
+  "answer": "\n\n3/5",
+  "finish": "stop",
+  "inp": 76,
+  "out": 89,
+  "usd": 0.00010058271999999999
+}

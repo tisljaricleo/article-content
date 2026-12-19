@@ -1,0 +1,16 @@
+{
+  "label": "A090",
+  "code": "M02",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:04:02.914831+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1112,
+  "answer": "Verzija A ima 12 prijava do 1. lipnja, a B ima 8 prijava do 8. lipnja, dok je prijava u obje verzije besplatna.",
+  "finish": "stop",
+  "inp": 107,
+  "out": 44,
+  "usd": 4.6695000000000006e-05
+}

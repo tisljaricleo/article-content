@@ -1,0 +1,16 @@
+{
+  "label": "A174",
+  "code": "M03",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:11:24.109058+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 2567,
+  "answer": "**Istraživačko pitanje:** *Kako utječe duljina izlaganja buci na razinu stresa i koncentracije kod pilota u usporedbi s kontrolnom skupinom koja nije izložena buci?*\n\n**Predložena usporedba:** Usporedba bi trebala uključiti dvije skupine – eksperimentalnu (piloti izloženi buci tri tjedna) i kontrolnu (piloti na istim uvjetima, ali bez izlaganja buci ili s minimalnom bukom), mjerene parametre kao što su razina kortizola u slini, rezultati testova koncentracije i subjektivni izvještaji o umornosti.",
+  "finish": "stop",
+  "inp": 74,
+  "out": 156,
+  "usd": 5.0600000000000003e-05
+}

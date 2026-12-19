@@ -1,0 +1,22 @@
+{
+  "label": "E040",
+  "code": "M01",
+  "task": "L2",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "180266253d9072eab86ce0b30e1621f0ed7b1b1f717a38668f41a68c08dd3cd2",
+  "limit": 8192,
+  "utc": "2026-12-14T18:00:47.364126+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 77366,
+  "answer": "{\n  \"broj\": 10,\n  \"fronta\": [\n    [\"C,E,I\", 9, 48],\n    [\"A,D,H\", 12, 43]\n  ],\n  \"bez_E\": [\"A,D,H\", 12, 43]\n}",
+  "finish": "stop",
+  "inp": 407,
+  "out": 7574,
+  "usd": 0.017809329999999998,
+  "completed_utc": "2026-12-14T18:02:04.731643+00:00",
+  "response_sha256": "9e94a21bbaf95408cb9085af451c9f0f8569cf63803bec714439b50514152c4d",
+  "response_id_sha256": "3ba907a18ebe9f7c4e5f6b3310ab6ae5d9c3c280e3634a549d0d3227db0f8f4e",
+  "answer_sha256": "fd1fcdefdef3a8b088a2172141450ff4a45591c32ba694f0869c683b28e5c1c5"
+}

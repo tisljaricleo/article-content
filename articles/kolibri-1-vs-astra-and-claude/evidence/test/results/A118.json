@@ -1,0 +1,16 @@
+{
+  "label": "A118",
+  "code": "M09",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:06:18.596998+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 2240,
+  "answer": "```json\n{\n  \"room\": \"7\",\n  \"seats\": null\n}\n```",
+  "finish": "stop",
+  "inp": 137,
+  "out": 21,
+  "usd": 1.79e-05
+}

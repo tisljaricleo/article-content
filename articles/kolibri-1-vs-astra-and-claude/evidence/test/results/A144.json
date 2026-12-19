@@ -1,0 +1,16 @@
+{
+  "label": "A144",
+  "code": "M03",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:09:10.965641+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 983,
+  "answer": "```json\n{\n  \"godina\": 2025,\n  \"doi\": null\n}\n```",
+  "finish": "stop",
+  "inp": 93,
+  "out": 24,
+  "usd": 2.574e-05
+}

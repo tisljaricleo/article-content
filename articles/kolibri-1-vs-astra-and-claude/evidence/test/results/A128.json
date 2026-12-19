@@ -1,0 +1,16 @@
+{
+  "label": "A128",
+  "code": "M04",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:06:50.995051+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 952,
+  "answer": "```json\n{\n  \"room\": 7,\n  \"seats\": null\n}\n```",
+  "finish": "stop",
+  "inp": 79,
+  "out": 21,
+  "usd": 1.65e-05
+}

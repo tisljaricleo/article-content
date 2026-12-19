@@ -1,0 +1,16 @@
+{
+  "label": "A241",
+  "code": "M04",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:17:09.672377+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 724,
+  "answer": "Najraniji mogući početak radionice je **10:00**.",
+  "finish": "stop",
+  "inp": 94,
+  "out": 19,
+  "usd": 1.8645000000000002e-05
+}

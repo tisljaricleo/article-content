@@ -1,0 +1,22 @@
+{
+  "label": "E100",
+  "code": "M06",
+  "task": "H5",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "ea65f58b0a99e802cfc28844c8c903a2976609cb07791b56083974b796b13b4b",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:22.116399+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 9927,
+  "answer": "Your two cancellations are eligible: the delay is 75 minutes, and your request at 10:09 was before both the revised departure (10:25) and the 12-hour deadline from notice (10:15), leaving 6 minutes. Each cancelled net fare is €42 − €10 coupon = €32; 80% is €25.60, capped at €25, plus €6 seat reservation, so €31 per traveller. Total refund €62. The €9 booking fee and the remaining traveller’s fare/coupon stay unchanged.",
+  "finish": "stop",
+  "inp": 227,
+  "out": 1255,
+  "usd": 0.0007391200000000001,
+  "completed_utc": "2026-12-14T18:16:32.045338+00:00",
+  "response_sha256": "59be734918d42bc702fa27a9f2cb72832341c37115203ca2b2380541d24cb12d",
+  "response_id_sha256": "e985ccbcddc254537f08604192e7acc31c882a8fb179e1efbb79f9b35fd8cf1f",
+  "answer_sha256": "2a86075886a7944842fd233fdb61e311d95fc68d6475d2c7a4a82a269b91ad69"
+}

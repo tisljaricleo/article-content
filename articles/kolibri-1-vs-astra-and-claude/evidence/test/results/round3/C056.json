@@ -1,0 +1,19 @@
+{
+  "label": "C056",
+  "code": "M01",
+  "task": "K3",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B112",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "d03f7353d8e408e25b6a355121b076539832bd9b1383b7e51d3c5320b993b9f0",
+  "limit": 8192,
+  "utc": "2026-12-14T17:18:41.119164+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 13930,
+  "answer": "WITH l AS (SELECT DISTINCT ON (trip_id) * FROM events ORDER BY trip_id, rev DESC, event_id DESC), f AS (SELECT route_id, COUNT(*) AS n, COUNT(*) FILTER (WHERE delay_min > 5) AS late_n FROM l WHERE NOT cancelled AND service_day >= DATE '2026-06-01' AND service_day < DATE '2026-07-01' GROUP BY route_id) SELECT r.route_id, COALESCE(f.n, 0) AS n, COALESCE(f.late_n, 0) AS late_n FROM routes r LEFT JOIN f ON f.route_id = r.route_id ORDER BY late_n DESC, r.route_id ASC;",
+  "finish": "stop",
+  "inp": 274,
+  "out": 1378,
+  "usd": 0.0033941600000000002
+}

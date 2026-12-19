@@ -1,0 +1,16 @@
+{
+  "label": "A101",
+  "code": "M02",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:04:34.428641+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 1557,
+  "answer": "Plaćate 55 EUR (25 × 2 EUR = 50 EUR + 4 EUR dostave) jer popust od 10 % ne vrijedi za hitne narudžbe, bez obzira na količinu. Dostava se obračunava po narudžbi, a ne po primjerku.",
+  "finish": "stop",
+  "inp": 116,
+  "out": 75,
+  "usd": 6.864000000000001e-05
+}

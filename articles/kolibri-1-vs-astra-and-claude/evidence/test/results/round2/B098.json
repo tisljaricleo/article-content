@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B098",
+  "task": "P5",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:56:19.309577+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3234,
+  "answer": "Clipped intervals (minutes from 09:00):\nA 0–20 (20), B 10–35 (25), C 30–50 (20), D 60–70 (10), E 65–95 (30), F 115–120 (5)\n\nSum = 110\n\nUnion: 0–50 (50), 60–95 (35), 115–120 (5) = 90\n\nOverlap: A∩B 10–20 (10), B∩C 30–35 (5), D∩E 65–70 (5) = 20 (no triple overlaps; check 110 − 90 = 20)\n\nUp: 120 − 90 = 30 min → 25%\n\nUp stretches: 50–60 (10), 95–115 (20) → longest 20\n\n```json\n{\"summed_min\": 110, \"down_min\": 90, \"overlap_min\": 20, \"up_pct\": 25, \"longest_up_min\": 20}\n```",
+  "finish": "stop",
+  "inp": 232,
+  "out": 281,
+  "usd": 0.013096
+}

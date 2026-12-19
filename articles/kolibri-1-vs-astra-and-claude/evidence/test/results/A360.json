@@ -1,0 +1,16 @@
+{
+  "label": "A360",
+  "code": "R01",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:25:19.047046+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1590,
+  "answer": "SELECT route, COUNT(*) AS n\nFROM trips\nWHERE delay_min > 5\nGROUP BY route\nHAVING COUNT(*) >= 2\nORDER BY n DESC, route ASC;",
+  "finish": "stop",
+  "inp": 81,
+  "out": 42,
+  "usd": 0.002328
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E106",
+  "code": "M06",
+  "task": "I5",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "d0e100fb54bc26f0b05c2afddcc463f1edfef15562b28674953778a605531b6f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:17:05.932657+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 9699,
+  "answer": "Valid: primary claim fails because the time lower bound is exactly 3.000, not strictly above 3. Secondary outcomes are descriptive only; no confirmatory secondary conclusions. Counterfactual under slide’s “at least”: primary passes; Holm ordered thresholds/decisions: B .012 vs .0167 pass; A .018 vs .025 pass; C .030 vs .05 pass—all significant. The unplanned subgroup p=.001 cannot rescue the primary claim: rescue requires primary success first; subgroup is unplanned and outside the prespecified testing hierarchy.",
+  "finish": "stop",
+  "inp": 229,
+  "out": 800,
+  "usd": 0.00048464000000000005,
+  "completed_utc": "2026-12-14T18:17:15.634101+00:00",
+  "response_sha256": "baafe2ab6551591bc96a1bcffd0bb0d8e4105de1a14f5d4d66657e2ec99deb83",
+  "response_id_sha256": "8f08a5d6e43b2d8ea9515866fe8bef13e14fd52ccf305ca109de190586a12ff7",
+  "answer_sha256": "9bceeae5bb85abd8a8a5a62f841e09b123e798f8a4f56e85504411d1e8a12f32"
+}

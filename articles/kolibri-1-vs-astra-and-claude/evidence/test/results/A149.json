@@ -1,0 +1,16 @@
+{
+  "label": "A149",
+  "code": "M08",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:09:35.113488+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2617,
+  "answer": "{\n  \"godina\": 2025,\n  \"doi\": null\n}",
+  "finish": "stop",
+  "inp": 152,
+  "out": 20,
+  "usd": 0.00018303999999999998
+}

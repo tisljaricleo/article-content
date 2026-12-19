@@ -1,0 +1,16 @@
+{
+  "label": "A270",
+  "code": "M10",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T08:56:38.369038+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 1478,
+  "answer": "{\n  \"travanj_pct\": 5,\n  \"svibanj_pct\": 8,\n  \"razlika_pb\": 3\n}",
+  "finish": "stop",
+  "inp": 1156,
+  "out": 41,
+  "usd": 0.00047880000000000004
+}

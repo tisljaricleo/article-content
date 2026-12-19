@@ -1,0 +1,22 @@
+{
+  "label": "E063",
+  "code": "R01",
+  "task": "L3",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "1503ccd3e0e319260570a70f728c6a5008b1e88b913fe4537f9668e974f2dec7",
+  "limit": 8192,
+  "utc": "2026-12-14T18:08:19.764993+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2815,
+  "answer": "{\"nakon_tri\":[\"25/58\",\"25/58\",\"4/29\"],\"crvena4\":\"38/87\",\"A_nakon4\":\"45/76\"}",
+  "finish": "stop",
+  "inp": 221,
+  "out": 108,
+  "usd": 0.006088,
+  "completed_utc": "2026-12-14T18:08:22.582304+00:00",
+  "response_sha256": "6b239a8f2f782dd1c066a7473f03f9bf7f5ad87a6c3b7c22759372edfe201787",
+  "response_id_sha256": "fcfb2227d3597c0999da3b637ef2a60eaebf2bfd1ddc54b901bc792003951be4",
+  "answer_sha256": "5ed1a6b6e6ee7d19206d5f46d24bb666659c701aa1f52c6e68496ed39fffcd66"
+}

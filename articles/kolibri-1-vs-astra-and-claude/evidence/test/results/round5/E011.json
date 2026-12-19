@@ -1,0 +1,22 @@
+{
+  "label": "E011",
+  "code": "R01",
+  "task": "I1",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "e4b8e4feb0b7f9a942a4c2d4454a747d1839df283f8b381e0a4177c3a0fcac69",
+  "limit": 8192,
+  "utc": "2026-12-14T17:48:30.598946+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 3475,
+  "answer": "Prema [A], među praćenima:\n- Novo: 144/180 = 80 %.\n- Staro: 126/150 = 84 %.\n- Razlika: −4 postotna boda.\n\nPrema [A] i [B], najuže moguće granice razlike za cijele skupine jesu **od −16 do +19 postotnih bodova**:\n- Minimum: (144 − 176)/200 = −16 %; nitko od nestalih u novoj, svih 50 u staroj uspije.\n- Maksimum: (164 − 126)/200 = +19 %; svih 20 u novoj, nitko u staroj uspije.\n\nAko u novoj uspije 10 nestalih, u staroj mora uspjeti **najmanje 29** (155 > 154).\n\nSmjer razlike za sve **nije poznat**.",
+  "finish": "stop",
+  "inp": 226,
+  "out": 194,
+  "usd": 0.009568,
+  "completed_utc": "2026-12-14T17:48:34.075460+00:00",
+  "response_sha256": "66585f868163fa7317e8792b80ffb12b651a28a3d7e27c721748e4280c5a40ee",
+  "response_id_sha256": "bca4d82823d9da906d2200ce4a0dfe238795692eb2c27b15967d5f2f89693999",
+  "answer_sha256": "43c766ee185e03fc873a911041d4d0e0d7d554370769a359e9df1c321affa312"
+}

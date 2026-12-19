@@ -1,0 +1,19 @@
+{
+  "label": "D057",
+  "code": "R02",
+  "task": "K4",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B113",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "f35cb6ef29e9357cd272db8b25d0a54944d718d826b1e9091209da6833aeeeca",
+  "limit": 8192,
+  "utc": "2026-12-14T17:33:05.259157+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4159,
+  "answer": "Particija a: redoslijed v DESC NULLS LAST: 5 (id1), 5 (id3), 2 (id4), NULL (id2).\nZadani okvir RANGE UNBOUNDED PRECEDING do CURRENT ROW uključuje vršnjake:\n- id1, id3: running = 10, pos 1\n- id4: running = 12, pos 2\n- id2: running = 12 (NULL se ignorira), pos 3\n\nLAG po id: id1 → null, id2 → 5, id3 → NULL (v od id2), id4 → 5.\n\nParticija b: redoslijed: 7 (id6), 3 (id7), NULL (id5).\n- id6: running 7, pos 1\n- id7: running 10, pos 2\n- id5: running 10, pos 3\n\nLAG po id: id5 → null, id6 → NULL, id7 → 7.\n\nFiltar isključuje id 1 i 6 (nakon izračuna prozorskih funkcija).\n\n```json\n[[2,12,5,3],[3,10,null,1],[4,12,5,2],[5,10,null,3],[7,10,7,2]]\n```",
+  "finish": "stop",
+  "inp": 361,
+  "out": 380,
+  "usd": 0.018088
+}

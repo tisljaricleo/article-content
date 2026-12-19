@@ -1,0 +1,22 @@
+{
+  "label": "E017",
+  "code": "R02",
+  "task": "P1",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "0a9e0d0a18fd40c5acaaa9ae5d252dca224eb329f8eedcd7c80d38b5f5e60d7e",
+  "limit": 8192,
+  "utc": "2026-12-14T17:52:40.540309+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 6969,
+  "answer": "```json\n{\n  \"bruto\": {\"X\": 1501, \"Y\": 900, \"Z\": 1100},\n  \"popust\": {\"a\": 33, \"b\": 34, \"c\": 34, \"e\": 0, \"f\": 92, \"g\": 9, \"h\": 0},\n  \"neto\": {\"A\": 1166, \"B\": 557, \"C\": 1576},\n  \"ukupno\": 3299\n}\n```",
+  "finish": "stop",
+  "inp": 472,
+  "out": 709,
+  "usd": 0.032136,
+  "completed_utc": "2026-12-14T17:52:47.510992+00:00",
+  "response_sha256": "6c72dc3a8f8502b0df5ad829d309cf336c183ed289ef7fdfddeefe5caca8951c",
+  "response_id_sha256": "046becc7f70b0560077596de139540a8d6e253a643bbac49cd71eb344be54846",
+  "answer_sha256": "2311c8cd859e8ea6c7c2698eba6f408e21aa00265fbc90b0e11e4a4eea17ac37"
+}

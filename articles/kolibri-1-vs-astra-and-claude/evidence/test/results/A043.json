@@ -1,0 +1,16 @@
+{
+  "label": "A043",
+  "code": "M03",
+  "task": "H4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:00:18.418182+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 914,
+  "answer": "Razlika nije bila statistički značajna. To ne isključuje mogućnost umjerene učinkovitosti, osobito u manjim gradovima.",
+  "finish": "stop",
+  "inp": 48,
+  "out": 35,
+  "usd": 1.826e-05
+}

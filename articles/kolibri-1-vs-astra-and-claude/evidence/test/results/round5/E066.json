@@ -1,0 +1,22 @@
+{
+  "label": "E066",
+  "code": "M01",
+  "task": "P3",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "b36a75844adbe216f1e78dad92099e588fce0378ef4ea006f6830345a7f6fc8b",
+  "limit": 8192,
+  "utc": "2026-12-14T18:08:34.824527+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 21330,
+  "answer": "{\"stvarni\": [19, 15, 11], \"F1\": [\"8/11\", \"2/3\", \"10/19\"], \"makro_pct\": 64.01, \"mikro_pct\": 66.67, \"ponderirani_pct\": 65.79}",
+  "finish": "stop",
+  "inp": 283,
+  "out": 2412,
+  "usd": 0.0057896300000000005,
+  "completed_utc": "2026-12-14T18:08:56.156406+00:00",
+  "response_sha256": "a426a4a16dbd3911cf64dcd003ca1a10fd85f3b38fb9cfa6586585a5a4abe378",
+  "response_id_sha256": "a6952adcdd4f62a27ed3cfc506c5622f468fca621b984f2b354575d3170c4bf2",
+  "answer_sha256": "66f93b4fe248387bebb73103a92045728086e5721a65a5a1c3fcad7bd327fa61"
+}

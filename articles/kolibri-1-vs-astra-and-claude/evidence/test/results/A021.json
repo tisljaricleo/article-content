@@ -1,0 +1,27 @@
+{
+  "label": "A021",
+  "code": "M11",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "black-forest-labs/flung-8b",
+  "utc": "2026-12-14T15:56:27.080178+00:00",
+  "answer": "Neznam da mo stiči na sastanak u Rijeci, ali bi smo se rado uključili online online",
+  "status": "OK",
+  "served": "black-forest-labs/flung-8b",
+  "inp": null,
+  "out": 31,
+  "usd": 0,
+  "finish": "stop",
+  "provider_seconds": 2.5,
+  "ms": 6398,
+  "settings": {
+    "steps": 64,
+    "stable_stop": 4,
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "max_new_tokens": 1024,
+    "seed": 1973,
+    "randomize_seed": false
+  },
+  "space_revision": "14ffc60d4ef5e424421c61ba199b5e7f950243b5"
+}

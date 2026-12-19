@@ -1,0 +1,16 @@
+{
+  "label": "A329",
+  "code": "M08",
+  "task": "K1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:23:00.676078+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2777,
+  "answer": "def pozitivni(xs): return sum(n for n in xs if n is not None and n > 0)",
+  "finish": "stop",
+  "inp": 131,
+  "out": 25,
+  "usd": 0.00018041999999999998
+}

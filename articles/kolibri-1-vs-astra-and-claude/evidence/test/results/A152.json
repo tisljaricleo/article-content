@@ -1,0 +1,16 @@
+{
+  "label": "A152",
+  "code": "M01",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:09:41.768383+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 3319,
+  "answer": "```json\n{\n  \"godina\": 2025,\n  \"doi\": null\n}\n```",
+  "finish": "stop",
+  "inp": 101,
+  "out": 182,
+  "usd": 0.00049819
+}

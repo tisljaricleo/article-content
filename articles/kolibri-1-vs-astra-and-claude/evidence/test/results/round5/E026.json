@@ -1,0 +1,22 @@
+{
+  "label": "E026",
+  "code": "M01",
+  "task": "H2",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "bee705fb18ad9e2d60a19c6765cc9e7fc76daff48bdbf580285f8eb5e276f07e",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:09.177441+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 6491,
+  "answer": "Službeno je potvrđeno da je Iva 8. svibnja od Ane primila tri potpisana nacrta i jedan nepotpisani prilog. Ana tvrdi da je 9. svibnja poslala ispravak samo drugog nacrta, dok Iva navodi da ga do podneva 10. svibnja nije primila. Neovisna provjera slanja i primitka još traje, pa se o tome još ne može donijeti konačan zaključak.",
+  "finish": "stop",
+  "inp": 243,
+  "out": 722,
+  "usd": 0.0018549299999999999,
+  "completed_utc": "2026-12-14T17:57:15.670678+00:00",
+  "response_sha256": "68cb14fc2923a4157406f516df52cc68450c5d2e3e12efbbe45a57cfeb36af39",
+  "response_id_sha256": "5691aa0e644ab9468fb0df88c432aa4524d287da4575cb71fe902818a412d05e",
+  "answer_sha256": "06c5d5a6a29833a3838a817cf24bc13d7f182e768f3e9d30044c748e79b01163"
+}

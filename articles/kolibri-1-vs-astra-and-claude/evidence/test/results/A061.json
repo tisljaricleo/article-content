@@ -1,0 +1,16 @@
+{
+  "label": "A061",
+  "code": "M10",
+  "task": "H5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:01:21.943412+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2420,
+  "answer": "You must submit the form correctly to get paid. There’s no guarantee you’ll be approved.",
+  "finish": "stop",
+  "inp": 1096,
+  "out": 22,
+  "usd": 0.00044720000000000003
+}

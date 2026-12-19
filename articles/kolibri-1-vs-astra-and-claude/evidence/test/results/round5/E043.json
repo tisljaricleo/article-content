@@ -1,0 +1,22 @@
+{
+  "label": "E043",
+  "code": "M01",
+  "task": "P2",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "06eea37bc2e27fc40b02dae74f2d5cee730c3a9440ffe6c9a7b25e19e2388eae",
+  "limit": 8192,
+  "utc": "2026-12-14T18:02:29.255029+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 21552,
+  "answer": "{\"razlike\": [null, 1, null, null, null, -4, 3, 6, 6, null, null, null], \"n\": 5, \"zbroj\": 12, \"medijan\": 3, \"niz_null\": 3}",
+  "finish": "stop",
+  "inp": 316,
+  "out": 2162,
+  "usd": 0.00523754,
+  "completed_utc": "2026-12-14T18:02:50.809019+00:00",
+  "response_sha256": "50e54755629a999b3f29004fe5e99d8bb6062013eacce8161cf199e2b47d6431",
+  "response_id_sha256": "fff5ca80e1a8ecf9793cd6c49bf78bde0c30e816e24e07253d0909109bfb2e46",
+  "answer_sha256": "f8e018d63fb9ee0c77b8fa717cd5007f914b40ba07e95171a15c3c500a348419"
+}

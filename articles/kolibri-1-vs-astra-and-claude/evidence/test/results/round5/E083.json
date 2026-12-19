@@ -1,0 +1,22 @@
+{
+  "label": "E083",
+  "code": "M01",
+  "task": "I4",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "38e967d8c7e5cff377b703626add4c542a3ecb8584a830faecff54ad5e593421",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:51.843792+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 20679,
+  "answer": "Tvrdnja je netočna. U X stopa pada s 90% na 85%, u Y s 40% na 35% (prema [A]); nijedna radionica nije poboljšana. Bez kontrolne skupine učinkovitost nije dokazana. Zajednička stopa raste s 50% na 75%. Rastav: učinak stopa pri starim ponderima = −5 pp (0,2×−5 + 0,8×−5), učinak pondera pri novim stopama = +30 pp. [B] je nepotpisan i prema [C] nevažeći. Izvori: [A], [B], [C].",
+  "finish": "stop",
+  "inp": 270,
+  "out": 2228,
+  "usd": 0.00535458,
+  "completed_utc": "2026-12-14T18:13:12.524842+00:00",
+  "response_sha256": "281bcec7849dca91d7dcce8fb4e44e942c71deee7329735824f499dff051f776",
+  "response_id_sha256": "97386e128dc9cde83990dcbef0589669a518b2edd25233da787043932fd8a6d4",
+  "answer_sha256": "0df774d4be7efe4cbb3dff73ee4e867290d0ac723203aede6ceae0f6054ae7e7"
+}

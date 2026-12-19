@@ -1,0 +1,16 @@
+{
+  "label": "A126",
+  "code": "R02",
+  "task": "D5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:06:49.379986+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1256,
+  "answer": "{\"room\": 7, \"seats\": null}",
+  "finish": "stop",
+  "inp": 108,
+  "out": 15,
+  "usd": 0.001464
+}

@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B101",
+  "task": "K1",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:56:28.146827+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 29394,
+  "answer": "def totals(rows):\n    best = {}\n    for id, rev, group, value in rows:\n        old = best.get(id)\n        if old is None or rev >= old[0]:\n            best[id] = (rev, group, value)\n    out = {}\n    for rev, group, value in best.values():\n        if value is not None:\n            out[group] = out.get(group, 0) + value\n    return out",
+  "finish": "stop",
+  "inp": 275,
+  "out": 842,
+  "usd": 0.00051552
+}

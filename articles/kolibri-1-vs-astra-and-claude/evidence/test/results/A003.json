@@ -1,0 +1,16 @@
+{
+  "label": "A003",
+  "code": "R02",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T15:56:22.431457+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2285,
+  "answer": "**Predmet:** Tablica za ožujak\n\nPoštovani,\n\njoš nismo zaprimili tablicu za ožujak. Molimo Vas da je pošaljete najkasnije do 14. travnja u 12 sati kako bismo na vrijeme završili izvješće. Ako to nije moguće, molimo Vas da nas obavijestite još danas.\n\nSrdačan pozdrav",
+  "finish": "stop",
+  "inp": 118,
+  "out": 134,
+  "usd": 0.006304
+}

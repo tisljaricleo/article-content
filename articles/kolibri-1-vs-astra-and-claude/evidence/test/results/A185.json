@@ -1,0 +1,16 @@
+{
+  "label": "A185",
+  "code": "M05",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:12:30.116204+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1350,
+  "answer": "\n\nThe survey found 80% of respondents support it, not all residents. Low response—only 100 of 500 responded—limits representativeness.",
+  "finish": "stop",
+  "inp": 102,
+  "out": 109,
+  "usd": 0.00012685368
+}

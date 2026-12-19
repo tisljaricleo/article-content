@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B059",
+  "task": "I5",
+  "code": "M01",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:52:03.883175+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7760,
+  "answer": "Sorted: B 0.00900, D 0.0160, A 0.0300, C 0.0410 vs Holm thresholds 0.0125, 0.0167, 0.0250, 0.0500. B and D are within their thresholds and reject; A 0.0300 > 0.0250 is the first failure, so testing stops and C is not rejected. Surviving primary findings: B and D only. The unplanned subgroup p=0.002 lacks multiplicity protection and is exploratory. Differential dropout (25% vs 5%) risks attrition bias and weakens causal inference.",
+  "finish": "stop",
+  "inp": 184,
+  "out": 939,
+  "usd": 0.00231077
+}

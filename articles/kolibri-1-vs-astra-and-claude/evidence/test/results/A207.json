@@ -1,0 +1,16 @@
+{
+  "label": "A207",
+  "code": "M06",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:14:24.391542+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 1787,
+  "answer": "{\"iznos\":240,\"promjena_pct\":-4}",
+  "finish": "stop",
+  "inp": 96,
+  "out": 138,
+  "usd": 9.264e-05
+}

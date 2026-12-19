@@ -1,0 +1,19 @@
+{
+  "label": "C041",
+  "code": "M01",
+  "task": "P1",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B081",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "dc250b7e3369b78fb99a0e6de00bf6acb737fa9eee74c5b3bc80272dae22b9d8",
+  "limit": 8192,
+  "utc": "2026-12-14T17:15:44.901441+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 10421,
+  "answer": "```json\n{\n  \"neto\": {\n    \"A\": 950,\n    \"B\": 900,\n    \"C\": 0\n  },\n  \"ukupno\": 1850,\n  \"broj\": 6\n}\n```",
+  "finish": "stop",
+  "inp": 296,
+  "out": 1182,
+  "usd": 0.0029583400000000003
+}

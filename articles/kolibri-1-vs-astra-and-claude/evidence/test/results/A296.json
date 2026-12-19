@@ -1,0 +1,16 @@
+{
+  "label": "A296",
+  "code": "M10",
+  "task": "P3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:20:58.812468+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4281,
+  "answer": "{\n  \"broj_id\": [\n    1,\n    2,\n    3\n  ],\n  \"zbroj\": [\n    8,\n    0,\n    6,\n    5,\n    4\n  ]\n}",
+  "finish": "stop",
+  "inp": 1140,
+  "out": 57,
+  "usd": 0.00047880000000000004
+}

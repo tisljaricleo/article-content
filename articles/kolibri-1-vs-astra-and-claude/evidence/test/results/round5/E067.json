@@ -1,0 +1,22 @@
+{
+  "label": "E067",
+  "code": "R02",
+  "task": "P3",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "85dd39425eafd668b1b3de21ae0922c2c8281d69d62aba1a17ab09f1fadd79cf",
+  "limit": 8192,
+  "utc": "2026-12-14T18:08:56.418353+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4875,
+  "answer": "```json\n{\n  \"stvarni\": [19, 15, 11],\n  \"F1\": [\"8/11\", \"2/3\", \"10/19\"],\n  \"makro_pct\": 64.01,\n  \"mikro_pct\": 66.67,\n  \"ponderirani_pct\": 65.79\n}\n```",
+  "finish": "stop",
+  "inp": 378,
+  "out": 490,
+  "usd": 0.022624,
+  "completed_utc": "2026-12-14T18:09:01.295120+00:00",
+  "response_sha256": "6d8f0b886fe04658f3df93f28d96c673a3e0a88b9cb81ad54fecc1342279da4b",
+  "response_id_sha256": "78c1c837510711ca59636bd20e317b5ea797cd87df908d99eab200d2f3ca4a8d",
+  "answer_sha256": "c3f5ed8e1495eaee0608223e0eaf0da6089ed4d6f2c8d67587cf5add3fa7e09f"
+}

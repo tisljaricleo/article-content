@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B030",
+  "task": "D3",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:49:09.412742+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2222,
+  "answer": "{\"noci\":[90,105,67],\"ukupno\":262,\"doplata\":62}",
+  "finish": "stop",
+  "inp": 328,
+  "out": 517,
+  "usd": 0.0003420000000000001
+}

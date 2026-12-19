@@ -1,0 +1,16 @@
+{
+  "label": "A014",
+  "code": "M04",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T15:57:43.018093+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 841,
+  "answer": "„Ne znam **dali** ću **moći** stići na sastanak u Rijeci, ali **bismo** se rado uključili online.“",
+  "finish": "stop",
+  "inp": 60,
+  "out": 37,
+  "usd": 1.6005000000000003e-05
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E101",
+  "code": "R01",
+  "task": "D5",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "db099815aa869c77328f98054be1f7293e4ac8355a74bee58a53d0eb6359224a",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:32.301093+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2533,
+  "answer": "{\n  \"live\": {\n    \"cache\": {\n      \"mode\": \"cold\",\n      \"ttl\": 30,\n      \"pin\": false\n    },\n    \"zones\": [\"c\"]\n  },\n  \"staging\": {\n    \"cache\": {\n      \"mode\": \"cold\",\n      \"pin\": false\n    },\n    \"zones\": [],\n    \"audit\": true\n  }\n}",
+  "finish": "stop",
+  "inp": 252,
+  "out": 86,
+  "usd": 0.005456,
+  "completed_utc": "2026-12-14T18:16:34.836599+00:00",
+  "response_sha256": "28e9909467d72d065865fd37cc1e489dd8efe4d6e03fb3d1fecc1cd25912a4a3",
+  "response_id_sha256": "78f82e1422e1ef948671d266bba3f0c75a50cf589121b3f4a046287dca0a0708",
+  "answer_sha256": "099a664d965b746d11b8bdb4170dae8bc3db391424d8dd469f2311df622201fd"
+}

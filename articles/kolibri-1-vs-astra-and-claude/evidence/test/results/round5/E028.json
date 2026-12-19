@@ -1,0 +1,22 @@
+{
+  "label": "E028",
+  "code": "R01",
+  "task": "H2",
+  "model": "openai/gpt-6.3-astra",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "f76627e59de56bac0729dd287f441850d48ea697e2950e8253846f7286e82f80",
+  "limit": 8192,
+  "utc": "2026-12-14T17:57:26.800989+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2696,
+  "answer": "Službeno je potvrđeno da je Iva 8. svibnja od Ane primila tri potpisana nacrta i jedan nepotpisani prilog. Ana tvrdi da je 9. svibnja poslala ispravak samo drugog nacrta, a Iva ne poriče slanje, ali navodi da taj ispravak nije primila do podneva 10. svibnja. Neovisna provjera slanja i primitka još traje pa se zasad ne može zaključiti je li ispravak poslan.",
+  "finish": "stop",
+  "inp": 216,
+  "out": 123,
+  "usd": 0.006648,
+  "completed_utc": "2026-12-14T17:57:29.498413+00:00",
+  "response_sha256": "15c9c7ecf39d1b138fc82567a71ed96efab7576095a565142f44146c275d5b83",
+  "response_id_sha256": "d7d05e418ee69cdf421502ae5388dd74a2e42f5d0add5e84184f9aca78519bc8",
+  "answer_sha256": "6bf87be679cf135904b393dc913ba3f42154f0a29b8cf31091b27b0ef8b75f67"
+}

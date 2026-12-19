@@ -1,0 +1,16 @@
+{
+  "label": "A007",
+  "code": "R01",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T15:57:05.442050+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2205,
+  "answer": "Poštovani,\n\nljubazno Vas molimo da nam tablicu za ožujak dostavite najkasnije do 14. travnja u 12 sati kako bismo pravodobno dovršili izvješće.\n\nAko niste u mogućnosti ispoštovati navedeni rok, molimo Vas da nas o tome obavijestite danas.\n\nSrdačan pozdrav",
+  "finish": "stop",
+  "inp": 81,
+  "out": 86,
+  "usd": 0.004088
+}

@@ -1,0 +1,19 @@
+{
+  "label": "C051",
+  "code": "M06",
+  "task": "K1",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B101",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "f26c35c8fb121c3a97e0894bf2197b337fd886477ef42250ec5b8bf9a901c6c9",
+  "limit": 8192,
+  "utc": "2026-12-14T17:17:10.235079+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 21680,
+  "answer": "def totals(rows):\n    best = {}\n    for i, r, g, v in rows:\n        if i not in best or r >= best[i][0]:\n            best[i] = (r, g, v)\n    out = {}\n    for r, g, v in best.values():\n        if v is not None:\n            out[g] = out.get(g, 0) + v\n    return out",
+  "finish": "stop",
+  "inp": 275,
+  "out": 840,
+  "usd": 0.0005144000000000001
+}

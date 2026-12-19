@@ -1,0 +1,16 @@
+{
+  "label": "A169",
+  "code": "M05",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:11:04.704753+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 2849,
+  "answer": "\n\nStopa A = 80 %, stopa B = 65 %. Stanovništvo A korisno. Studija B je korisnija jer je veća (200) i nasumično izabrana.",
+  "finish": "stop",
+  "inp": 174,
+  "out": 202,
+  "usd": 0.00022890792
+}

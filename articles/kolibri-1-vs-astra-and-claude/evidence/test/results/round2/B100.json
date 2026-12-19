@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B100",
+  "task": "P5",
+  "code": "R01",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:56:25.885256+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1999,
+  "answer": "{\"summed_min\":110,\"down_min\":90,\"overlap_min\":20,\"up_pct\":25,\"longest_up_min\":20}",
+  "finish": "stop",
+  "inp": 174,
+  "out": 70,
+  "usd": 0.004192
+}

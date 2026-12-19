@@ -1,0 +1,19 @@
+{
+  "label": "C017",
+  "code": "M06",
+  "task": "D4",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B035",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "048c8771d70065ff3a769ce30686e7ceb569e24a8714b9773ef22bc056c97806",
+  "limit": 8192,
+  "utc": "2026-12-14T17:10:19.882356+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 6738,
+  "answer": "Dani koji se broje: 3., 10., 11., 12. i 13. lipnja. 6. lipnja neradni je po [C]. Dopuna pauzira 4.–9. uključivo [B], pa se 4. ne broji, a nastavlja 10. Rok je peti radni dan, 13. 6. u 16:00 [A]. Predaja 13. 6. u 16:01 nije pravodobna.",
+  "finish": "stop",
+  "inp": 304,
+  "out": 909,
+  "usd": 0.0005576800000000001
+}

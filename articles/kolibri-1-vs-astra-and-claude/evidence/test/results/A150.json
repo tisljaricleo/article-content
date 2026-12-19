@@ -1,0 +1,16 @@
+{
+  "label": "A150",
+  "code": "M04",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:09:38.088589+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 712,
+  "answer": "```json\n{\n  \"godina\": 2025,\n  \"doi\": null\n}\n```",
+  "finish": "stop",
+  "inp": 93,
+  "out": 24,
+  "usd": 1.9305e-05
+}

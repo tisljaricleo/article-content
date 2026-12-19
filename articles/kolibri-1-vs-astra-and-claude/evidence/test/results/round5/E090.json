@@ -1,0 +1,22 @@
+{
+  "label": "E090",
+  "code": "R02",
+  "task": "P4",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "65fe475f3d9999f1de7edb8f753556b80803198945b1e594e0f7a104f8e8b070",
+  "limit": 8192,
+  "utc": "2026-12-14T18:14:29.679238+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5945,
+  "answer": "Izračun po korisnicima (reg = dan registracije):\n\nTjedan 1: prozor reg+7 do reg+13, podoban ako reg+13 ≤ 25 → reg ≤ 12.\nTjedan 2: prozor reg+14 do reg+20, podoban ako reg+20 ≤ 25 → reg ≤ 5.\n\n- A (1): T1 = 8–14 → aktivnost 8 → da. T2 = 15–21 → 15 → da.\n- B (2): T1 = 9–15 → 10, 13 → da. T2 = 16–22 → nema → ne.\n- C (4): T1 = 11–17 → 11, 17 → da. T2 = 18–24 → 18 → da.\n- D (7): T1 = 14–20 → 14 → da. T2 nije podoban.\n- E (8): T1 = 15–21 → 21 → da (9 i 14 su izvan prozora).\n- F (10): T1 = 17–23 → nema (16 i 24 izvan) → ne.\n- G (12): T1 = 19–25 → 19, 20 → da.\n- H (15): T1 = 22–28 → nije podoban (prozor završava nakon dana 25), iako se vratio dan 22.\n- I (18): nije podoban.\n\nTjedan 1: podobni A, B, C, D, E, F, G = 7; povratnici A, B, C, D, E, G = 6.\nTjedan 2: podobni A, B, C = 3; povratnici A, C = 2.\n\nSkupina s oba tjedna potpuno promatrana: A, B, C. U tjednu 1 vratili su se A, B, C (3); od njih u tjednu 2 A i C (2) → 2/3 = 66,67 %.\n\n```json\n{\n  \"t1\": [7, 6],\n  \"t2\": [3, 2],\n  \"oba\": [\"A\", \"C\"],\n  \"uvjetni_pct\": 66.67\n}\n```",
+  "finish": "stop",
+  "inp": 445,
+  "out": 652,
+  "usd": 0.02964,
+  "completed_utc": "2026-12-14T18:14:35.626441+00:00",
+  "response_sha256": "de3320f03ae644134ec0f45e01e93bf1f7a41f760d616cf96f3c54d9649df493",
+  "response_id_sha256": "434d2ca404768305872bfabdcb6a6f5a26d443a7a5d3823032b2be47506a067e",
+  "answer_sha256": "4361d4196cbd59c90e029cf21de92e4289621dda85c8c0e74d998ccf923e938d"
+}

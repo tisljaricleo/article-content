@@ -1,0 +1,22 @@
+{
+  "label": "E052",
+  "code": "R02",
+  "task": "H3",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "82a18192c4d70cccc4ad79012dedb1c61e0e4b48fd77e6264825251bf9a87153",
+  "limit": 8192,
+  "utc": "2026-12-14T18:05:18.101596+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3143,
+  "answer": "Samo je unaprijed specificirana analiza obuhvatila svih 240 lokacija. Njezina prilagođena razlika u stopama pravodobne isporuke (nova minus standardna) iznosila je −1,2 postotna boda (90-postotni interval pouzdanosti: od −2,9 do +0,5). Cijeli se interval nalazio iznad granice neinferiornosti od −3,0 boda. Post hoc analiza iz koje je isključeno 18 lokacija dala je −0,4 boda. Nijedna od tih procjena sama po sebi ne dokazuje superiornost, a potonja ne može zamijeniti prvu.",
+  "finish": "stop",
+  "inp": 281,
+  "out": 225,
+  "usd": 0.011248,
+  "completed_utc": "2026-12-14T18:05:21.246352+00:00",
+  "response_sha256": "4d0041590a349e83236a6527b6f1853beb1d13860c91bc3185bc2e66176c2811",
+  "response_id_sha256": "f2169bfadad5b0cf828c590f85ac46775fc55989c731d188f7e3f3df1c2e49da",
+  "answer_sha256": "bc6c6fd8128b257c8b8d408d58026c2bf433f8029d29203c230df9410a84fc39"
+}

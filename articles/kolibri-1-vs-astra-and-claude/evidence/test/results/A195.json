@@ -1,0 +1,16 @@
+{
+  "label": "A195",
+  "code": "M01",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:13:17.941366+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7414,
+  "answer": "The correct statistic is 80% of respondents, not all residents. The key limitation is the 20% response rate (100/500), introducing non-response bias and making generalization to all residents invalid.",
+  "finish": "stop",
+  "inp": 65,
+  "out": 751,
+  "usd": 0.0017848599999999999
+}

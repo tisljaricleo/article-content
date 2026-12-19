@@ -1,0 +1,22 @@
+{
+  "label": "E078",
+  "code": "R02",
+  "task": "D4",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "bf11c882bdcf50b4ee481f0cc1527037a4eafd82df1e653411233fbc2ea6042a",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:04.878594+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 5757,
+  "answer": "X: Zbroj je 9.000 €. Tablica je obvezna, a prag od 8.000 € je dosegnut pa treba odobrenje [A]. Zbog potvrđene hitnosti dovoljne su dvije ponude [B]. Budući da je projekt hitan s procjenom od najmanje 9.000 €, [D] isključuje [C], pa treba pisano odobrenje uprave.\n\nY: Zbroj je 8.700 €. Tablica je obvezna i trebaju tri ponude jer je prag dosegnut, a postupak redovan [A]. Umjesto odobrenja uprave treba potpis voditelja projekta jer je procjena manja od 10.000 € [C].",
+  "finish": "stop",
+  "inp": 543,
+  "out": 456,
+  "usd": 0.022584,
+  "completed_utc": "2026-12-14T18:12:10.637604+00:00",
+  "response_sha256": "1c311f5cc740c91c0bad9913a4598586346bbb2cf984409632fc5c93ed7bf0b6",
+  "response_id_sha256": "435a9aa89055e4a9615f56fc5dbf7d4cf42a9f898e47b0fcbfee9fda6dbec46b",
+  "answer_sha256": "e3164e76f8e9586a0e6a6497c21b2aeabb6dc2a9fcda4c4e3f71cb0142edd422"
+}

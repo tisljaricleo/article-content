@@ -1,0 +1,16 @@
+{
+  "label": "A031",
+  "code": "M01",
+  "task": "H3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T15:58:50.824323+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7308,
+  "answer": "**Informativan naslov:**\nBesplatni gradski bicikli dostupni vikendom u svibnju\n\n**Duhovit naslov:**\nVikendom bicikli bez novca – samo u svibnju!",
+  "finish": "stop",
+  "inp": 73,
+  "out": 815,
+  "usd": 0.0019388600000000001
+}

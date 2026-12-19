@@ -1,0 +1,16 @@
+{
+  "label": "A362",
+  "code": "M10",
+  "task": "K3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:25:20.994118+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 8147,
+  "answer": "Koristeći PostgreSQL, možeš istaknuti redove s brojem kašnjenja duljih od 5 minuta, a zatim grupirati i uračunati po rutama. Evo pitanja s uporabom `distinct on` i `group by`, s mogućnošću filtriranja po broju od najmanje dva takva kašnjenja:\n\n```sql\nSELECT route,\n       COUNT(DISTINCT case\n                        WHEN delay_min > 5\n                        THEN 1\n                     END) AS n\nFROM trips\nGROUP BY route\nHAVING (COUNT(DISTINCT case WHEN delay_min > 5 THEN 1 END) >= 2)\nORDER BY n DESC, route ASC\nLIMIT 7;\n```\n\nDa bi rezultat bio jasniji, `distinct` osigurava da se pri računanju ne prebrojavaju isti red čak i kada ima više kašnjenja na istoj ruti. Na taj način izračunamo pojavnicu kašnjenja većih od 5 minuta.\n\nAko je broj redova manji od 7, rezultat će imati manje redova od 7.",
+  "finish": "stop",
+  "inp": 1148,
+  "out": 325,
+  "usd": 0.0005892
+}

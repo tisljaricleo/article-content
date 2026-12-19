@@ -1,0 +1,16 @@
+{
+  "label": "A302",
+  "code": "M04",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:21:13.276959+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1580,
+  "answer": "**Aritmetička sredina** = (3 + 4 + 4 + 5 + 44) / 5 = **14,2 minuta**.\n**Medijan** = **4 minute** (srednja vrijednost).\n\n**Medijan bolje opisuje tipično čekanje** jer nije osjetljiv na ekstremnu vrijednost (44), dok sredina je zabludna zbog izvanrednog slučaja.",
+  "finish": "stop",
+  "inp": 75,
+  "out": 100,
+  "usd": 2.8875e-05
+}

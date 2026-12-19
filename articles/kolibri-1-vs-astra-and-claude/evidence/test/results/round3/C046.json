@@ -1,0 +1,19 @@
+{
+  "label": "C046",
+  "code": "M01",
+  "task": "P3",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B092",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "feeeb17ce7cc5005a0ff0d30a5c800dd0e998f42c7ebd01fa4eb03da4f5d8e02",
+  "limit": 8192,
+  "utc": "2026-12-14T17:16:27.226408+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 12946,
+  "answer": "{\"prag\":70,\"TP\":5,\"FP\":3,\"FN\":1,\"F1\":\"2/5, 6/11, 5/7, 12/17\"}",
+  "finish": "stop",
+  "inp": 230,
+  "out": 1255,
+  "usd": 0.00307615
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A022",
+  "code": "R02",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T15:58:31.781349+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1157,
+  "answer": "„Ne znam hoćemo li stići na sastanak u Rijeci, ali bismo se rado uključili online.”",
+  "finish": "stop",
+  "inp": 94,
+  "out": 42,
+  "usd": 0.002432
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A166",
+  "code": "R01",
+  "task": "I3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:10:58.819804+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2156,
+  "answer": "Studija A: 80 % zadovoljnih. Studija B: 65 % zadovoljnih. Korisnija je studija B jer ima veći, nasumično odabran uzorak, što smanjuje pristranost i omogućuje pouzdaniju procjenu zadovoljstva svih korisnika.",
+  "finish": "stop",
+  "inp": 91,
+  "out": 71,
+  "usd": 0.003568
+}

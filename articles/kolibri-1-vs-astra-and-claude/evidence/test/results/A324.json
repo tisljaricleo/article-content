@@ -1,0 +1,16 @@
+{
+  "label": "A324",
+  "code": "M08",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:22:51.284298+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2923,
+  "answer": "{\n  \"total_minutes\": 180,\n  \"minutes_per_trip\": 16.67\n}",
+  "finish": "stop",
+  "inp": 118,
+  "out": 28,
+  "usd": 0.00017852
+}

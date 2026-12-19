@@ -1,0 +1,16 @@
+{
+  "label": "A107",
+  "code": "R02",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:05:16.916059+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1228,
+  "answer": "Dizalo neće raditi od 2. do 4. svibnja između 9 i 13 sati, a 3. svibnja iznimno do 16 sati. Stubište ostaje otvoreno.",
+  "finish": "stop",
+  "inp": 126,
+  "out": 68,
+  "usd": 0.003728
+}

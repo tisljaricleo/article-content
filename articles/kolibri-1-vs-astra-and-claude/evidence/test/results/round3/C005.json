@@ -1,0 +1,19 @@
+{
+  "label": "C005",
+  "code": "M01",
+  "task": "H3",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B010",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "167359183825ea7e28bf365a70f7679a2f9ec2c2b53d59fdd342083144f54a25",
+  "limit": 8192,
+  "utc": "2026-12-14T17:08:20.736002+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 9131,
+  "answer": "Kraća čekanja bila su poželjnija. Prilagođena prosječna razlika (novo minus standardno) iznosila je −0,8 minuta (95% IP, −2,1 do +0,5). Gornja granica pala je ispod unaprijed zadane margine neinferiornosti od jedne minute. To potvrđuje neinferiornost, ali ne dokazuje superiornost.",
+  "finish": "stop",
+  "inp": 157,
+  "out": 1117,
+  "usd": 0.0027011599999999998
+}

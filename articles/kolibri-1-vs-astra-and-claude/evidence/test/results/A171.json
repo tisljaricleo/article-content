@@ -1,0 +1,16 @@
+{
+  "label": "A171",
+  "code": "M10",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:11:12.696063+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3969,
+  "answer": "Jedno istraživačko pitanje: „Je li smanjenje buke uzrokovano samim pilotom ili neovisnim vanjskim faktorom?” Za provjeru učinka, usporedite ishod pilota s kontrolnom skupinom koja nije bila podvrgnuta intervenciji, te provjerite jesu li na ishode utjecale druge promjenjive (npr. sezonske ili propusne vanjske smetnje).",
+  "finish": "stop",
+  "inp": 1139,
+  "out": 128,
+  "usd": 0.0005068
+}

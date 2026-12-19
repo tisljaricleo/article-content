@@ -1,0 +1,16 @@
+{
+  "label": "A275",
+  "code": "M07",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "nextbit:eu/alia-salamandra:40b",
+  "utc": "2026-12-14T16:19:16.296585+00:00",
+  "status": "OK",
+  "served": "nextbit:eu/alia-salamandra:40b",
+  "ms": 15548,
+  "answer": "1.  **Analiziraj zahtjev:**\n    *   Ulazni podaci: Parovi (linija, putnici) s vrijednostima `(A, 12)`, `(B, 8)`, `(A, 5)`, `(B, NA)`, `(C, 0)`.\n    *   Nalogi:\n        *   Preskoči NA i zadrži nule.\n        *   Vrati samo JSON object s ključevima A, B i C.\n    *   Izlaz: JSON objekt.\n\n2.  **Procesiraj ulazne podatke:**\n    *   (A, 12) -> Válido (12)\n    *   (B, 8) -> Válido (8)\n    *   (A, 5) -> Válido (5)\n    *   (B, NA) -> Válido (NA) -> Osnovna vrijednost NA ne bi trebala utjecati na brojanje plodova, ali u uputama kaže \"Preskoči NA i zadrži nule\". Pogledat ću što točno znači \"Preskoči NA i zadrži nule\". \"Preskoči\" obično znači NE računa. \"zadrži nule\" znači NE računa. Dakle, svi parovi s vrijednostma NA i 0 će biti odbačeni.\n    *   (C, 0) -> Válido (0)\n    *   Sve ostale kombinacije (komentarske vrijedosti ili linije koje nisu A, B, C?) također potonji ide \"Preskoči NA i zadrži nule\", pa se sve druge jedinice odbacuju.\n\n3.  **Sastavi izlazni JSON:**\n    *   Ključevi: A, B, C\n    *   Vrijednosti: A: 12, B: 8, C: 0\n\n4.  **Dojavi výsledky:**\n    *   Svi NA i 0 (izuzev linije C) su odbačeni.\n    *   Json: {\"A\": 12, \"B\": 8, \"C\": 0}\n\n5.  **Formatirati izlaz:**\n    *   Samo JSON objekt, kao što je zatraženo.\n</think>```json\n{\n  \"A\": 12,\n  \"B\": 8,\n  \"C\": 0\n}\n```",
+  "finish": "stop",
+  "inp": 89,
+  "out": 494,
+  "usd": 0.00032309999999999994
+}

@@ -1,0 +1,22 @@
+{
+  "label": "E099",
+  "code": "M01",
+  "task": "H5",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "c285a27bd84005a126f6b7f3d70cdbb36d3e0af33afbe155481d7240660abb68",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:11.809381+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 10042,
+  "answer": "Your request is eligible because the 75-minute delay overrides the non-refundable restriction. The binding deadline was Wednesday 10:15, twelve hours after Tuesday's 22:15 notice; your 10:09 request arrived six minutes before that cutoff and before the 10:25 departure. Per traveller, the net fare is €42 minus the €10 coupon share, equalling €32. Eighty percent of €32 is €25.60, capped at €25, plus the €6 seat reservation, totaling €31. For two travellers the refund is €62. The €9 booking fee remains non-refundable.",
+  "finish": "stop",
+  "inp": 212,
+  "out": 1163,
+  "usd": 0.0028497700000000006,
+  "completed_utc": "2026-12-14T18:16:21.853233+00:00",
+  "response_sha256": "9a3f025a38a4469e8c44dd212fa53c617140bee2308b23473fcac70d9cdc537b",
+  "response_id_sha256": "90c46b474aec45ad741ebd1a66d60694542b4e8fdab6a0d3a2ea6f4302c86e04",
+  "answer_sha256": "e295a8aa663a1b58fbcf7180b6b4ec4a9552ef8d86708a9c8d35d4b9ac1b8669"
+}

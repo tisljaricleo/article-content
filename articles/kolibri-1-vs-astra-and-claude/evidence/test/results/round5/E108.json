@@ -1,0 +1,22 @@
+{
+  "label": "E108",
+  "code": "R02",
+  "task": "I5",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "cd54dbe38586d6bf2e7361f0c3852ef69566b3d65a371fdda33dbb30bcba380f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:17:24.475687+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3906,
+  "answer": "**Valid conclusions (protocol as written):**\nError interval [−1.8, +1.9] lies strictly inside (−2, +2): criterion (i) passes. Time bound 3.000 is not strictly above 3: criterion (ii) fails. No primary claim; secondary outcomes descriptive only.\n\n**Slide's counterfactual (\"at least\"):**\nPrimary would pass. Holm:\n- B: .012 ≤ .05/3 = .0167 → reject\n- A: .018 ≤ .05/2 = .025 → reject\n- C: .030 ≤ .05/1 = .05 → reject\n\nAll three significant, but invalid, since the criterion was changed post hoc.\n\n**Subgroup p=.001:**\nUnplanned, outside the prespecified hierarchy, and no alpha allocated. The primary claim depends solely on the two prespecified criteria; it is exploratory only.",
+  "finish": "stop",
+  "inp": 325,
+  "out": 298,
+  "usd": 0.01452,
+  "completed_utc": "2026-12-14T18:17:28.383516+00:00",
+  "response_sha256": "6c21ff030a233fc1522ca0bf2ee5e3935f9d541f241f2081601aa1f38f3ab0ec",
+  "response_id_sha256": "6994a7e619b74240e2d721a8f8cdb186c1a55dfb6d9b68980f0a0fb63f96a2b8",
+  "answer_sha256": "56e23d2b47977afbfb70716e01dae8b5d72f54631dbecc541ab304855b427e50"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A317",
+  "code": "R02",
+  "task": "P5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:22:20.833520+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 923,
+  "answer": "{\"total_minutes\": 180, \"minutes_per_trip\": 18}",
+  "finish": "stop",
+  "inp": 82,
+  "out": 26,
+  "usd": 0.001696
+}

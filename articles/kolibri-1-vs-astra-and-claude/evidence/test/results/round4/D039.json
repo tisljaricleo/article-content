@@ -1,0 +1,19 @@
+{
+  "label": "D039",
+  "code": "R01",
+  "task": "L5",
+  "model": "openai/gpt-6.3-astra",
+  "baseline": "B077",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "0786703feb22e6a33b8cb5369820dd2d5829a2eb486482571a2a8137389d9047",
+  "limit": 8192,
+  "utc": "2026-12-14T17:32:16.467206+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 2127,
+  "answer": "{\"eliminated\":[\"D\",\"C\"],\"after_first\":{\"A\":38,\"B\":37,\"C\":22},\"final\":{\"A\":48,\"B\":47},\"exhausted\":5,\"minimum\":48,\"winner\":\"A\"}",
+  "finish": "stop",
+  "inp": 167,
+  "out": 80,
+  "usd": 0.004536
+}

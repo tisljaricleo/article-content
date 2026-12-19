@@ -1,0 +1,16 @@
+{
+  "label": "A099",
+  "code": "M08",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:04:30.068092+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2245,
+  "answer": "Naručitelji za više od 20 primjeraka ostvaruju 10 % popusta, ali on se ne primjenjuje na hitne narudžbe. Stoga plaćate osnovnu cijenu za 25 primjeraka plus fiksnu dostavu od 4 EUR.",
+  "finish": "stop",
+  "inp": 163,
+  "out": 65,
+  "usd": 0.00032345999999999997
+}

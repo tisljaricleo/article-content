@@ -1,0 +1,22 @@
+{
+  "label": "E104",
+  "code": "M01",
+  "task": "D5",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "d123d818618d6323318977d038437c656329eea4beb2abc68f5f8dbd860bdc25",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:54.536667+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 7372,
+  "answer": "{\"live\":{\"cache\":{\"mode\":\"cold\",\"ttl\":30,\"pin\":false},\"zones\":[\"c\"]},\"staging\":{\"cache\":{\"mode\":\"cold\",\"pin\":false},\"zones\":[],\"audit\":true}}",
+  "finish": "stop",
+  "inp": 269,
+  "out": 694,
+  "usd": 0.0018102699999999999,
+  "completed_utc": "2026-12-14T18:17:01.910089+00:00",
+  "response_sha256": "15667755a8208b0e95339f450c293f8ad3c1576dab227135fb3e78dbaa955214",
+  "response_id_sha256": "4630ca42e2ca7021583cd9dba0daf8b7340d2b9d0ca1644dcbc4e33ef49d0bf9",
+  "answer_sha256": "7c956ca3371d429b9e0ce73fbcd87081ebc01dce145fd582ce09457b4a59d808"
+}

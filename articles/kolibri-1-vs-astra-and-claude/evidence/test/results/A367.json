@@ -1,0 +1,16 @@
+{
+  "label": "A367",
+  "code": "M10",
+  "task": "K4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:25:38.945725+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 3717,
+  "answer": "[{\"output\": \"2\"}, {\"output\": \"3\"}, {\"output\": \"2\"}]",
+  "finish": "stop",
+  "inp": 1132,
+  "out": 21,
+  "usd": 0.0004612
+}

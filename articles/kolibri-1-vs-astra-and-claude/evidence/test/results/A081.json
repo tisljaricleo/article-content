@@ -1,0 +1,16 @@
+{
+  "label": "A081",
+  "code": "R01",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:02:47.261592+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1766,
+  "answer": "Verzija B smanjuje najveći broj prijava po timu s 12 na 8 i produljuje rok s 1. na 8. lipnja, dok prijava ostaje besplatna.",
+  "finish": "stop",
+  "inp": 92,
+  "out": 49,
+  "usd": 0.002696
+}

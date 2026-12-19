@@ -1,0 +1,22 @@
+{
+  "label": "E080",
+  "code": "M01",
+  "task": "D4",
+  "model": "mistral:eu/mistral-large-4",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "1e512f247aa6e3ee7390bab186ed61349d27d8233b1a669438b6e42a8e822667",
+  "limit": 8192,
+  "utc": "2026-12-14T18:12:14.165734+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 24928,
+  "answer": "X: Zbroj 9.000 €; [A] traži 3 ponude i pisano odobrenje uprave te tablicu, [B] kod potvrđenog hitnog postupka dopušta 2 ponude, ali odobrenje ostaje; [C] bi zamijenio odobrenje potpisom voditelja projekta, no [D] za hitne sveučilišne projekte ≥9.000 € isključuje [C], pa su potrebne 2 ponude, pisano odobrenje uprave i tablica.\nY: Zbroj 8.700 €; [A] za ≥8.000 € traži 3 ponude, odobrenje i tablicu, a [C] za sveučilišne projekte <10.000 € zamjenjuje odobrenje potpisom voditelja projekta; 3 ponude, potpis voditelja projekta i tablica.",
+  "finish": "stop",
+  "inp": 408,
+  "out": 2864,
+  "usd": 0.00693,
+  "completed_utc": "2026-12-14T18:12:39.095862+00:00",
+  "response_sha256": "8da7088c613dc7294ee8234f378f142317bafe42d583efa1b288095ff8dc5921",
+  "response_id_sha256": "e93684b0ba28b7ca8c83034b174e0dc981a3c532e9dcbe7a2b26c8d97853ab6d",
+  "answer_sha256": "f6a97746d4a08e2011486900b0e0cfd4b6e1eff28242e1dfcd22176d62e44214"
+}

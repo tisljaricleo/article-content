@@ -1,0 +1,16 @@
+{
+  "label": "A153",
+  "code": "M05",
+  "task": "I2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "alephalpha/bienenelfe-1.1",
+  "utc": "2026-12-14T16:09:45.445840+00:00",
+  "status": "OK",
+  "served": "alephalpha/bienenelfe-1.1",
+  "ms": 1640,
+  "answer": "\n\n{\"godina\":2025,\"doi\":null}",
+  "finish": "stop",
+  "inp": 150,
+  "out": 127,
+  "usd": 0.00016061207999999998
+}

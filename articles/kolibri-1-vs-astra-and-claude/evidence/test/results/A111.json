@@ -1,0 +1,16 @@
+{
+  "label": "A111",
+  "code": "M06",
+  "task": "D4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:05:30.786682+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 2101,
+  "answer": "Od 2. do 4. svibnja dizalo neće raditi od 9 do 13 sati, osim 3. svibnja do 16 sati. Stubište je otvoreno. Izvođač je lani zamijenio vrata.",
+  "finish": "stop",
+  "inp": 128,
+  "out": 332,
+  "usd": 0.0002064
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A274",
+  "code": "M09",
+  "task": "P2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:19:12.447933+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3490,
+  "answer": "{\n  \"A\": 12,\n  \"B\": 8,\n  \"C\": 0\n}",
+  "finish": "stop",
+  "inp": 149,
+  "out": 25,
+  "usd": 1.99e-05
+}

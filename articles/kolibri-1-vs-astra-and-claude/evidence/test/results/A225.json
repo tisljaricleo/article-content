@@ -1,0 +1,16 @@
+{
+  "label": "A225",
+  "code": "M09",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-8b-instruct",
+  "utc": "2026-12-14T16:15:34.720465+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-8b-instruct",
+  "ms": 3653,
+  "answer": "Prosječna brzina = (100*50 + 100*100) / (100 + 100) = 14000 / 200 ≈ 70,00 km/h",
+  "finish": "stop",
+  "inp": 126,
+  "out": 57,
+  "usd": 2.4e-05
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A237",
+  "code": "M02",
+  "task": "L4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:16:53.383299+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 5794,
+  "answer": "Da bismo pronašli najraniji mogući početak radionice, moramo uzeti u obzir sljedeće uvjete:\n\n1. **Trajanje radionice**: 45 minuta.\n2. **Početak radionice**: Može početi samo na puni sat (npr. 9:00) ili u pola sata (npr. 9:30).\n3. **Raspoloživost sudionika i dvorane**:\n   - **Petra**: 9:10 - 11:10\n   - **Ivan**: 9:40 - 11:30\n   - **Dvorana**: 9:00 - 10:50\n\n### Koraci za rješavanje:\n\n1. **Popis mogućih početaka radionice** (unutar raspoloživog vremena):\n   - 9:00, 9:30, 10:00, 10:30\n\n2. **Provjera svakog mogućeg početka**:\n   - **9:00**:\n     - Završetak: 9:45\n     - Provjera raspoloživosti:\n       - Petra: 9:10 - 11:10 → dostupna od 9:10 (9:00 - 9:10 nije problem jer radionica počinje u 9:00)\n       - Ivan: 9:40 - 11:30 → dostupan od 9:40 (9:00 - 9:40 nije problem)\n       - Dvorana: 9:00 - 10:50 → dostupna\n     - **Zaključak**: 9:00 je mogući početak.\n\n   - **9:30**:\n     - Završetak: 10:15\n     - Provjera raspoloživosti:\n       - Petra: dostupna\n       - Ivan: dostupan\n       - Dvorana: dostupna\n     - **Zaključak**: 9:30 je mogući početak, ali nije najraniji.\n\n   - **10:00**:\n     - Završetak: 10:45\n     - Provjera raspoloživosti:\n       - Petra: dostupna\n       - Ivan: dostupan\n       - Dvorana: dostupna do 10:50 → dostupna\n     - **Zaključak**: 10:00 je mogući početak, ali nije najraniji.\n\n   - **10:30**:\n     - Završetak: 11:15\n     - Provjera raspoloživosti:\n       - Petra: dostupna do 11:10 → 11:15 je izvan njezine raspoloživosti\n       - Ivan: dostupan\n       - Dvorana: dostupna do 10:50 → 10:30 - 11:15 je izvan njezine raspoloživosti\n     - **Zaključak**: 10:30 nije moguć.\n\n### Najraniji mogući početak:\n**9:00**",
+  "finish": "stop",
+  "inp": 106,
+  "out": 714,
+  "usd": 0.00048873
+}

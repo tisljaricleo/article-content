@@ -1,0 +1,16 @@
+{
+  "label": "A261",
+  "code": "M06",
+  "task": "P1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T08:56:02.651095+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 4826,
+  "answer": "{\"travanj_pct\":5,\"svibanj_pct\":8,\"razlika_pb\":3}",
+  "finish": "stop",
+  "inp": 120,
+  "out": 190,
+  "usd": 0.00012560000000000002
+}

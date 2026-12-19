@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B051",
+  "task": "I3",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:51:16.808476+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3411,
+  "answer": "**Sirove stope:** A 42/100 = 42 %, B 68/100 = 68 % – vodi B.\n\n**Po težini:** laki A 90 %, B 80 %; teški A 30 %, B 20 % – A je bolji u obje skupine.\n\n**Standardizirano (50/50):** A 60 %, B 50 % – vodi A.\n\n**Zašto:** Simpsonov paradoks. B rješava pretežno lake predmete (80 %), a A pretežno teške, pa struktura predmeta iskrivljuje ukupne stope.\n\n**Uzročnost:** Nije dokazana. Predmeti nisu nasumično dodijeljeni; mogući su drugi zbunjujući čimbenici, primjerice razlike unutar kategorija, resursi ili iskustvo.",
+  "finish": "stop",
+  "inp": 228,
+  "out": 271,
+  "usd": 0.012664
+}

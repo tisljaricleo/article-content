@@ -1,0 +1,16 @@
+{
+  "label": "A229",
+  "code": "R02",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:15:46.947247+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1328,
+  "answer": "Prosječna brzina = ukupni put / ukupno vrijeme:\n\n**v = 200 km / (100/50 + 100/100) h = 200 / 3 = 66,67 km/h**",
+  "finish": "stop",
+  "inp": 88,
+  "out": 66,
+  "usd": 0.003344
+}

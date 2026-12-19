@@ -1,0 +1,19 @@
+{
+  "label": "D022",
+  "code": "R02",
+  "task": "I1",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B044",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "a00dd502bf49e1d7e233b2d5803f5fa39985218ddd9cb49316c828fef2ee6a0d",
+  "limit": 8192,
+  "utc": "2026-12-14T17:30:49.985518+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3559,
+  "answer": "**Izračun:** Zona mjere: 34 − 42 = −8 min [A]. Usporedna zona: 34 − 39 = −5 min [B]. Razlika promjena: −8 − (−5) = −3 min.\n\n**Ocjena:** Tvrdnja je pretjerana. Pet od osam minuta pada dogodilo se i bez mjere [B], pa pilotu možemo pripisati najviše oko 3 minute.\n\n**Pretpostavka:** Paralelni trendovi, tj. bez mjere bi obje zone imale jednaku promjenu.\n\n**Prijetnja:** Novi izlaz s kolodvora otvoren je samo u zoni mjere [C], pa se njegov učinak ne može odvojiti od pilota. Uz jedno mjerenje prije i nakon trendove ne možemo provjeriti ni isključiti slučajnu varijaciju.",
+  "finish": "stop",
+  "inp": 318,
+  "out": 306,
+  "usd": 0.014784
+}

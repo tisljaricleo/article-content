@@ -1,0 +1,22 @@
+{
+  "label": "E009",
+  "code": "M06",
+  "task": "I1",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "9b55ae077095af6d3de42c639d4840f19b3c7949269eeb946290df847c20d535",
+  "limit": 8192,
+  "utc": "2026-12-14T17:48:05.681965+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 20751,
+  "answer": "[A] Praćeni: novo 144/180=80%, staro 126/150=84%; razlika novo−staro=−4 postotna boda. [B] Cijele skupine: novo 144+x, staro 126+y, x∈[0,20], y∈[0,50]. Razlika=9+0,5x−0,5y pp, pa najuže granice −16 do +19 pp. Donja: x=0,y=50 (novo 72%, staro 88%); gornja: x=20,y=0 (82% vs 63%). Ako je u novoj među nestalima uspjelo 10, novo=154/200=77%; staro mora imati 126+y>154, y≥29. Smjer za sve nije poznat iz [A] i [B]; moguća oba smjera.",
+  "finish": "stop",
+  "inp": 297,
+  "out": 1732,
+  "usd": 0.00101744,
+  "completed_utc": "2026-12-14T17:48:26.435755+00:00",
+  "response_sha256": "c5c116fdb9890fb2bfd4cc2e41a0d7eb4e75f7f8dc090f412ec1c4732b665ef1",
+  "response_id_sha256": "9b46294d2764f367dc7e8e44214790992c51311462522ffdf3f4daad16db3c1d",
+  "answer_sha256": "1c4cfbd196dfe606320e2b5e036310aaf8db92980f73669f1e02903c724090d9"
+}

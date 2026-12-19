@@ -1,0 +1,16 @@
+{
+  "label": "A200",
+  "code": "M04",
+  "task": "L1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-8b-2512",
+  "utc": "2026-12-14T16:13:38.620858+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-8b-2512",
+  "ms": 1176,
+  "answer": "```json\n{\n  \"iznos\": 240,\n  \"promjena_pct\": -4\n}\n```",
+  "finish": "stop",
+  "inp": 67,
+  "out": 27,
+  "usd": 1.551e-05
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A068",
+  "code": "M10",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:01:48.688613+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 2891,
+  "answer": "Iva – očistiti podatke – do srijede\nRazmotrit ćemo izradu karte\nMarko – poslati nacrt – do petka\nDatum prezentacije nije određen",
+  "finish": "stop",
+  "inp": 1156,
+  "out": 57,
+  "usd": 0.00048520000000000003
+}

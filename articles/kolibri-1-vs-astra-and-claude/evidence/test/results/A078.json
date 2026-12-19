@@ -1,0 +1,16 @@
+{
+  "label": "A078",
+  "code": "R01",
+  "task": "D1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "openai/gpt-6.3-astra",
+  "utc": "2026-12-14T16:02:36.711403+00:00",
+  "status": "OK",
+  "served": "openai/gpt-6.3-astra",
+  "ms": 1426,
+  "answer": "Iva – očistiti podatke – do srijede  \nMarko – poslati nacrt – do petka",
+  "finish": "stop",
+  "inp": 82,
+  "out": 29,
+  "usd": 0.001816
+}

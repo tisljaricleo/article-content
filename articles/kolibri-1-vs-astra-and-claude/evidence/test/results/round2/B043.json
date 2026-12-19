@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B043",
+  "task": "I1",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:50:21.857781+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 4704,
+  "answer": "A: pad 8 min (42→34). B: pad 5 min (39→34). Razlika promjena: −8 − (−5) = −3 min, tj. 3 min veći pad u zoni mjere. Tvrdnja je prejaka: svih 8 min ne dokazuje smanjenje gužve; usporedba daje samo 3 min. Za uzročno tumačenje treba pretpostavka paralelnih trendova bez drugih promjena. Prijetnja je [C]: novi izlaz samo u zoni mjere istog tjedna može objasniti pad. Jedno prije/jedno poslije slabo kontrolira.",
+  "finish": "stop",
+  "inp": 273,
+  "out": 564,
+  "usd": 0.00035952000000000005
+}

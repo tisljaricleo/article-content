@@ -1,0 +1,16 @@
+{
+  "label": "A307",
+  "code": "M08",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T16:21:31.147853+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 2666,
+  "answer": "Aritmetička sredina: 10 minuta; medijan: 4 minute. Medijan bolje opisuje tipično čekanje jer je manje osjetljiv na ekstremnu vrijednost od 44 minuta.",
+  "finish": "stop",
+  "inp": 134,
+  "out": 51,
+  "usd": 0.00025879999999999995
+}

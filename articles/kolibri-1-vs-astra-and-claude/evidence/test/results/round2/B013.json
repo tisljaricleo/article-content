@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B013",
+  "task": "H4",
+  "code": "M06",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T16:47:27.312147+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 7175,
+  "answer": "- Naslov je netočan: pritužbe su porasle sa 120 na 144, tj. 20 % više; udio je pao s 5 % (120/2400) na 4 % (144/3600), relativno 20 % manje, odnosno 1 postotni bod.\n- Iz samo dvaju razdoblja ne može se zaključiti da su promjenu uzrokovala nova pravila.",
+  "finish": "stop",
+  "inp": 206,
+  "out": 806,
+  "usd": 0.00048432000000000005
+}

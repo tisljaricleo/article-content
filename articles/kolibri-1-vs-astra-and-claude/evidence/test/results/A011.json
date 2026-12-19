@@ -1,0 +1,16 @@
+{
+  "label": "A011",
+  "code": "M03",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T15:57:28.368850+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1440,
+  "answer": "**Predmet:** Zahtjev za tablicu za ožujak\n\nPoštovani/Poštovana,\n\nMolimo Vas pošaljite tablicu za ožujak do **14. travnja do 12 h**, kako bismo završili izvješće. U slučaju problema, obavijestite nas danas.\n\nHvala,\n[Vaše ime/kompanija]",
+  "finish": "stop",
+  "inp": 83,
+  "out": 91,
+  "usd": 3.828e-05
+}

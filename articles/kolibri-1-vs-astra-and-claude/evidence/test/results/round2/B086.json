@@ -1,0 +1,16 @@
+{
+  "version": "5ab5f2cd47a75b0557332c16f8e384f68409d1a3e7f5d658b065e21153a25e3b",
+  "label": "B086",
+  "task": "P2",
+  "code": "R02",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:54:49.711664+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 3064,
+  "answer": "Zadržani dani: pon (4/40, 3/60), sri (1/20, 2/20), pet (5/40, 1/20), ned (0/100, 2/100).\nIsključeni: uto (NA), čet (NA), sub (nazivnik 0).\n\nTjedan 1: zakašnjeli = 4+1+5+0 = 10; polasci = 40+20+40+100 = 200; stopa = 5 %\nTjedan 2: zakašnjeli = 3+2+1+2 = 8; polasci = 60+20+20+100 = 200; stopa = 4 %\nDelta = 4 − 5 = −1 p.b.\n\n```json\n{\"dani\": [\"pon\", \"sri\", \"pet\", \"ned\"], \"n1\": 200, \"n2\": 200, \"pct1\": 5.0, \"pct2\": 4.0, \"delta_pb\": -1.0}\n```",
+  "finish": "stop",
+  "inp": 389,
+  "out": 293,
+  "usd": 0.014832
+}

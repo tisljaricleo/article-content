@@ -1,0 +1,16 @@
+{
+  "label": "A182",
+  "code": "M01",
+  "task": "I4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:12:15.692445+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 9750,
+  "answer": "Istraživačko pitanje: Smanjuje li provedena intervencija razinu buke u odnosu na kontrolne uvjete? Za provjeru učinka predlaže se usporedba izmjerenih vrijednosti buke na lokaciji s intervencijom i na sličnoj kontrolnoj lokaciji bez intervencije u istom vremenskom razdoblju.",
+  "finish": "stop",
+  "inp": 89,
+  "out": 673,
+  "usd": 0.00162316
+}

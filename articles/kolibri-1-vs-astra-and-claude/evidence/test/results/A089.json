@@ -1,0 +1,16 @@
+{
+  "label": "A089",
+  "code": "M03",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:04:01.056682+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 1500,
+  "answer": "**Verzija A** dopušta **12 prijava po timu do 1. lipnja**, dok **B** smanjuje na **8 prijava do 8. lipnja**; obje su besplatne.",
+  "finish": "stop",
+  "inp": 95,
+  "out": 50,
+  "usd": 3.1899999999999996e-05
+}

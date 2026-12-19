@@ -1,0 +1,22 @@
+{
+  "label": "E074",
+  "code": "R02",
+  "task": "H4",
+  "model": "anthropic/claude-fable-5-2",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "07da0c432064ce996d98013d91e168c0b83c109fac4c1965b806c7d8fbe46d29",
+  "limit": 8192,
+  "utc": "2026-12-14T18:11:17.363328+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 12074,
+  "answer": "Naslov: Udio povratnika pao s 30% na 25%, iako ih je brojčano više\n\nObrazloženje: „Svaki drugi” dolazi iz 450/900, no to je udio posjeta, a ne posjetitelja; ispravan je nazivnik 600 jedinstvenih posjetitelja. Stopa povratnika: siječanj 30% (120/400), veljača 25% (150/600), što je pad od 5 postotnih bodova, relativno −16,7%. Broj povratnika porastao je 25,0%. Uzročna tvrdnja nije utemeljena: stopa je pala, a istoga dana uveden je besplatan ulazak za škole, pa se učinak kampanje ne može izdvojiti.",
+  "finish": "stop",
+  "inp": 347,
+  "out": 1331,
+  "usd": 0.056016,
+  "completed_utc": "2026-12-14T18:11:29.438920+00:00",
+  "response_sha256": "d4ec182470d0d39cc0a1709bbedf74e9ad942c0070adafb96d9b8a3f8fac7b2b",
+  "response_id_sha256": "cdef1e44e49be994b3b8b5cf2e6a49a53b3f454f23c18bbb7f09139cb2515bf6",
+  "answer_sha256": "bc8bb146fa2001bd91dab6723a98230d177d2bcb98e8986daa5c25db7c9178cc"
+}

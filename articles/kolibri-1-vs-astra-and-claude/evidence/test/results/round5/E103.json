@@ -1,0 +1,22 @@
+{
+  "label": "E103",
+  "code": "M06",
+  "task": "D5",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "24783853421f6bcca296d896dad271397978c07417238328abb707fb1d83197f",
+  "limit": 8192,
+  "utc": "2026-12-14T18:16:39.634068+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 14646,
+  "answer": "{\"live\":{\"cache\":{\"ttl\":30,\"mode\":\"cold\",\"pin\":false},\"zones\":[\"c\"]},\"staging\":{\"zones\":[],\"audit\":true,\"cache\":{\"mode\":\"cold\",\"pin\":false}}}",
+  "finish": "stop",
+  "inp": 297,
+  "out": 1793,
+  "usd": 0.0010516000000000002,
+  "completed_utc": "2026-12-14T18:16:54.281464+00:00",
+  "response_sha256": "29e0401ec67197d5d387a7afb8c337d3c20d58ccb391001b823ac13346b783c0",
+  "response_id_sha256": "8bdaaec9eb195178041ebd64f33186bc61373df366a33260758138a582668324",
+  "answer_sha256": "079723756050d635cf395413093c0e44d42b7e65fabda002d1df226328def4ce"
+}

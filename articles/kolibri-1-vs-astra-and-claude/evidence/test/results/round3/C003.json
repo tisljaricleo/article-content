@@ -1,0 +1,19 @@
+{
+  "label": "C003",
+  "code": "M01",
+  "task": "H2",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B005",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "fbb00d156b6e1e7d04751a6d80a0ea7be7b16fbb65f3d85282ad8915ba64bd84",
+  "limit": 8192,
+  "utc": "2026-12-14T17:08:01.007817+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 13172,
+  "answer": "„Ana je rekla Ivi da ne zna jesu li zaprimljena sva tri izvješća koja je Iva poslala, a od njih dva nisu potpisana. Iva će provjeriti je li ured već primio ta dva primjerka. Od ureda još nema potvrde.”",
+  "finish": "stop",
+  "inp": 209,
+  "out": 1663,
+  "usd": 0.00400246
+}

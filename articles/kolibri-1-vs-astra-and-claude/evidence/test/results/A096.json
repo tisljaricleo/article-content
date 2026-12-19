@@ -1,0 +1,16 @@
+{
+  "label": "A096",
+  "code": "M10",
+  "task": "D3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T16:04:19.970174+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 4548,
+  "answer": "Budući da naručuješ najmanje 20 primjeraka, imaš pravo na 10 % popusta. Stoga plaćaš: 25 × 2 EUR × 0,9 = 45 EUR, a dostava košta dodatnih 4 EUR. Ukupno plaćaš 49 EUR, a popust se primjenjuje jer nema hitne naloga.",
+  "finish": "stop",
+  "inp": 1169,
+  "out": 110,
+  "usd": 0.0005116000000000001
+}

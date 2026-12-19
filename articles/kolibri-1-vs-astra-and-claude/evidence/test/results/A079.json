@@ -1,0 +1,16 @@
+{
+  "label": "A079",
+  "code": "M01",
+  "task": "D2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral:eu/mistral-large-4",
+  "utc": "2026-12-14T16:02:38.493850+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 5914,
+  "answer": "Verzija B smanjuje broj prijava s 12 na 8 i produžuje rok s 1. na 8. lipnja, dok besplatnost prijave ostaje ista.",
+  "finish": "stop",
+  "inp": 109,
+  "out": 584,
+  "usd": 0.00143297
+}

@@ -1,0 +1,16 @@
+{
+  "label": "A184",
+  "code": "R02",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:12:27.655521+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 2097,
+  "answer": "Correction: 80% of respondents (80 of 100) supported the proposal, which is only 16% of the 500 residents invited. The key limitation is non-response bias: 400 invitees didn't answer, and their views may differ, so results can't be generalized.",
+  "finish": "stop",
+  "inp": 78,
+  "out": 83,
+  "usd": 0.003944
+}

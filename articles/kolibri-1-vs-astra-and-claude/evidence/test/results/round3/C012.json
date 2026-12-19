@@ -1,0 +1,19 @@
+{
+  "label": "C012",
+  "code": "M06",
+  "task": "D1",
+  "model": "munito/bienenelfe-1",
+  "baseline": "B024",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "db08cfd5784ad10c96bc17aa4bb729bcc32832d04a94dc96bfde38dd9a2e27c9",
+  "limit": 8192,
+  "utc": "2026-12-14T17:09:28.549865+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 4340,
+  "answer": "{\"Iva\":36,\"Leo\":25,\"Ena\":50,\"Tin\":60}",
+  "finish": "stop",
+  "inp": 360,
+  "out": 507,
+  "usd": 0.00034152000000000005
+}

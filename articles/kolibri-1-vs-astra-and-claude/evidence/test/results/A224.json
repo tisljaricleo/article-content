@@ -1,0 +1,16 @@
+{
+  "label": "A224",
+  "code": "M03",
+  "task": "L3",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/ministral-14b-2512",
+  "utc": "2026-12-14T16:15:32.205355+00:00",
+  "status": "OK",
+  "served": "mistral/ministral-14b-2512",
+  "ms": 2157,
+  "answer": "Prosječna brzina za cijeli put je **66,67 km/h**.\n\nRačun: \\( \\frac{200 \\text{ km}}{100/50 + 100/100} = \\frac{200}{2 + 1} = \\frac{200}{3} \\approx 66,67 \\text{ km/h} \\).",
+  "finish": "stop",
+  "inp": 68,
+  "out": 92,
+  "usd": 3.52e-05
+}

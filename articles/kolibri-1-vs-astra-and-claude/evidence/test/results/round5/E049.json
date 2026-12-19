@@ -1,0 +1,22 @@
+{
+  "label": "E049",
+  "code": "M06",
+  "task": "H3",
+  "model": "munito/bienenelfe-1",
+  "version": "b4c8961fbcd93d8b206cacb5a30ff337d5b6d7b362f9fb09380378619b1ef456",
+  "request_hash": "dddb3af6bb14961381ae613449a6bd06f0bb477016e6cf0ef9e6644ae36998a0",
+  "limit": 8192,
+  "utc": "2026-12-14T18:04:48.425681+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 10844,
+  "answer": "„Samo je unaprijed specificirana analiza uključivala svih 240 mjesta. Njezina prilagođena razlika u stopama pravovremene dostave (novi minus standardni) bila je −1,2 postotna boda (90%-tni interval pouzdanosti, −2,9 do +0,5). Cijeli je interval bio iznad granice neinferiornosti od −3,0 boda. Post hoc analiza koja je isključila 18 mjesta dala je −0,4 boda. Nijedna procjena sama po sebi ne utvrđuje superiornost, a potonja ne može zamijeniti prvu.”",
+  "finish": "stop",
+  "inp": 215,
+  "out": 1987,
+  "usd": 0.0011471200000000002,
+  "completed_utc": "2026-12-14T18:04:59.271311+00:00",
+  "response_sha256": "d0701d1ddd0e1356a5a3ed73da95b78c2d586ceb515318cddb7db5dfc792cc3a",
+  "response_id_sha256": "b2cad3dbed73df18aa60b4f32af0cf204bca0849d8016548ec02dc8ae87ace55",
+  "answer_sha256": "e65599603586e9c61de5378821a91b4d436703ab5ee8be8a418d486d862f2563"
+}

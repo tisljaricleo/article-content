@@ -1,0 +1,16 @@
+{
+  "label": "A305",
+  "code": "R02",
+  "task": "P4",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "anthropic/claude-fable-5-2",
+  "utc": "2026-12-14T16:21:26.601608+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 1711,
+  "answer": "Aritmetička sredina: 60 / 5 = 12 minuta. Medijan: 4 minute.\n\nMedijan bolje opisuje tipično čekanje jer ekstremna vrijednost 44 snažno povećava sredinu, dok većina ljudi čeka 3–5 minuta.",
+  "finish": "stop",
+  "inp": 102,
+  "out": 103,
+  "usd": 0.004936
+}

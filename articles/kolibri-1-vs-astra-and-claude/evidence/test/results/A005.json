@@ -1,0 +1,16 @@
+{
+  "label": "A005",
+  "code": "M10",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "speakleash/Bielik-11B-v3.2-Instruct",
+  "utc": "2026-12-14T15:56:57.736334+00:00",
+  "status": "OK",
+  "served": "speakleash/Bielik-11B-v3.2-Instruct",
+  "ms": 7346,
+  "answer": "Poštovani,\n\nJoš uvijek čekamo tablicu za ožujak. Molimo da nam je pošaljete najkasnije do 14. travnja u 12 h, jer ćemo inače propustiti rok za završetak izvješća. Ako je ne možete poslati, ljubazno Vas molimo da nas obavijestite već danas.\n\nUnaprijed zahvaljujemo na suradnji.\n\nSrdačan pozdrav,\n\n[Vaše ime]",
+  "finish": "stop",
+  "inp": 1154,
+  "out": 153,
+  "usd": 0.0005228
+}

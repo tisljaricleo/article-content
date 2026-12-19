@@ -1,0 +1,19 @@
+{
+  "label": "C008",
+  "code": "M01",
+  "task": "H4",
+  "model": "mistral:eu/mistral-large-4",
+  "baseline": "B015",
+  "version": "ad5a88080f2bb80fc45dda33dc3be0f240415167db4b66252e21ebb81aea7e6e",
+  "request_hash": "b7da634f04880552cc52873942519de449876154230cf4fd578b6c97ebc985d2",
+  "limit": 8192,
+  "utc": "2026-12-14T17:08:55.615021+00:00",
+  "status": "OK",
+  "served": "mistral:eu/mistral-large-4",
+  "ms": 11557,
+  "answer": "- Broj pritužbi porastao je s 120 na 144 (+20 %), dok je udio pao s 5 % (120/2.400) na 4 % (144/3.600), što je relativni pad od 20 % i pad za 1 postotni bod.\n- Na temelju samo dva razdoblja ne može se zaključiti da su nova pravila uzrokovala promjenu.",
+  "finish": "stop",
+  "inp": 174,
+  "out": 1605,
+  "usd": 0.00384153
+}

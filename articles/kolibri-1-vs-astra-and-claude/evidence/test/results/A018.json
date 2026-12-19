@@ -1,0 +1,16 @@
+{
+  "label": "A018",
+  "code": "M08",
+  "task": "H2",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "swiss-ai/apertus-v1.5-70b",
+  "utc": "2026-12-14T15:57:52.959955+00:00",
+  "status": "OK",
+  "served": "swiss-ai/apertus-v1.5-70b",
+  "ms": 3060,
+  "answer": "Ne znam da li ću moći doći na sastanak u Rijeci, ali bismo se rado uključili online.",
+  "finish": "stop",
+  "inp": 119,
+  "out": 29,
+  "usd": 0.00018225999999999998
+}

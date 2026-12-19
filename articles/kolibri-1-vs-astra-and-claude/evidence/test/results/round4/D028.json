@@ -1,0 +1,19 @@
+{
+  "label": "D028",
+  "code": "R02",
+  "task": "I4",
+  "model": "anthropic/claude-fable-5-2",
+  "baseline": "B054",
+  "version": "da2fbb93e6cc09c8d927ff62a03a14f8d714e852462e3f1cbd02a23903a88256",
+  "request_hash": "683a306d92567cda92828709754804f377ff959fd9e45b4e1bb357e4e02e5278",
+  "limit": 8192,
+  "utc": "2026-12-14T17:31:39.090474+00:00",
+  "status": "OK",
+  "served": "anthropic/claude-fable-5-2",
+  "ms": 4078,
+  "answer": "**Nacrt pokusa**\n\n- **Jedinica i dodjela:** vozač. Nasumično 60 vozača na obuku odmah, 60 na odgođenu, stratificirano prema početnom udjelu kašnjenja i pretežnoj smjeni.\n\n- **Vremenski okvir:** isti kalendarski tjedni za sve: 4 tjedna početnog mjerenja, tjedan obuke, zatim 8 tjedana praćenja. Kontrolna skupina obuku dobiva tek nakon toga.\n\n- **Ishod:** polazak je zakašnjeli ako je stvarno vrijeme više od 5 minuta nakon planiranoga (binarno, po polasku).\n\n- **Analiza:** mješovita logistička regresija sa slučajnim učinkom vozača te fiksnim učincima skupine, linije, tjedna, početka smjene i početnog udjela kašnjenja.\n\n- **Nedolasci:** analiza prema dodijeljenoj skupini (ITT). Sekundarno: učinak stvarne obuke, s dodjelom kao instrumentom.",
+  "finish": "stop",
+  "inp": 316,
+  "out": 379,
+  "usd": 0.017688
+}

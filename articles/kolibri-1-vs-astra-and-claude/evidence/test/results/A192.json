@@ -1,0 +1,16 @@
+{
+  "label": "A192",
+  "code": "M02",
+  "task": "I5",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "mistral/mistral-small-2603",
+  "utc": "2026-12-14T16:12:46.752515+00:00",
+  "status": "OK",
+  "served": "mistral/mistral-small-2603",
+  "ms": 972,
+  "answer": "The claim is incorrect. Only 80 out of 500 residents were surveyed, with 80% of respondents supporting it. The key limitation is the low response rate of 20%.",
+  "finish": "stop",
+  "inp": 72,
+  "out": 43,
+  "usd": 4.0260000000000004e-05
+}

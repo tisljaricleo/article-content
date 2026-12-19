@@ -1,0 +1,16 @@
+{
+  "label": "A010",
+  "code": "M06",
+  "task": "H1",
+  "version": "d7af946dec2d86e38fd726ff98338ecf1742093af60acdc53a51127f4ab4bf93",
+  "model": "munito/bienenelfe-1",
+  "utc": "2026-12-14T15:57:24.298195+00:00",
+  "status": "OK",
+  "served": "munito/bienenelfe-1",
+  "ms": 3714,
+  "answer": "Poštovani,\n\njoš uvijek čekamo tablicu za ožujak. Molimo da je pošaljete do 14. travnja u 12 sati kako bismo stigli završiti izvješće. Ako to nije moguće, molimo da nas obavijestite danas.\n\nZahvaljujemo.",
+  "finish": "stop",
+  "inp": 120,
+  "out": 495,
+  "usd": 0.00029640000000000005
+}
